@@ -1,0 +1,206 @@
+[
+ {
+  "Name": "Simcoe St & King St",
+  "Lat": 43.897582,
+  "Lon": -78.863643,
+  "bVerified": true
+ },
+ {
+  "Name": "Simcoe St & Taunton Rd",
+  "Lat": 43.932992,
+  "Lon": -78.878872,
+  "bVerified": true
+ },
+ {
+  "Name": "Simcoe St & Highway 401",
+  "Lat": 43.881281,
+  "Lon": -78.856626,
+  "bVerified": true
+ },
+ {
+  "Name": "Townline Rd & Taunton Rd",
+  "Lat": 43.944071,
+  "Lon": -78.829743,
+  "bVerified": true
+ },
+ {
+  "Name": "Townline Rd & Highway 2",
+  "Lat": 43.90654,
+  "Lon": -78.813385,
+  "bVerified": true
+ },
+ {
+  "Name": "Courtice Rd & Highway 2",
+  "Lat": 43.911976,
+  "Lon": -78.777959,
+  "bVerified": true
+ },
+ {
+  "Name": "Courtice Rd & Highway 401",
+  "Lat": 43.878772,
+  "Lon": -78.76364,
+  "bVerified": true
+ },
+ {
+  "Name": "Courtice Rd & Taunton Rd",
+  "Lat": 43.951971,
+  "Lon": -78.795784,
+  "bVerified": true
+ },
+ {
+  "Name": "Trulls Rd & Highway 2",
+  "Lat": 43.910892,
+  "Lon": -78.788404,
+  "bVerified": true
+ },
+ {
+  "Name": "Trulls Rd & Nash Rd",
+  "Lat": 43.914029,
+  "Lon": -78.78967,
+  "bVerified": true
+ },
+ {
+  "Name": "Trulls Rd & Prince Rupert Dr",
+  "Lat": 43.935951,
+  "Lon": -78.799458,
+  "bVerified": true
+ },
+ {
+  "Name": "Harmony Rd & King St",
+  "Lat": 43.904372,
+  "Lon": -78.833995,
+  "bVerified": true
+ },
+ {
+  "Name": "Ritson Rd & Bloor St",
+  "Lat": 43.882625,
+  "Lon": -78.846005,
+  "bVerified": true
+ },
+ {
+  "Name": "Lakeview Park shoreline",
+  "Lat": 43.863129,
+  "Lon": -78.826572,
+  "bVerified": true
+ },
+ {
+  "Name": "Darlington registration",
+  "Lat": 43.875568,
+  "Lon": -78.77833,
+  "bVerified": true
+ },
+ {
+  "Name": "1432 Taunton Rd E",
+  "Lat": 43.944905,
+  "Lon": -78.826739,
+  "bVerified": true
+ },
+ {
+  "Name": "Simcoe St & Bond St",
+  "Lat": 43.898441,
+  "Lon": -78.864029,
+  "bVerified": true
+ },
+ {
+  "Name": "Centre St & King St",
+  "Lat": 43.897111,
+  "Lon": -78.865735,
+  "bVerified": true
+ },
+ {
+  "Name": "Simcoe St & Athol St",
+  "Lat": 43.896562,
+  "Lon": -78.863171,
+  "bVerified": true
+ },
+ {
+  "Name": "Simcoe St & Bloor St",
+  "Lat": 43.880431,
+  "Lon": -78.8557,
+  "bVerified": true
+ },
+ {
+  "Name": "Simcoe St & Rossland Rd",
+  "Lat": 43.915102,
+  "Lon": -78.87117,
+  "bVerified": true
+ },
+ {
+  "Name": "Simcoe St & Adelaide Ave",
+  "Lat": 43.903992,
+  "Lon": -78.866497,
+  "bVerified": true
+ },
+ {
+  "Name": "Ritson Rd & King St",
+  "Lat": 43.8998764,
+  "Lon": -78.8537988,
+  "bVerified": true
+ },
+ {
+  "Name": "Wilson Rd & King St",
+  "Lat": 43.9021915,
+  "Lon": -78.8438498,
+  "bVerified": true
+ },
+ {
+  "Name": "Townline Rd & Nash Rd",
+  "Lat": 43.90865,
+  "Lon": -78.814301,
+  "bVerified": true
+ },
+ {
+  "Name": "Courtice Rd & Nash Rd",
+  "Lat": 43.916238,
+  "Lon": -78.779822,
+  "bVerified": true
+ },
+ {
+  "Name": "Trulls Rd & Taunton Rd",
+  "Lat": 43.949645,
+  "Lon": -78.805496,
+  "bVerified": true
+ },
+ {
+  "Name": "Trulls Rd & Bloor St",
+  "Lat": 43.894844,
+  "Lon": -78.781387,
+  "bVerified": true
+ },
+ {
+  "Name": "Trulls Rd & Pebblestone Rd",
+  "Lat": 43.932072,
+  "Lon": -78.797703,
+  "bVerified": true
+ },
+ {
+  "Name": "Trulls Rd & Baseline Rd",
+  "Lat": 43.879298,
+  "Lon": -78.774798,
+  "bVerified": true
+ },
+ {
+  "Name": "Lakeview Park & Simcoe St",
+  "Lat": 43.866239,
+  "Lon": -78.830241,
+  "bVerified": true
+ },
+ {
+  "Name": "Harmony Rd & Taunton Rd",
+  "Lat": 43.939555,
+  "Lon": -78.849449,
+  "bVerified": true
+ },
+ {
+  "Name": "46 Prince Rupert Dr",
+  "Lat": 43.9362599,
+  "Lon": -78.8001125,
+  "bVerified": true
+ },
+ {
+  "Name": "Courtice Rd & Baseline Rd",
+  "Lat": 43.881649,
+  "Lon": -78.764927,
+  "bVerified": true
+ }
+]

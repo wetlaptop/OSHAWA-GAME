@@ -1,0 +1,581 @@
+{
+ "materials": {
+  "Stone": 1201,
+  "Dark": 228,
+  "Limestone": 917,
+  "Metal": 104,
+  "Lake": 1197
+ },
+ "sections": [
+  [
+   "Adelaide Ave",
+   -642,
+   -746
+  ],
+  [
+   "King St",
+   -693,
+   2
+  ],
+  [
+   "Bond St",
+   -628,
+   -98
+  ],
+  [
+   "King St",
+   -659,
+   2
+  ],
+  [
+   "Rossland Rd",
+   3330,
+   -2052
+  ],
+  [
+   "Courtice Rd ramp",
+   6444,
+   4274
+  ],
+  [
+   "Harmony Rd",
+   2506,
+   1042
+  ],
+  [
+   "Highway 401",
+   2664,
+   2049
+  ],
+  [
+   "Courtice Rd ramp",
+   6820,
+   4166
+  ],
+  [
+   "Highway 401",
+   6520,
+   4320
+  ],
+  [
+   "Simcoe St ramp",
+   -130,
+   1794
+  ],
+  [
+   "Highway 401",
+   2493,
+   1988
+  ],
+  [
+   "Highway 401",
+   3555,
+   2794
+  ],
+  [
+   "Highway 401",
+   2857,
+   2150
+  ],
+  [
+   "Highway 401",
+   2070,
+   1903
+  ],
+  [
+   "Highway 401",
+   -707,
+   1889
+  ],
+  [
+   "Bloor St",
+   3034,
+   2020
+  ],
+  [
+   "Harmony Rd ramp",
+   2000,
+   1934
+  ],
+  [
+   "Highway 401",
+   1890,
+   1890
+  ],
+  [
+   "Courtice Rd ramp",
+   7544,
+   4366
+  ],
+  [
+   "Simcoe St ramp",
+   -129,
+   1833
+  ],
+  [
+   "Bloor St",
+   3638,
+   2028
+  ],
+  [
+   "Highway 401",
+   7673,
+   4438
+  ],
+  [
+   "Highway 401",
+   1340,
+   1885
+  ],
+  [
+   "Simcoe St ramp",
+   -44,
+   1688
+  ],
+  [
+   "Harmony Rd",
+   2505,
+   934
+  ],
+  [
+   "Highway 401",
+   2377,
+   1956
+  ],
+  [
+   "Drew St ramp",
+   632,
+   1844
+  ],
+  [
+   "Courtice Rd ramp",
+   7028,
+   4551
+  ],
+  [
+   "Drew St ramp",
+   781,
+   1907
+  ],
+  [
+   "Harmony Rd ramp",
+   2098,
+   1928
+  ],
+  [
+   "Harmony Rd ramp",
+   2643,
+   2016
+  ],
+  [
+   "Drew St ramp",
+   659,
+   1920
+  ],
+  [
+   "Simcoe St ramp",
+   -316,
+   1903
+  ],
+  [
+   "Simcoe St ramp",
+   -212,
+   1864
+  ],
+  [
+   "Drew St ramp",
+   620,
+   1950
+  ],
+  [
+   "Drew St ramp",
+   709,
+   1860
+  ],
+  [
+   "Harmony Rd ramp",
+   2525,
+   1921
+  ],
+  [
+   "Courtice Rd ramp",
+   7693,
+   4427
+  ],
+  [
+   "Courtice Rd ramp",
+   6520,
+   4334
+  ],
+  [
+   "Rossland Rd",
+   2202,
+   -2049
+  ],
+  [
+   "Harmony Rd ramp",
+   2239,
+   1913
+  ],
+  [
+   "Courtice Rd ramp",
+   7200,
+   4174
+  ],
+  [
+   "Bloor St",
+   3577,
+   2027
+  ],
+  [
+   "Simcoe St ramp",
+   -262,
+   1906
+  ],
+  [
+   "Harmony Rd",
+   2505,
+   988
+  ],
+  [
+   "Highway 401",
+   2948,
+   2206
+  ],
+  [
+   "Simcoe St ramp",
+   -130,
+   1756
+  ],
+  [
+   "Courtice Rd ramp",
+   7470,
+   4509
+  ],
+  [
+   "Harmony Rd ramp",
+   2590,
+   1980
+  ],
+  [
+   "Simcoe St ramp",
+   -95,
+   1936
+  ],
+  [
+   "Highway 401",
+   318,
+   1889
+  ],
+  [
+   "Simcoe St ramp",
+   -84,
+   1968
+  ],
+  [
+   "Rossland Rd",
+   3350,
+   -2052
+  ],
+  [
+   "Courtice Rd ramp",
+   7017,
+   4160
+  ],
+  [
+   "Highway 401",
+   -288,
+   1888
+  ],
+  [
+   "Drew St ramp",
+   856,
+   1878
+  ],
+  [
+   "Courtice Rd ramp",
+   6960,
+   4550
+  ],
+  [
+   "Simcoe St ramp",
+   -78,
+   1983
+  ],
+  [
+   "Simcoe St ramp",
+   -122,
+   1715
+  ],
+  [
+   "Harmony Rd ramp",
+   2120,
+   1918
+  ],
+  [
+   "Highway 401",
+   856,
+   1888
+  ],
+  [
+   "Harmony Rd ramp",
+   2504,
+   1895
+  ],
+  [
+   "Courtice Rd ramp",
+   6908,
+   4465
+  ],
+  [
+   "Courtice Rd ramp",
+   7295,
+   4238
+  ],
+  [
+   "Harmony Rd ramp",
+   2474,
+   1925
+  ],
+  [
+   "Harmony Rd",
+   2505,
+   886
+  ],
+  [
+   "Highway 401",
+   1675,
+   1888
+  ],
+  [
+   "Simcoe St ramp",
+   -154,
+   1913
+  ],
+  [
+   "Courtice Rd ramp",
+   7770,
+   4462
+  ],
+  [
+   "Harmony Rd ramp",
+   2330,
+   1920
+  ],
+  [
+   "Bloor St",
+   -698,
+   1999
+  ],
+  [
+   "Courtice Rd ramp",
+   6617,
+   4269
+  ],
+  [
+   "Adelaide Ave",
+   3220,
+   -944
+  ],
+  [
+   "Highway 401",
+   2230,
+   1921
+  ],
+  [
+   "Simcoe St ramp",
+   -208,
+   1910
+  ],
+  [
+   "Highway 401",
+   1508,
+   1886
+  ],
+  [
+   "Highway 401",
+   7359,
+   4407
+  ],
+  [
+   "Highway 401",
+   635,
+   1889
+  ],
+  [
+   "Rossland Rd",
+   -619,
+   -2029
+  ],
+  [
+   "Simcoe St ramp",
+   -271,
+   1879
+  ],
+  [
+   "Adelaide Ave",
+   2130,
+   -921
+  ],
+  [
+   "Harmony Rd ramp",
+   2420,
+   1934
+  ],
+  [
+   "Courtice Rd ramp",
+   6930,
+   4150
+  ],
+  [
+   "King St",
+   3178,
+   103
+  ],
+  [
+   "Harmony Rd ramp",
+   2240,
+   1935
+  ],
+  [
+   "Bond St",
+   2055,
+   -116
+  ],
+  [
+   "King St",
+   3120,
+   90
+  ],
+  [
+   "Simcoe St ramp",
+   -153,
+   1850
+  ],
+  [
+   "Harmony Rd ramp",
+   2050,
+   1960
+  ],
+  [
+   "Highway 401",
+   7038,
+   4375
+  ],
+  [
+   "Harmony Rd ramp",
+   1890,
+   1918
+  ],
+  [
+   "Harmony Rd ramp",
+   2067,
+   1989
+  ],
+  [
+   "Bond St",
+   2035,
+   -118
+  ],
+  [
+   "Rossland Rd",
+   -640,
+   -2029
+  ],
+  [
+   "Drew St ramp",
+   620,
+   1798
+  ],
+  [
+   "Highway 401",
+   3618,
+   2890
+  ],
+  [
+   "Highway 401",
+   3011,
+   2244
+  ],
+  [
+   "Courtice Rd ramp",
+   7221,
+   4552
+  ],
+  [
+   "Courtice Rd ramp",
+   6855,
+   4380
+  ],
+  [
+   "Highway 401",
+   0,
+   1888
+  ],
+  [
+   "Highway 401",
+   6779,
+   4347
+  ],
+  [
+   "Highway 401",
+   1098,
+   1886
+  ],
+  [
+   "Highway 401",
+   3635,
+   2917
+  ],
+  [
+   "Simcoe St ramp",
+   -100,
+   1692
+  ],
+  [
+   "Drew St ramp",
+   980,
+   1897
+  ],
+  [
+   "Courtice Rd ramp",
+   7390,
+   4301
+  ],
+  [
+   "Bloor St",
+   3000,
+   2019
+  ],
+  [
+   "King St",
+   2060,
+   -16
+  ],
+  [
+   "Courtice Rd ramp",
+   6578,
+   4342
+  ],
+  [
+   "Harmony Rd ramp",
+   2664,
+   2030
+  ],
+  [
+   "Harmony Rd ramp",
+   2723,
+   2070
+  ],
+  [
+   "Harmony Rd ramp",
+   2091,
+   1965
+  ],
+  [
+   "Harmony Rd ramp",
+   2087,
+   1959
+  ]
+ ]
+}

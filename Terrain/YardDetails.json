@@ -1,0 +1,11 @@
+{
+ "instances": {
+  "SM_CommunityBox": 77,
+  "SM_WheelBins": 805,
+  "SM_DrivewayHoop": 275,
+  "SM_Postbox": 298
+ },
+ "eligibleLots": 5299,
+ "groups": 186,
+ "cullMetres": 60
+}

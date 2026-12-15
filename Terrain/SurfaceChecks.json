@@ -1,0 +1,62 @@
+{
+  "asset": "/Game/OC/Materials/M_Landscape_OC",
+  "expressions": 94,
+  "paint_layers": {
+    "Grass_Lawn": "829859",
+    "Grass_Field": "a4a162",
+    "Dirt": "a28a68",
+    "Soil_Farm": "88654a",
+    "Gravel": "948b76",
+    "AsphaltEdge": "625f5b",
+    "ForestFloor": "58653d",
+    "Sand": "cfbd92",
+    "Mud": "786955"
+  },
+  "native_blend": true,
+  "extent_cm": [
+    -170000.0,
+    -330000.0,
+    958960.0,
+    476400.0
+  ],
+  "texture": [
+    2017,
+    2017
+  ],
+  "scales_m": [
+    20,
+    80,
+    300
+  ],
+  "distance_fade_m": [
+    20,
+    110
+  ],
+  "slope_degrees": [
+    25,
+    30
+  ],
+  "farm_row_spacing_cm": 86,
+  "EUW_PaintZones_duplicate_target_test": {
+    "stamps": [
+      {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "sides": 0,
+        "layer": "ForestFloor",
+        "centre_srgb": "58653d",
+        "passed": true
+      },
+      {
+        "x_m": 3276.0,
+        "y_m": -730.0,
+        "sides": 16,
+        "layer": "Sand",
+        "centre_srgb": "cfbd92",
+        "passed": true
+      }
+    ],
+    "changed_pixels_over_one_level": 372,
+    "pixels": 4068289
+  }
+}

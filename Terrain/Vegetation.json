@@ -1,0 +1,64 @@
+{
+  "new_sites": 17433,
+  "graphs": {
+    "Farmland": {
+      "meshes": 5,
+      "sites": 643,
+      "edges": 5
+    },
+    "Highway": {
+      "meshes": 5,
+      "sites": 661,
+      "edges": 5
+    },
+    "Parks": {
+      "meshes": 6,
+      "sites": 896,
+      "edges": 6
+    },
+    "StreetTrees": {
+      "meshes": 3,
+      "sites": 808,
+      "edges": 3
+    },
+    "Woodlots": {
+      "meshes": 6,
+      "sites": 12177,
+      "edges": 6
+    },
+    "YardTrees": {
+      "meshes": 5,
+      "sites": 2248,
+      "edges": 5
+    }
+  },
+  "unit_m": 504,
+  "actors": 156,
+  "sourceRoadSegments": 1022,
+  "sources": 5349,
+  "rejected": {
+    "Spacing": 7539,
+    "Structures": 2094,
+    "Road": 778,
+    "Water": 23,
+    "Lake": 1007
+  },
+  "meshes": {
+    "Cedar": 1526,
+    "Fir": 2069,
+    "Maple": 3507,
+    "Ash": 2156,
+    "Oak": 3493,
+    "Shrub": 2518,
+    "Cattail": 2164
+  },
+  "cull_metres": {
+    "Maple": 600,
+    "Oak": 600,
+    "Ash": 600,
+    "Fir": 600,
+    "Shrub": 120,
+    "Cedar": 250,
+    "Cattail": 40
+  }
+}

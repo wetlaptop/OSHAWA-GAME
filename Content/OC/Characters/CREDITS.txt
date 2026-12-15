@@ -1,0 +1,10 @@
+OshawaCourtice | Character sources
+
+The faces and hands use adapted geometry from MakeHuman, hm08.
+Source file https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj
+The file header records its September 2020 CC0 release.
+https://creativecommons.org/publicdomain/zero/1.0/
+Copyright (C) 2020 Data Collection AB, Joel Palmius and Jonas Hauquier.
+
+The work clothes, boots, hair, eyes, cap, colour masks and weave textures were made for this project. No third-party clothing packs are used.
+The project retains Epic's UE5 mannequin skeleton, third-person animation and vehicle template content. The CC0 dedication above applies to the MakeHuman source only.

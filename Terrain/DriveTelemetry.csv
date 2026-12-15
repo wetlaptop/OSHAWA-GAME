@@ -1,0 +1,1206 @@
+Map,Route,Status,Seconds,Map east m,Map north m,Game Z m,km/h,Lane error m,Sample interval ms
+Before terrain pass,Highway 401 east to Harmony,complete,0.02,1674.95,-1894.0,-7.0,0.0,-0.0,17.14
+Before terrain pass,Highway 401 east to Harmony,complete,0.53,1675.6,-1894.01,-7.0,10.15,0.0,16.62
+Before terrain pass,Highway 401 east to Harmony,complete,1.03,1677.99,-1894.03,-7.0,23.41,0.0,17.32
+Before terrain pass,Highway 401 east to Harmony,complete,1.55,1682.9,-1894.08,-7.0,43.36,0.0,16.35
+Before terrain pass,Highway 401 east to Harmony,complete,2.05,1690.41,-1894.15,-7.0,62.81,0.0,16.84
+Before terrain pass,Highway 401 east to Harmony,complete,2.55,1700.6,-1894.25,-7.0,81.96,0.01,15.61
+Before terrain pass,Highway 401 east to Harmony,complete,3.06,1712.76,-1894.36,-7.0,89.73,0.01,17.55
+Before terrain pass,Highway 401 east to Harmony,complete,3.58,1726.63,-1894.5,-7.0,102.44,0.02,16.46
+Before terrain pass,Highway 401 east to Harmony,complete,4.08,1741.78,-1894.64,-7.0,114.18,0.02,16.47
+Before terrain pass,Highway 401 east to Harmony,complete,4.6,1758.94,-1894.81,-7.01,122.23,0.03,16.64
+Before terrain pass,Highway 401 east to Harmony,complete,5.11,1776.57,-1894.98,-7.01,123.12,0.04,16.91
+Before terrain pass,Highway 401 east to Harmony,complete,5.63,1794.24,-1895.15,-7.01,123.29,0.04,17.14
+Before terrain pass,Highway 401 east to Harmony,complete,6.15,1811.94,-1895.32,-7.01,123.33,0.05,16.28
+Before terrain pass,Highway 401 east to Harmony,complete,6.66,1829.64,-1895.5,-7.01,123.34,0.06,17.66
+Before terrain pass,Highway 401 east to Harmony,complete,7.18,1847.34,-1895.67,-7.01,123.34,0.07,16.85
+Before terrain pass,Highway 401 east to Harmony,complete,7.68,1864.47,-1895.84,-7.01,123.34,0.07,16.73
+Before terrain pass,Highway 401 east to Harmony,complete,8.18,1881.6,-1896.0,-7.01,123.34,0.08,17.44
+Before terrain pass,Highway 401 east to Harmony,complete,8.7,1899.18,-1896.21,-7.01,123.34,-0.46,16.89
+Before terrain pass,Highway 401 east to Harmony,complete,9.21,1916.88,-1896.64,-7.02,123.34,-1.31,16.84
+Before terrain pass,Highway 401 east to Harmony,complete,9.71,1934.0,-1897.44,-7.02,123.33,-1.74,16.36
+Before terrain pass,Highway 401 east to Harmony,complete,10.23,1951.64,-1898.73,-7.03,123.33,-1.73,16.62
+Before terrain pass,Highway 401 east to Harmony,complete,10.73,1968.71,-1900.28,-7.03,123.34,-1.41,16.72
+Before terrain pass,Highway 401 east to Harmony,complete,11.25,1986.32,-1902.05,-7.04,123.34,-0.92,16.43
+Before terrain pass,Highway 401 east to Harmony,complete,11.76,2003.94,-1903.86,-7.04,123.34,-0.38,17.07
+Before terrain pass,Highway 401 east to Harmony,complete,12.26,2020.96,-1905.62,-7.05,123.34,0.15,17.15
+Before terrain pass,Highway 401 east to Harmony,complete,12.77,2038.29,-1907.36,-7.05,123.34,0.63,17.12
+Before terrain pass,Highway 401 east to Harmony,complete,13.27,2055.36,-1908.96,-7.05,123.34,1.0,16.57
+Before terrain pass,Highway 401 east to Harmony,complete,13.79,2072.99,-1910.46,-7.06,123.34,1.08,16.73
+Before terrain pass,Highway 401 east to Harmony,complete,14.29,2090.07,-1911.85,-7.07,123.34,0.56,17.32
+Before terrain pass,Highway 401 east to Harmony,complete,14.79,2107.14,-1913.23,-7.07,123.34,0.02,16.12
+Before terrain pass,Highway 401 east to Harmony,complete,15.3,2124.78,-1914.69,-7.08,123.34,-0.51,16.16
+Before terrain pass,Highway 401 east to Harmony,complete,15.82,2142.42,-1916.24,-7.09,123.34,-0.93,16.97
+Before terrain pass,Highway 401 east to Harmony,complete,16.32,2159.47,-1917.92,-7.09,123.34,-1.17,17.49
+Before terrain pass,Highway 401 east to Harmony,complete,16.84,2177.06,-1919.85,-7.1,123.34,-1.22,16.99
+Before terrain pass,Highway 401 east to Harmony,complete,17.35,2194.64,-1921.96,-7.11,123.34,-1.08,16.27
+Before terrain pass,Highway 401 east to Harmony,complete,17.85,2211.64,-1924.11,-7.11,123.34,-0.85,16.73
+Before terrain pass,Highway 401 east to Harmony,complete,18.37,2229.18,-1926.44,-7.12,123.34,-0.5,16.35
+Before terrain pass,Highway 401 east to Harmony,complete,18.87,2246.1,-1929.13,-7.13,123.31,-1.81,16.72
+Before terrain pass,Highway 401 east to Harmony,complete,19.39,2263.43,-1932.7,-7.15,123.3,-2.35,16.93
+Before terrain pass,Highway 401 east to Harmony,complete,19.89,2280.04,-1936.88,-7.16,123.32,-2.13,19.92
+Before terrain pass,Highway 401 east to Harmony,complete,20.4,2297.1,-1941.61,-7.17,123.34,-1.49,16.44
+Before terrain pass,Highway 401 east to Harmony,complete,20.92,2314.13,-1946.47,-7.19,123.35,-0.7,17.32
+Before terrain pass,Highway 401 east to Harmony,complete,21.44,2331.14,-1951.34,-7.2,123.35,0.1,17.61
+Before terrain pass,Highway 401 east to Harmony,complete,21.95,2348.18,-1956.14,-7.21,123.35,0.82,16.23
+Before terrain pass,Highway 401 east to Harmony,complete,22.46,2364.73,-1960.59,-7.23,123.34,1.31,17.34
+Before terrain pass,Highway 401 east to Harmony,complete,22.97,2381.89,-1964.95,-7.24,123.35,1.33,16.95
+Before terrain pass,Highway 401 east to Harmony,complete,23.49,2399.07,-1969.17,-7.25,123.35,0.83,17.45
+Before terrain pass,Highway 401 east to Harmony,complete,23.99,2415.73,-1973.23,-7.27,123.35,0.31,16.84
+Before terrain pass,Highway 401 east to Harmony,complete,24.5,2432.92,-1977.42,-7.28,123.35,-0.22,16.52
+Before terrain pass,Highway 401 east to Harmony,complete,25.02,2450.1,-1981.67,-7.3,123.35,-0.69,17.3
+Before terrain pass,Highway 401 east to Harmony,complete,25.52,2466.72,-1985.9,-7.31,123.35,-1.03,17.65
+Before terrain pass,Highway 401 east to Harmony,complete,26.04,2483.81,-1990.46,-7.32,123.35,-1.18,16.09
+Before terrain pass,Highway 401 east to Harmony,complete,26.54,2500.27,-1995.22,-7.34,123.33,-1.63,18.0
+Before terrain pass,Highway 401 east to Harmony,complete,27.04,2516.54,-2000.56,-7.35,123.32,-2.08,19.48
+Before terrain pass,Highway 401 east to Harmony,complete,27.55,2533.16,-2006.64,-7.37,123.33,-1.94,16.39
+Before terrain pass,Highway 401 east to Harmony,complete,28.07,2549.66,-2013.06,-7.38,123.34,-1.43,16.49
+Before terrain pass,Highway 401 east to Harmony,complete,28.59,2566.1,-2019.63,-7.4,123.35,-0.77,17.67
+Before terrain pass,Highway 401 east to Harmony,complete,29.09,2582.01,-2026.0,-7.41,123.35,-0.11,18.01
+Before terrain pass,Highway 401 east to Harmony,complete,29.6,2598.32,-2032.5,-7.43,123.35,0.53,15.94
+Before terrain pass,Highway 401 east to Harmony,complete,30.1,2614.29,-2038.74,-7.44,123.35,1.04,16.42
+Before terrain pass,Highway 401 east to Harmony,complete,30.62,2630.85,-2044.96,-7.46,123.35,1.33,15.73
+Before terrain pass,Highway 401 east to Harmony,complete,31.12,2646.97,-2050.74,-7.48,123.35,1.36,16.46
+Final,Highway 401 east to Harmony,complete,0.02,1674.95,-1894.0,-4.57,0.0,0.0,16.12
+Final,Highway 401 east to Harmony,complete,0.53,1675.6,-1894.01,-4.58,10.15,0.0,17.54
+Final,Highway 401 east to Harmony,complete,1.05,1678.1,-1894.03,-4.58,23.96,0.0,17.27
+Final,Highway 401 east to Harmony,complete,1.55,1682.89,-1894.08,-4.58,43.36,0.0,16.93
+Final,Highway 401 east to Harmony,complete,2.07,1690.7,-1894.15,-4.58,63.44,0.01,16.34
+Final,Highway 401 east to Harmony,complete,2.58,1701.36,-1894.26,-4.58,83.19,0.01,15.93
+Final,Highway 401 east to Harmony,complete,3.08,1713.31,-1894.38,-4.58,90.66,0.02,16.74
+Final,Highway 401 east to Harmony,complete,3.58,1726.85,-1894.52,-4.58,102.95,0.04,16.99
+Final,Highway 401 east to Harmony,complete,4.09,1742.18,-1894.68,-4.58,114.75,0.05,17.55
+Final,Highway 401 east to Harmony,complete,4.59,1758.83,-1894.85,-4.58,122.26,0.07,17.04
+Final,Highway 401 east to Harmony,complete,5.09,1775.78,-1895.02,-4.58,123.11,0.09,17.72
+Final,Highway 401 east to Harmony,complete,5.6,1793.46,-1895.21,-4.59,123.29,0.1,17.01
+Final,Highway 401 east to Harmony,complete,6.12,1811.17,-1895.39,-4.59,123.33,0.12,16.53
+Final,Highway 401 east to Harmony,complete,6.64,1828.86,-1895.57,-4.59,123.34,0.13,16.93
+Final,Highway 401 east to Harmony,complete,7.14,1845.99,-1895.74,-4.59,123.34,0.15,17.79
+Final,Highway 401 east to Harmony,complete,7.65,1863.69,-1895.91,-4.59,123.34,0.16,15.89
+Final,Highway 401 east to Harmony,complete,8.15,1880.82,-1896.07,-4.59,123.34,0.16,15.83
+Final,Highway 401 east to Harmony,complete,8.66,1898.23,-1896.27,-4.6,123.34,-0.34,16.24
+Final,Highway 401 east to Harmony,complete,9.18,1915.93,-1896.65,-4.6,123.34,-1.23,16.68
+Final,Highway 401 east to Harmony,complete,9.68,1933.05,-1897.4,-4.61,123.33,-1.72,16.89
+Final,Highway 401 east to Harmony,complete,10.19,1950.42,-1898.61,-4.62,123.33,-1.76,16.96
+Final,Highway 401 east to Harmony,complete,10.69,1967.48,-1900.13,-4.63,123.34,-1.47,16.84
+Final,Highway 401 east to Harmony,complete,11.19,1984.53,-1901.83,-4.63,123.34,-1.01,17.52
+Final,Highway 401 east to Harmony,complete,11.7,2002.15,-1903.64,-4.64,123.35,-0.47,16.54
+Final,Highway 401 east to Harmony,complete,12.2,2019.19,-1905.4,-4.65,123.35,0.06,16.85
+Final,Highway 401 east to Harmony,complete,12.72,2036.79,-1907.18,-4.66,123.35,0.57,16.67
+Final,Highway 401 east to Harmony,complete,13.23,2054.13,-1908.83,-4.66,123.34,0.96,16.53
+Final,Highway 401 east to Harmony,complete,13.75,2071.77,-1910.36,-4.67,123.34,1.11,16.52
+Final,Highway 401 east to Harmony,complete,14.25,2088.84,-1911.76,-4.68,123.35,0.6,16.94
+Final,Highway 401 east to Harmony,complete,14.76,2106.49,-1913.2,-4.7,123.35,0.06,17.43
+Final,Highway 401 east to Harmony,complete,15.26,2123.57,-1914.61,-4.71,123.35,-0.45,17.18
+Final,Highway 401 east to Harmony,complete,15.79,2141.54,-1916.19,-4.72,123.35,-0.88,27.35
+Final,Highway 401 east to Harmony,complete,16.3,2158.82,-1917.88,-4.73,123.35,-1.14,17.76
+Final,Highway 401 east to Harmony,complete,16.81,2176.41,-1919.79,-4.74,123.35,-1.21,16.06
+Final,Highway 401 east to Harmony,complete,17.31,2193.44,-1921.81,-4.76,123.35,-1.1,15.77
+Final,Highway 401 east to Harmony,complete,17.82,2210.58,-1923.96,-4.76,123.35,-0.87,16.94
+Final,Highway 401 east to Harmony,complete,18.34,2227.64,-1926.21,-4.78,123.35,-0.55,15.94
+Final,Highway 401 east to Harmony,complete,18.85,2244.83,-1928.88,-4.8,123.33,-1.75,25.91
+Final,Highway 401 east to Harmony,complete,19.36,2261.76,-1932.31,-4.83,123.31,-2.34,15.86
+Final,Highway 401 east to Harmony,complete,19.87,2278.66,-1936.52,-4.85,123.33,-2.17,12.88
+Final,Highway 401 east to Harmony,complete,20.38,2295.72,-1941.22,-4.88,123.35,-1.54,16.86
+Final,Highway 401 east to Harmony,complete,20.88,2312.19,-1945.93,-4.9,123.36,-0.78,17.74
+Final,Highway 401 east to Harmony,complete,21.4,2329.22,-1950.81,-4.93,123.36,0.02,17.53
+Final,Highway 401 east to Harmony,complete,21.91,2345.97,-1955.55,-4.95,123.36,0.75,16.36
+Final,Highway 401 east to Harmony,complete,22.42,2363.07,-1960.17,-4.98,123.35,1.29,17.3
+Final,Highway 401 east to Harmony,complete,22.94,2380.22,-1964.54,-5.0,123.36,1.38,18.02
+Final,Highway 401 east to Harmony,complete,23.46,2397.41,-1968.77,-5.03,123.36,0.88,15.89
+Final,Highway 401 east to Harmony,complete,23.97,2414.61,-1972.95,-5.06,123.36,0.34,17.48
+Final,Highway 401 east to Harmony,complete,24.49,2431.82,-1977.14,-5.09,123.36,-0.2,16.78
+Final,Highway 401 east to Harmony,complete,24.99,2448.45,-1981.24,-5.12,123.36,-0.67,17.14
+Final,Highway 401 east to Harmony,complete,25.51,2465.61,-1985.6,-5.15,123.36,-1.03,16.32
+Final,Highway 401 east to Harmony,complete,26.01,2482.18,-1990.0,-5.17,123.36,-1.19,16.38
+Final,Highway 401 east to Harmony,complete,26.52,2499.18,-1994.89,-5.21,123.35,-1.59,16.52
+Final,Highway 401 east to Harmony,complete,27.02,2515.48,-2000.19,-5.24,123.34,-2.07,17.31
+Final,Highway 401 east to Harmony,complete,27.54,2532.11,-2006.24,-5.28,123.35,-1.96,16.83
+Final,Highway 401 east to Harmony,complete,28.04,2548.08,-2012.45,-5.31,123.36,-1.48,17.89
+Final,Highway 401 east to Harmony,complete,28.56,2564.53,-2019.0,-5.35,123.37,-0.83,16.18
+Final,Highway 401 east to Harmony,complete,29.06,2580.43,-2025.38,-5.38,123.37,-0.17,16.54
+Final,Highway 401 east to Harmony,complete,29.57,2596.88,-2031.94,-5.42,123.37,0.48,17.38
+Final,Highway 401 east to Harmony,complete,30.07,2612.84,-2038.18,-5.45,123.37,1.0,17.43
+Final,Highway 401 east to Harmony,complete,30.59,2629.4,-2044.42,-5.49,123.36,1.31,16.69
+Final,Highway 401 east to Harmony,complete,31.1,2645.52,-2050.23,-5.53,123.36,1.37,17.17
+Final,Trulls at Prince Rupert,complete,0.02,6185.79,2146.89,19.8,0.0,0.0,18.92
+Final,Trulls at Prince Rupert,complete,0.53,6185.78,2147.55,19.8,10.18,0.0,16.86
+Final,Trulls at Prince Rupert,complete,1.05,6185.74,2150.04,19.83,23.85,0.0,16.54
+Final,Trulls at Prince Rupert,complete,1.55,6185.67,2154.81,19.87,43.06,0.0,17.12
+Final,Trulls at Prince Rupert,complete,2.07,6185.56,2162.56,19.94,62.99,0.01,16.81
+Final,Trulls at Prince Rupert,complete,2.57,6185.42,2172.76,20.04,81.97,0.01,17.59
+Final,Trulls at Prince Rupert,complete,3.08,6185.24,2184.78,20.14,84.87,0.02,16.01
+Final,Trulls at Prince Rupert,complete,3.59,6185.07,2196.85,20.25,85.74,0.02,15.9
+Final,Trulls at Prince Rupert,complete,4.09,6184.9,2208.77,20.36,85.94,0.03,15.59
+Final,Trulls at Prince Rupert,complete,4.59,6184.73,2220.71,20.47,85.99,0.03,16.15
+Final,Trulls at Prince Rupert,complete,5.09,6184.56,2232.66,20.58,86.01,0.04,16.7
+Final,Trulls at Prince Rupert,complete,5.61,6184.39,2245.0,20.69,86.01,0.05,17.11
+Final,Trulls at Prince Rupert,complete,6.13,6184.21,2257.35,20.8,86.02,0.05,16.65
+Final,Trulls at Prince Rupert,complete,6.63,6184.04,2269.29,20.91,86.02,0.06,16.79
+Final,Trulls at Prince Rupert,complete,7.13,6183.87,2281.23,21.02,86.02,0.07,16.75
+Final,Trulls at Prince Rupert,complete,7.64,6183.7,2293.57,21.13,86.02,0.07,15.93
+Final,Trulls at Prince Rupert,complete,8.17,6183.52,2305.93,21.25,86.02,0.08,24.28
+Final,Trulls at Prince Rupert,complete,8.68,6183.35,2318.27,21.36,86.02,0.09,17.67
+Final,Trulls at Prince Rupert,complete,9.18,6183.18,2330.21,21.47,86.02,0.09,17.63
+Final,Trulls at Prince Rupert,complete,9.69,6183.01,2342.55,21.58,86.02,0.1,17.19
+Final,Trulls at Prince Rupert,complete,10.21,6182.83,2354.9,21.69,86.02,0.11,16.53
+Final,Trulls at Prince Rupert,complete,10.71,6182.66,2366.84,21.8,86.02,0.11,17.38
+Final,Trulls at Prince Rupert,complete,11.23,6182.48,2379.19,21.91,86.02,0.11,17.09
+Final,Trulls at Prince Rupert,complete,11.74,6182.3,2391.53,22.03,86.02,0.11,16.37
+Final,Trulls at Prince Rupert,complete,12.24,6182.12,2403.47,22.13,86.02,0.11,16.61
+Final,Trulls at Prince Rupert,complete,12.74,6181.94,2415.42,22.24,86.02,0.11,16.27
+Final,Trulls at Prince Rupert,complete,13.26,6181.75,2427.76,22.36,86.02,0.11,16.42
+Final,Trulls at Prince Rupert,complete,13.76,6181.57,2439.7,22.46,86.02,0.1,17.15
+Final,Trulls at Prince Rupert,complete,14.27,6181.39,2451.85,22.57,86.02,0.09,26.79
+Final,Trulls at Prince Rupert,complete,14.78,6181.2,2464.19,22.69,86.02,0.09,16.02
+Final,Trulls at Prince Rupert,complete,15.3,6181.01,2476.53,22.8,86.02,0.08,16.86
+Final,Trulls at Prince Rupert,complete,15.8,6180.82,2488.48,22.91,86.02,0.07,17.29
+Final,Trulls at Prince Rupert,complete,16.32,6180.63,2500.83,23.02,86.02,0.06,16.93
+Final,Trulls at Prince Rupert,complete,16.82,6180.45,2512.77,23.13,86.02,0.05,16.73
+Final,Trulls at Prince Rupert,complete,17.32,6180.26,2524.72,23.24,86.02,-0.02,17.45
+Final,Trulls at Prince Rupert,complete,17.82,6180.08,2536.66,23.35,86.02,-0.12,17.09
+Final,Trulls at Prince Rupert,complete,18.33,6179.89,2549.01,23.46,86.02,-0.21,17.12
+Final,Trulls at Prince Rupert,complete,18.85,6179.73,2561.34,23.57,86.02,-0.3,16.32
+Final,Trulls at Prince Rupert,complete,19.35,6179.58,2573.3,23.68,86.02,-0.36,17.28
+Final,Trulls at Prince Rupert,complete,19.85,6179.45,2585.24,23.79,86.02,-0.39,16.9
+Final,Trulls at Prince Rupert,complete,20.37,6179.35,2597.58,23.9,86.02,-0.41,17.37
+Final,Trulls at Prince Rupert,complete,20.88,6179.27,2609.92,24.01,86.02,-0.4,15.64
+Final,Trulls at Prince Rupert,complete,21.38,6179.21,2621.87,24.12,86.02,-0.38,16.83
+Final,Trulls at Prince Rupert,complete,21.9,6179.17,2634.22,24.23,86.02,-0.33,16.9
+Final,Trulls at Prince Rupert,complete,22.42,6179.13,2646.56,24.35,86.02,-0.28,17.32
+Final,Trulls at Prince Rupert,complete,22.93,6179.11,2658.9,24.46,86.02,-0.22,16.25
+Final,Trulls at Prince Rupert,complete,23.43,6179.08,2670.85,24.57,86.02,-0.15,16.17
+Final,Trulls at Prince Rupert,complete,23.95,6179.06,2683.2,24.68,86.02,-0.09,16.99
+Final,Trulls at Prince Rupert,complete,24.47,6179.04,2695.54,24.79,86.02,-0.02,17.09
+Final,Trulls at Prince Rupert,complete,24.98,6179.02,2707.48,24.9,86.02,0.04,16.3
+Final,Trulls at Prince Rupert,complete,25.49,6178.99,2719.63,25.01,86.02,0.1,16.22
+Final,Trulls at Prince Rupert,complete,25.99,6178.97,2731.58,25.12,86.02,0.16,16.18
+Final,Trulls at Prince Rupert,complete,26.51,6178.93,2743.92,25.23,86.02,0.22,17.2
+Final,Trulls at Prince Rupert,complete,27.01,6178.89,2755.87,25.34,86.02,0.26,17.57
+Final,Prince Rupert past number 46,complete,0.02,6174.6,2518.0,23.16,-0.0,0.0,16.75
+Final,Prince Rupert past number 46,complete,0.53,6173.93,2518.03,23.16,10.27,0.0,18.35
+Final,Prince Rupert past number 46,complete,1.05,6171.41,2518.13,23.13,24.36,0.0,16.35
+Final,Prince Rupert past number 46,complete,1.57,6166.4,2518.34,23.14,44.14,0.0,17.1
+Final,Prince Rupert past number 46,complete,2.08,6159.35,2518.64,23.15,50.3,0.01,16.43
+Final,Prince Rupert past number 46,complete,2.58,6152.34,2518.93,23.15,50.54,0.01,16.68
+Final,Prince Rupert past number 46,complete,3.1,6145.09,2519.23,23.15,50.54,0.01,17.36
+Final,Prince Rupert past number 46,complete,3.6,6138.08,2519.53,23.15,50.54,0.01,16.39
+Final,Prince Rupert past number 46,complete,4.1,6131.07,2519.82,23.16,50.54,0.02,17.04
+Final,Prince Rupert past number 46,complete,4.62,6123.82,2520.13,23.16,50.54,0.02,16.61
+Final,Prince Rupert past number 46,complete,5.13,6116.59,2520.43,23.16,49.41,0.02,16.75
+Final,Prince Rupert past number 46,complete,5.64,6110.94,2520.67,23.17,40.98,0.02,17.08
+Final,Prince Rupert past number 46,complete,6.16,6105.0,2520.92,23.17,41.56,0.03,16.82
+Final,Prince Rupert past number 46,complete,6.67,6099.04,2521.17,23.17,41.56,0.03,16.25
+Final,Prince Rupert past number 46,complete,7.17,6093.28,2521.41,23.17,41.56,0.03,16.82
+Final,Prince Rupert past number 46,complete,7.67,6087.51,2521.67,23.17,41.56,0.05,16.54
+Final,Prince Rupert past number 46,complete,8.19,6081.56,2522.22,23.18,42.1,-0.03,17.18
+Final,Prince Rupert past number 46,complete,8.71,6074.78,2523.64,23.2,50.13,-1.12,16.8
+Final,Prince Rupert past number 46,complete,9.21,6068.11,2525.78,23.23,50.51,-1.5,16.35
+Final,Prince Rupert past number 46,complete,9.72,6061.47,2528.38,23.25,50.52,-1.44,15.91
+Final,Prince Rupert past number 46,complete,10.22,6055.01,2531.14,23.27,50.52,-1.17,15.86
+Final,Prince Rupert past number 46,complete,10.73,6048.37,2534.06,23.29,50.52,-0.8,17.61
+Final,Prince Rupert past number 46,complete,11.26,6041.64,2537.04,23.32,50.52,-0.42,26.01
+Final,Prince Rupert past number 46,complete,11.77,6035.01,2539.97,23.34,50.52,-0.04,16.68
+Final,Prince Rupert past number 46,complete,12.29,6028.36,2542.87,23.36,50.52,0.3,17.76
+Final,Prince Rupert past number 46,complete,12.81,6021.68,2545.69,23.39,50.52,0.55,15.87
+Final,Prince Rupert past number 46,complete,13.31,6015.17,2548.32,23.41,50.52,0.69,16.05
+Final,Prince Rupert past number 46,complete,13.81,6008.63,2550.86,23.43,50.52,0.73,16.79
+Final,Prince Rupert past number 46,complete,14.32,6001.84,2553.4,23.46,50.52,0.69,16.98
+Final,Prince Rupert past number 46,complete,14.84,5995.03,2555.9,23.48,50.52,0.59,16.86
+Final,Prince Rupert past number 46,complete,15.34,5988.43,2558.29,23.5,50.52,0.47,17.01
+Final,Prince Rupert past number 46,complete,15.86,5981.61,2560.74,23.53,50.52,0.33,16.85
+Final,Prince Rupert past number 46,complete,16.36,5975.01,2563.11,23.55,50.52,0.19,16.35
+Final,Prince Rupert past number 46,complete,16.87,5968.18,2565.56,23.57,50.52,0.04,17.62
+Final,Prince Rupert past number 46,complete,17.39,5961.35,2567.98,23.59,50.53,0.23,17.35
+Final,Prince Rupert past number 46,complete,17.91,5954.48,2570.31,23.61,50.53,0.41,16.33
+Final,Prince Rupert past number 46,complete,18.42,5947.55,2572.45,23.63,50.53,0.81,17.13
+Final,Prince Rupert past number 46,complete,18.92,5940.78,2574.3,23.64,50.53,0.97,17.59
+Final,Prince Rupert past number 46,complete,19.43,5933.97,2575.98,23.66,50.53,0.96,18.16
+Final,Prince Rupert past number 46,complete,19.94,5926.86,2577.41,23.67,50.53,0.63,16.67
+Final,Prince Rupert past number 46,complete,20.46,5919.66,2578.25,23.68,50.52,1.17,17.06
+Final,Prince Rupert past number 46,complete,20.97,5912.42,2578.55,23.68,50.53,1.39,16.56
+Final,Prince Rupert past number 46,complete,21.47,5905.4,2578.51,23.68,50.54,1.28,16.92
+Final,Prince Rupert past number 46,complete,21.99,5898.15,2578.25,23.68,50.53,0.94,17.58
+Final,Prince Rupert past number 46,complete,22.49,5891.15,2577.72,23.68,50.54,0.98,16.94
+Final,Prince Rupert past number 46,complete,23.01,5883.95,2576.91,23.67,50.54,1.08,16.81
+Final,Prince Rupert past number 46,complete,23.52,5876.76,2575.91,23.66,50.54,0.99,17.61
+Final,Prince Rupert past number 46,complete,24.03,5869.82,2574.85,23.65,50.54,0.81,17.82
+Final,Prince Rupert past number 46,complete,24.54,5862.67,2573.67,23.64,50.54,0.53,16.18
+Final,Prince Rupert past number 46,complete,25.04,5855.77,2572.38,23.63,50.54,0.72,16.79
+Final,Prince Rupert past number 46,complete,25.54,5848.91,2570.89,23.61,50.55,0.9,17.02
+Final,Prince Rupert past number 46,complete,26.06,5841.86,2569.19,23.6,50.55,0.92,16.34
+Final,Prince Rupert past number 46,complete,26.56,5835.08,2567.34,23.58,50.54,0.74,15.59
+Final,Prince Rupert past number 46,complete,27.07,5828.3,2565.14,23.56,50.55,1.0,16.49
+Final,Prince Rupert past number 46,complete,27.58,5821.52,2562.55,23.54,50.55,1.18,16.97
+Final,Prince Rupert past number 46,complete,28.1,5814.84,2559.73,23.51,50.55,1.1,17.44
+Final,Prince Rupert past number 46,complete,28.62,5808.31,2556.57,23.48,50.55,0.65,15.96
+Final,Prince Rupert past number 46,complete,29.12,5802.24,2553.05,23.45,50.55,1.22,16.24
+Final,Prince Rupert past number 46,complete,29.63,5796.21,2549.02,23.42,50.56,1.34,16.84
+Final,Prince Rupert past number 46,complete,30.15,5790.33,2544.76,23.38,50.56,1.19,17.55
+Before 40-lot adjustment,401 end to end,complete,0.02,-1722.0,-1895.0,-11.28,0.0,-0.0,16.4
+Before 40-lot adjustment,401 end to end,complete,0.53,-1721.33,-1895.0,-11.28,10.23,0.0,16.17
+Before 40-lot adjustment,401 end to end,complete,1.05,-1718.82,-1895.0,-11.29,24.11,0.0,16.84
+Before 40-lot adjustment,401 end to end,complete,1.55,-1714.0,-1895.0,-11.28,43.54,0.0,17.23
+Before 40-lot adjustment,401 end to end,complete,2.07,-1706.17,-1895.0,-11.28,63.61,0.01,16.47
+Before 40-lot adjustment,401 end to end,complete,2.57,-1695.87,-1895.0,-11.28,82.73,0.01,17.02
+Before 40-lot adjustment,401 end to end,complete,3.07,-1683.93,-1895.0,-11.28,90.4,0.02,16.47
+Before 40-lot adjustment,401 end to end,complete,3.57,-1670.43,-1895.0,-11.28,102.68,0.02,16.8
+Before 40-lot adjustment,401 end to end,complete,4.07,-1655.0,-1895.0,-11.28,114.6,0.03,16.39
+Before 40-lot adjustment,401 end to end,complete,4.57,-1638.36,-1895.01,-11.28,122.24,0.04,16.68
+Before 40-lot adjustment,401 end to end,complete,5.09,-1620.72,-1895.01,-11.28,123.12,0.05,16.51
+Before 40-lot adjustment,401 end to end,complete,5.59,-1603.62,-1895.01,-11.28,123.28,0.06,16.83
+Before 40-lot adjustment,401 end to end,complete,6.1,-1586.2,-1895.02,-11.28,123.33,0.07,17.09
+Before 40-lot adjustment,401 end to end,complete,6.6,-1569.08,-1895.02,-11.28,123.34,0.09,17.2
+Before 40-lot adjustment,401 end to end,complete,7.12,-1551.37,-1895.03,-11.28,123.34,0.1,16.97
+Before 40-lot adjustment,401 end to end,complete,7.63,-1533.67,-1895.03,-11.28,123.34,0.11,16.99
+Before 40-lot adjustment,401 end to end,complete,8.15,-1515.96,-1895.03,-11.28,123.34,0.12,17.01
+Before 40-lot adjustment,401 end to end,complete,8.67,-1498.27,-1895.04,-11.28,123.34,0.13,17.11
+Before 40-lot adjustment,401 end to end,complete,9.18,-1480.57,-1895.04,-11.28,123.34,0.14,16.34
+Before 40-lot adjustment,401 end to end,complete,9.68,-1463.44,-1895.05,-11.28,123.34,0.15,17.05
+Before 40-lot adjustment,401 end to end,complete,10.2,-1445.73,-1895.05,-11.28,123.34,0.16,17.34
+Before 40-lot adjustment,401 end to end,complete,10.72,-1428.03,-1895.05,-11.28,123.34,0.17,16.42
+Before 40-lot adjustment,401 end to end,complete,11.23,-1410.33,-1895.04,-11.28,123.34,0.17,16.91
+Before 40-lot adjustment,401 end to end,complete,11.73,-1393.19,-1895.03,-11.28,123.34,0.17,16.45
+Before 40-lot adjustment,401 end to end,complete,12.25,-1375.5,-1895.02,-11.28,123.34,0.16,16.87
+Before 40-lot adjustment,401 end to end,complete,12.75,-1358.35,-1895.01,-11.28,123.34,0.16,16.17
+Before 40-lot adjustment,401 end to end,complete,13.27,-1340.66,-1894.99,-11.28,123.34,0.14,16.26
+Before 40-lot adjustment,401 end to end,complete,13.77,-1323.53,-1894.97,-11.28,123.34,0.13,16.66
+Before 40-lot adjustment,401 end to end,complete,14.27,-1306.4,-1894.95,-11.28,123.34,0.12,16.8
+Before 40-lot adjustment,401 end to end,complete,14.78,-1288.7,-1894.93,-11.28,123.34,0.1,17.22
+Before 40-lot adjustment,401 end to end,complete,15.3,-1270.99,-1894.9,-11.28,123.34,0.09,17.29
+Before 40-lot adjustment,401 end to end,complete,15.82,-1253.29,-1894.88,-11.28,123.34,0.07,16.41
+Before 40-lot adjustment,401 end to end,complete,16.33,-1235.6,-1894.86,-11.28,123.34,0.05,16.92
+Before 40-lot adjustment,401 end to end,complete,16.85,-1217.89,-1894.83,-11.28,123.34,0.03,17.12
+Before 40-lot adjustment,401 end to end,complete,17.36,-1200.76,-1894.81,-11.28,123.34,0.02,16.82
+Before 40-lot adjustment,401 end to end,complete,17.86,-1183.62,-1894.78,-11.28,123.34,0.0,16.99
+Before 40-lot adjustment,401 end to end,complete,18.37,-1165.93,-1894.76,-11.28,123.34,-0.02,16.59
+Before 40-lot adjustment,401 end to end,complete,18.89,-1148.23,-1894.73,-11.28,123.34,-0.03,17.39
+Before 40-lot adjustment,401 end to end,complete,19.41,-1130.52,-1894.71,-11.28,123.34,-0.05,17.19
+Before 40-lot adjustment,401 end to end,complete,19.92,-1112.82,-1894.69,-11.28,123.34,-0.07,15.93
+Before 40-lot adjustment,401 end to end,complete,20.42,-1095.69,-1894.66,-11.28,123.34,-0.08,16.55
+Before 40-lot adjustment,401 end to end,complete,20.92,-1078.56,-1894.64,-11.28,123.34,-0.1,16.65
+Before 40-lot adjustment,401 end to end,complete,21.44,-1060.86,-1894.63,-11.28,123.34,-0.11,16.29
+Before 40-lot adjustment,401 end to end,complete,21.94,-1043.73,-1894.61,-11.28,123.34,-0.12,16.67
+Before 40-lot adjustment,401 end to end,complete,22.44,-1026.6,-1894.59,-11.28,123.34,-0.13,17.07
+Before 40-lot adjustment,401 end to end,complete,22.95,-1009.23,-1894.58,-11.28,123.34,-0.13,19.65
+Before 40-lot adjustment,401 end to end,complete,23.46,-991.76,-1894.57,-11.28,123.34,-0.14,17.52
+Before 40-lot adjustment,401 end to end,complete,23.96,-974.64,-1894.56,-11.28,123.34,-0.14,17.78
+Before 40-lot adjustment,401 end to end,complete,24.47,-956.93,-1894.56,-11.28,123.34,-0.14,15.91
+Before 40-lot adjustment,401 end to end,complete,24.97,-939.8,-1894.55,-11.28,123.34,-0.13,15.73
+Before 40-lot adjustment,401 end to end,complete,25.49,-922.1,-1894.55,-11.28,123.34,-0.13,16.78
+Before 40-lot adjustment,401 end to end,complete,25.99,-904.97,-1894.55,-11.28,123.34,-0.12,16.5
+Before 40-lot adjustment,401 end to end,complete,26.51,-887.36,-1894.55,-11.28,123.34,-0.11,17.0
+Before 40-lot adjustment,401 end to end,complete,27.01,-870.22,-1894.56,-11.28,123.34,-0.1,17.08
+Before 40-lot adjustment,401 end to end,complete,27.52,-852.53,-1894.56,-11.28,123.34,-0.09,16.0
+Before 40-lot adjustment,401 end to end,complete,28.02,-835.4,-1894.57,-11.28,123.34,-0.07,17.04
+Before 40-lot adjustment,401 end to end,complete,28.54,-817.7,-1894.58,-11.28,123.34,-0.06,16.64
+Before 40-lot adjustment,401 end to end,complete,29.06,-800.0,-1894.58,-11.28,123.34,-0.05,17.2
+Before 40-lot adjustment,401 end to end,complete,29.57,-782.29,-1894.59,-11.28,123.34,-0.03,16.45
+Before 40-lot adjustment,401 end to end,complete,30.09,-764.59,-1894.6,-11.28,123.34,-0.02,16.84
+Before 40-lot adjustment,401 end to end,complete,30.59,-747.46,-1894.6,-11.28,123.34,-0.0,17.66
+Before 40-lot adjustment,401 end to end,complete,31.11,-729.76,-1894.61,-11.28,123.34,0.01,16.91
+Before 40-lot adjustment,401 end to end,complete,31.62,-712.06,-1894.62,-11.28,123.34,0.02,16.59
+Before 40-lot adjustment,401 end to end,complete,32.12,-694.92,-1894.63,-11.28,123.34,0.04,16.15
+Before 40-lot adjustment,401 end to end,complete,32.62,-677.8,-1894.63,-11.28,123.34,0.05,16.94
+Before 40-lot adjustment,401 end to end,complete,33.14,-660.1,-1894.64,-11.28,123.34,0.07,17.09
+Before 40-lot adjustment,401 end to end,complete,33.64,-642.95,-1894.65,-11.28,123.34,0.08,17.25
+Before 40-lot adjustment,401 end to end,complete,34.16,-625.26,-1894.65,-11.28,123.34,0.09,17.4
+Before 40-lot adjustment,401 end to end,complete,34.66,-608.13,-1894.66,-11.28,123.34,0.11,14.69
+Before 40-lot adjustment,401 end to end,complete,35.17,-590.42,-1894.67,-11.28,123.34,0.12,16.84
+Before 40-lot adjustment,401 end to end,complete,35.68,-573.28,-1894.68,-11.25,123.27,0.14,19.23
+Before 40-lot adjustment,401 end to end,complete,36.18,-555.9,-1894.68,-10.81,123.08,0.15,16.49
+Before 40-lot adjustment,401 end to end,complete,36.7,-539.38,-1894.69,-10.42,123.04,0.16,45.26
+Before 40-lot adjustment,401 end to end,complete,37.21,-520.83,-1894.69,-9.99,123.03,0.17,17.82
+Before 40-lot adjustment,401 end to end,complete,37.73,-503.18,-1894.69,-9.58,123.03,0.17,16.51
+Before 40-lot adjustment,401 end to end,complete,38.23,-486.1,-1894.68,-9.18,123.03,0.18,17.38
+Before 40-lot adjustment,401 end to end,complete,38.73,-469.02,-1894.67,-8.79,123.03,0.17,16.72
+Before 40-lot adjustment,401 end to end,complete,39.25,-451.37,-1894.66,-8.38,123.03,0.17,17.18
+Before 40-lot adjustment,401 end to end,complete,39.76,-433.7,-1894.64,-7.97,123.03,0.16,15.7
+Before 40-lot adjustment,401 end to end,complete,40.26,-416.63,-1894.62,-7.57,123.03,0.15,17.52
+Before 40-lot adjustment,401 end to end,complete,40.76,-399.54,-1894.6,-7.17,123.03,0.13,16.55
+Before 40-lot adjustment,401 end to end,complete,41.28,-381.89,-1894.58,-6.76,123.03,0.12,17.84
+Before 40-lot adjustment,401 end to end,complete,41.78,-364.81,-1894.56,-6.37,123.03,0.1,17.29
+Before 40-lot adjustment,401 end to end,complete,42.29,-347.16,-1894.54,-5.96,123.03,0.09,16.65
+Before 40-lot adjustment,401 end to end,complete,42.81,-329.5,-1894.51,-5.55,123.03,0.07,17.06
+Before 40-lot adjustment,401 end to end,complete,43.31,-312.42,-1894.49,-5.15,123.03,0.05,17.58
+Before 40-lot adjustment,401 end to end,complete,43.83,-294.77,-1894.46,-4.74,123.03,0.04,16.37
+Before 40-lot adjustment,401 end to end,complete,44.33,-277.69,-1894.44,-4.59,123.18,0.02,16.31
+Before 40-lot adjustment,401 end to end,complete,44.83,-260.42,-1894.42,-4.58,123.3,0.0,8.83
+Before 40-lot adjustment,401 end to end,complete,45.35,-242.87,-1894.39,-4.58,123.33,-0.02,16.79
+Before 40-lot adjustment,401 end to end,complete,45.86,-225.16,-1894.37,-4.58,123.34,-0.03,17.25
+Before 40-lot adjustment,401 end to end,complete,46.37,-207.75,-1894.34,-4.58,123.34,-0.05,17.07
+Before 40-lot adjustment,401 end to end,complete,46.89,-190.05,-1894.32,-4.58,123.34,-0.07,16.82
+Before 40-lot adjustment,401 end to end,complete,47.39,-172.92,-1894.3,-4.58,123.34,-0.08,17.14
+Before 40-lot adjustment,401 end to end,complete,47.9,-155.22,-1894.28,-4.58,123.34,-0.09,17.35
+Before 40-lot adjustment,401 end to end,complete,48.4,-138.08,-1894.26,-4.58,123.34,-0.11,17.4
+Before 40-lot adjustment,401 end to end,complete,48.91,-120.66,-1894.24,-4.58,123.34,-0.12,17.11
+Before 40-lot adjustment,401 end to end,complete,49.43,-102.96,-1894.23,-4.58,123.34,-0.12,17.36
+Before 40-lot adjustment,401 end to end,complete,49.95,-85.27,-1894.21,-4.58,123.34,-0.13,16.68
+Before 40-lot adjustment,401 end to end,complete,50.45,-67.85,-1894.2,-4.58,123.34,-0.14,17.61
+Before 40-lot adjustment,401 end to end,complete,50.97,-50.14,-1894.19,-4.58,123.34,-0.14,18.23
+Before 40-lot adjustment,401 end to end,complete,51.49,-32.45,-1894.19,-4.58,123.34,-0.14,16.62
+Before 40-lot adjustment,401 end to end,complete,51.99,-15.03,-1894.18,-4.58,123.34,-0.13,16.39
+Before 40-lot adjustment,401 end to end,complete,52.51,2.67,-1894.18,-4.58,123.34,-0.13,16.76
+Before 40-lot adjustment,401 end to end,complete,53.01,19.8,-1894.18,-4.58,123.34,-0.15,16.54
+Before 40-lot adjustment,401 end to end,complete,53.53,37.5,-1894.19,-4.58,123.34,-0.16,16.2
+Before 40-lot adjustment,401 end to end,complete,54.04,54.34,-1894.2,-4.58,123.34,-0.17,39.18
+Before 40-lot adjustment,401 end to end,complete,54.55,71.7,-1894.21,-4.58,123.34,-0.18,16.26
+Before 40-lot adjustment,401 end to end,complete,55.05,88.84,-1894.23,-4.58,123.34,-0.18,17.32
+Before 40-lot adjustment,401 end to end,complete,55.55,105.97,-1894.25,-4.58,123.34,-0.18,18.48
+Before 40-lot adjustment,401 end to end,complete,56.07,123.66,-1894.27,-4.58,123.34,-0.17,15.36
+Before 40-lot adjustment,401 end to end,complete,56.57,140.81,-1894.3,-4.58,123.34,-0.16,16.21
+Before 40-lot adjustment,401 end to end,complete,57.08,158.5,-1894.33,-4.58,123.34,-0.15,16.99
+Before 40-lot adjustment,401 end to end,complete,57.6,176.2,-1894.36,-4.58,123.34,-0.14,17.28
+Before 40-lot adjustment,401 end to end,complete,58.1,193.33,-1894.4,-4.58,123.34,-0.12,16.98
+Before 40-lot adjustment,401 end to end,complete,58.6,210.47,-1894.44,-4.58,123.34,-0.1,17.32
+Before 40-lot adjustment,401 end to end,complete,59.12,228.16,-1894.48,-4.58,123.34,-0.08,16.03
+Before 40-lot adjustment,401 end to end,complete,59.62,245.29,-1894.51,-4.58,123.34,-0.06,16.94
+Before 40-lot adjustment,401 end to end,complete,60.12,262.42,-1894.55,-4.58,123.34,-0.04,16.5
+Before 40-lot adjustment,401 end to end,complete,60.63,280.13,-1894.59,-4.58,123.34,-0.02,17.09
+Before 40-lot adjustment,401 end to end,complete,61.14,297.56,-1894.63,-4.58,123.34,-0.0,16.89
+Before 40-lot adjustment,401 end to end,complete,61.66,315.26,-1894.67,-4.58,123.34,0.02,17.23
+Before 40-lot adjustment,401 end to end,complete,62.17,332.95,-1894.71,-4.58,123.34,0.04,15.7
+Before 40-lot adjustment,401 end to end,complete,62.67,350.07,-1894.75,-4.58,123.34,0.06,16.65
+Before 40-lot adjustment,401 end to end,complete,63.18,367.49,-1894.79,-4.58,123.34,0.08,16.21
+Before 40-lot adjustment,401 end to end,complete,63.68,384.63,-1894.83,-4.58,123.34,0.1,15.64
+Before 40-lot adjustment,401 end to end,complete,64.2,402.32,-1894.87,-4.58,123.34,0.12,16.91
+Before 40-lot adjustment,401 end to end,complete,64.7,419.46,-1894.91,-4.58,123.34,0.14,16.72
+Before 40-lot adjustment,401 end to end,complete,65.22,437.17,-1894.95,-4.58,123.34,0.16,17.02
+Before 40-lot adjustment,401 end to end,complete,65.72,454.3,-1894.98,-4.58,123.34,0.18,16.95
+Before 40-lot adjustment,401 end to end,complete,66.23,472.0,-1895.01,-4.58,123.34,0.19,17.08
+Before 40-lot adjustment,401 end to end,complete,66.75,489.7,-1895.04,-4.58,123.34,0.2,16.34
+Before 40-lot adjustment,401 end to end,complete,67.27,507.4,-1895.06,-4.58,123.34,0.2,16.17
+Before 40-lot adjustment,401 end to end,complete,67.77,524.53,-1895.08,-4.58,123.34,0.2,17.25
+Before 40-lot adjustment,401 end to end,complete,68.28,542.23,-1895.09,-4.58,123.34,0.19,16.66
+Before 40-lot adjustment,401 end to end,complete,68.78,559.37,-1895.1,-4.58,123.34,0.18,15.83
+Before 40-lot adjustment,401 end to end,complete,69.3,577.06,-1895.1,-4.58,123.34,0.17,17.29
+Before 40-lot adjustment,401 end to end,complete,69.82,594.77,-1895.11,-4.58,123.34,0.15,16.5
+Before 40-lot adjustment,401 end to end,complete,70.33,612.47,-1895.11,-4.58,123.34,0.13,17.76
+Before 40-lot adjustment,401 end to end,complete,70.84,629.88,-1895.1,-4.58,123.34,0.11,13.89
+Before 40-lot adjustment,401 end to end,complete,71.34,647.01,-1895.1,-4.58,123.34,0.15,17.08
+Before 40-lot adjustment,401 end to end,complete,71.84,664.15,-1895.09,-4.58,123.34,0.22,17.5
+Before 40-lot adjustment,401 end to end,complete,72.36,681.85,-1895.07,-4.58,123.34,0.28,17.28
+Before 40-lot adjustment,401 end to end,complete,72.87,699.55,-1895.04,-4.58,123.34,0.33,16.49
+Before 40-lot adjustment,401 end to end,complete,73.37,716.68,-1894.99,-4.58,123.34,0.36,16.12
+Before 40-lot adjustment,401 end to end,complete,73.89,734.38,-1894.93,-4.58,123.34,0.38,16.07
+Before 40-lot adjustment,401 end to end,complete,74.39,751.51,-1894.85,-4.58,123.34,0.38,16.11
+Before 40-lot adjustment,401 end to end,complete,74.89,768.64,-1894.75,-4.58,123.34,0.36,17.31
+Before 40-lot adjustment,401 end to end,complete,75.41,786.34,-1894.64,-4.58,123.34,0.32,16.6
+Before 40-lot adjustment,401 end to end,complete,75.91,803.47,-1894.52,-4.58,123.34,0.28,16.62
+Before 40-lot adjustment,401 end to end,complete,76.42,821.17,-1894.39,-4.58,123.34,0.23,16.81
+Before 40-lot adjustment,401 end to end,complete,76.94,838.87,-1894.25,-4.58,123.34,0.17,16.55
+Before 40-lot adjustment,401 end to end,complete,77.44,856.01,-1894.12,-4.58,123.34,0.12,16.73
+Before 40-lot adjustment,401 end to end,complete,77.94,873.13,-1893.98,-4.58,123.34,0.09,16.01
+Before 40-lot adjustment,401 end to end,complete,78.44,890.26,-1893.85,-4.58,123.34,0.06,16.14
+Before 40-lot adjustment,401 end to end,complete,78.94,907.4,-1893.71,-4.58,123.34,0.03,16.84
+Before 40-lot adjustment,401 end to end,complete,79.44,924.52,-1893.58,-4.58,123.34,0.0,15.78
+Before 40-lot adjustment,401 end to end,complete,79.96,942.23,-1893.44,-4.58,123.34,-0.03,17.66
+Before 40-lot adjustment,401 end to end,complete,80.47,959.93,-1893.3,-4.57,123.34,-0.05,15.8
+Before 40-lot adjustment,401 end to end,complete,80.97,977.06,-1893.17,-4.57,123.34,-0.08,16.92
+Before 40-lot adjustment,401 end to end,complete,81.49,994.76,-1893.03,-4.57,123.34,-0.11,16.47
+Before 40-lot adjustment,401 end to end,complete,82.01,1012.46,-1892.9,-4.57,123.34,-0.13,17.79
+Before 40-lot adjustment,401 end to end,complete,82.52,1030.16,-1892.77,-4.57,123.34,-0.15,16.62
+Before 40-lot adjustment,401 end to end,complete,83.02,1047.3,-1892.64,-4.57,123.34,-0.17,17.11
+Before 40-lot adjustment,401 end to end,complete,83.54,1065.0,-1892.52,-4.57,123.34,-0.18,16.36
+Before 40-lot adjustment,401 end to end,complete,84.06,1082.7,-1892.4,-4.57,123.34,-0.19,16.82
+Before 40-lot adjustment,401 end to end,complete,84.57,1100.4,-1892.29,-4.57,123.34,-0.19,17.3
+Before 40-lot adjustment,401 end to end,complete,85.07,1117.54,-1892.19,-4.57,123.34,-0.19,16.2
+Before 40-lot adjustment,401 end to end,complete,85.59,1135.23,-1892.08,-4.57,123.34,-0.19,16.85
+Before 40-lot adjustment,401 end to end,complete,86.11,1152.93,-1891.98,-4.57,123.34,-0.18,17.04
+Before 40-lot adjustment,401 end to end,complete,86.61,1170.06,-1891.89,-4.57,123.34,-0.16,16.99
+Before 40-lot adjustment,401 end to end,complete,87.12,1187.76,-1891.8,-4.57,123.34,-0.15,16.94
+Before 40-lot adjustment,401 end to end,complete,87.64,1205.46,-1891.71,-4.57,123.34,-0.13,17.19
+Before 40-lot adjustment,401 end to end,complete,88.16,1223.16,-1891.62,-4.57,123.34,-0.11,16.97
+Before 40-lot adjustment,401 end to end,complete,88.66,1240.29,-1891.53,-4.56,123.34,-0.08,17.85
+Before 40-lot adjustment,401 end to end,complete,89.16,1257.43,-1891.45,-4.56,123.34,-0.06,17.01
+Before 40-lot adjustment,401 end to end,complete,89.67,1275.14,-1891.36,-4.56,123.34,-0.04,16.16
+Before 40-lot adjustment,401 end to end,complete,90.19,1292.83,-1891.28,-4.56,123.34,-0.02,16.72
+Before 40-lot adjustment,401 end to end,complete,90.69,1309.96,-1891.19,-4.56,123.34,0.01,17.07
+Before 40-lot adjustment,401 end to end,complete,91.21,1327.66,-1891.11,-4.56,123.34,0.03,17.87
+Before 40-lot adjustment,401 end to end,complete,91.72,1345.36,-1891.02,-4.56,123.34,-0.03,16.87
+Before 40-lot adjustment,401 end to end,complete,92.24,1363.07,-1890.94,-4.56,123.34,-0.26,17.37
+Before 40-lot adjustment,401 end to end,complete,92.74,1380.21,-1890.89,-4.56,123.34,-0.47,16.09
+Before 40-lot adjustment,401 end to end,complete,93.24,1397.34,-1890.89,-4.56,123.34,-0.63,16.3
+Before 40-lot adjustment,401 end to end,complete,93.74,1414.47,-1890.94,-4.57,123.34,-0.72,16.86
+Before 40-lot adjustment,401 end to end,complete,94.26,1432.16,-1891.07,-4.57,123.34,-0.75,17.35
+Before 40-lot adjustment,401 end to end,complete,94.76,1449.3,-1891.27,-4.57,123.34,-0.71,17.23
+Before 40-lot adjustment,401 end to end,complete,95.27,1467.0,-1891.52,-4.57,123.34,-0.61,17.63
+Before 40-lot adjustment,401 end to end,complete,95.79,1484.69,-1891.81,-4.57,123.34,-0.48,17.37
+Before 40-lot adjustment,401 end to end,complete,96.31,1502.39,-1892.12,-4.57,123.34,-0.33,17.12
+Before 40-lot adjustment,401 end to end,complete,96.82,1520.09,-1892.44,-4.57,123.34,-0.17,16.53
+Before 40-lot adjustment,401 end to end,complete,97.34,1537.78,-1892.76,-4.57,123.34,-0.02,17.22
+Before 40-lot adjustment,401 end to end,complete,97.86,1555.49,-1893.07,-4.57,123.34,0.14,16.83
+Before 40-lot adjustment,401 end to end,complete,98.36,1572.62,-1893.37,-4.57,123.34,0.29,16.99
+Before 40-lot adjustment,401 end to end,complete,98.87,1590.31,-1893.66,-4.57,123.34,0.42,17.19
+Before 40-lot adjustment,401 end to end,complete,99.39,1608.01,-1893.91,-4.58,123.34,0.51,16.06
+Before 40-lot adjustment,401 end to end,complete,99.89,1625.14,-1894.12,-4.58,123.34,0.57,17.07
+Before 40-lot adjustment,401 end to end,complete,100.41,1642.84,-1894.3,-4.58,123.34,0.58,17.49
+Before 40-lot adjustment,401 end to end,complete,100.92,1660.55,-1894.43,-4.58,123.34,0.56,15.99
+Before 40-lot adjustment,401 end to end,complete,101.42,1677.68,-1894.52,-4.58,123.34,0.5,16.46
+Before 40-lot adjustment,401 end to end,complete,101.93,1694.82,-1894.59,-4.58,123.34,0.41,16.59
+Before 40-lot adjustment,401 end to end,complete,102.44,1712.52,-1894.65,-4.58,123.34,0.3,17.15
+Before 40-lot adjustment,401 end to end,complete,102.96,1730.22,-1894.71,-4.58,123.34,0.19,17.26
+Before 40-lot adjustment,401 end to end,complete,103.46,1747.35,-1894.76,-4.58,123.34,0.08,14.49
+Before 40-lot adjustment,401 end to end,complete,103.97,1765.04,-1894.81,-4.58,123.34,-0.03,16.61
+Before 40-lot adjustment,401 end to end,complete,104.49,1782.75,-1894.86,-4.59,123.34,-0.14,17.31
+Before 40-lot adjustment,401 end to end,complete,104.99,1799.88,-1894.92,-4.59,123.34,-0.24,16.79
+Before 40-lot adjustment,401 end to end,complete,105.51,1817.59,-1894.99,-4.59,123.34,-0.33,16.87
+Before 40-lot adjustment,401 end to end,complete,106.02,1835.28,-1895.09,-4.59,123.34,-0.4,16.3
+Before 40-lot adjustment,401 end to end,complete,106.54,1852.98,-1895.21,-4.59,123.34,-0.45,17.36
+Before 40-lot adjustment,401 end to end,complete,107.04,1870.12,-1895.35,-4.59,123.34,-0.47,17.7
+Before 40-lot adjustment,401 end to end,complete,107.54,1887.25,-1895.53,-4.59,123.34,-0.44,17.03
+Before 40-lot adjustment,401 end to end,complete,108.06,1904.94,-1895.89,-4.6,123.34,-1.2,17.16
+Before 40-lot adjustment,401 end to end,complete,108.56,1922.06,-1896.62,-4.61,123.33,-1.7,16.41
+Before 40-lot adjustment,401 end to end,complete,109.07,1939.71,-1897.83,-4.61,123.33,-1.77,16.84
+Before 40-lot adjustment,401 end to end,complete,109.58,1957.06,-1899.37,-4.62,123.34,-1.48,16.64
+Before 40-lot adjustment,401 end to end,complete,110.08,1974.11,-1901.07,-4.63,123.34,-1.02,17.41
+Before 40-lot adjustment,401 end to end,complete,110.6,1991.71,-1902.88,-4.64,123.35,-0.48,16.77
+Before 40-lot adjustment,401 end to end,complete,111.1,2008.76,-1904.64,-4.64,123.35,0.05,16.57
+Before 40-lot adjustment,401 end to end,complete,111.62,2026.37,-1906.43,-4.65,123.35,0.56,16.81
+Before 40-lot adjustment,401 end to end,complete,112.13,2044.0,-1908.1,-4.66,123.34,0.96,17.13
+Before 40-lot adjustment,401 end to end,complete,112.65,2061.63,-1909.6,-4.67,123.34,1.19,18.04
+Before 40-lot adjustment,401 end to end,complete,113.17,2079.28,-1910.96,-4.68,123.35,0.88,16.95
+Before 40-lot adjustment,401 end to end,complete,113.67,2096.37,-1912.25,-4.69,123.35,0.25,17.09
+Before 40-lot adjustment,401 end to end,complete,114.18,2114.02,-1913.6,-4.7,123.35,-0.39,17.38
+Before 40-lot adjustment,401 end to end,complete,114.7,2131.66,-1915.04,-4.71,123.35,-0.92,16.77
+Before 40-lot adjustment,401 end to end,complete,115.22,2149.29,-1916.69,-4.73,123.35,-1.26,16.39
+Before 40-lot adjustment,401 end to end,complete,115.73,2166.79,-1918.57,-4.74,123.35,-1.34,28.2
+Before 40-lot adjustment,401 end to end,complete,116.24,2184.18,-1920.66,-4.75,123.35,-1.21,16.35
+Before 40-lot adjustment,401 end to end,complete,116.76,2201.74,-1922.91,-4.76,123.35,-0.93,17.57
+Before 40-lot adjustment,401 end to end,complete,117.26,2218.79,-1925.17,-4.77,123.35,-0.59,18.86
+Before 40-lot adjustment,401 end to end,complete,117.77,2236.25,-1927.64,-4.79,123.34,-0.98,16.62
+Before 40-lot adjustment,401 end to end,complete,118.29,2253.69,-1930.69,-4.82,123.32,-2.05,16.89
+Before 40-lot adjustment,401 end to end,complete,118.81,2270.96,-1934.55,-4.84,123.32,-2.3,16.93
+Before 40-lot adjustment,401 end to end,complete,119.31,2287.53,-1938.88,-4.87,123.34,-1.93,17.29
+Before 40-lot adjustment,401 end to end,complete,119.81,2304.04,-1943.5,-4.89,123.35,-1.26,18.28
+Before 40-lot adjustment,401 end to end,complete,120.32,2321.06,-1948.35,-4.91,123.36,-0.48,16.01
+Before 40-lot adjustment,401 end to end,complete,120.84,2338.09,-1953.2,-4.94,123.36,0.29,16.92
+Before 40-lot adjustment,401 end to end,complete,121.35,2354.87,-1957.87,-4.96,123.36,0.95,18.11
+Before 40-lot adjustment,401 end to end,complete,121.87,2371.99,-1962.4,-4.99,123.36,1.39,16.45
+Before 40-lot adjustment,401 end to end,complete,122.37,2388.6,-1966.6,-5.02,123.36,1.13,16.28
+Before 40-lot adjustment,401 end to end,complete,122.87,2405.23,-1970.71,-5.04,123.36,0.68,16.49
+Before 40-lot adjustment,401 end to end,complete,123.38,2422.42,-1974.94,-5.07,123.36,0.18,16.53
+Before 40-lot adjustment,401 end to end,complete,123.88,2439.05,-1979.04,-5.1,123.36,-0.29,16.24
+Before 40-lot adjustment,401 end to end,complete,124.4,2456.23,-1983.33,-5.13,123.36,-0.71,17.27
+Before 40-lot adjustment,401 end to end,complete,124.9,2472.82,-1987.61,-5.16,123.36,-1.01,17.05
+Before 40-lot adjustment,401 end to end,complete,125.41,2489.63,-1992.15,-5.19,123.35,-1.1,16.43
+Before 40-lot adjustment,401 end to end,complete,125.91,2506.05,-1997.05,-5.22,123.34,-1.85,16.59
+Before 40-lot adjustment,401 end to end,complete,126.41,2522.27,-2002.56,-5.26,123.34,-2.12,16.3
+Before 40-lot adjustment,401 end to end,complete,126.91,2538.32,-2008.57,-5.29,123.35,-1.85,17.02
+Before 40-lot adjustment,401 end to end,complete,127.41,2554.25,-2014.84,-5.33,123.36,-1.29,17.02
+Before 40-lot adjustment,401 end to end,complete,127.91,2570.17,-2021.22,-5.36,123.37,-0.63,18.24
+Before 40-lot adjustment,401 end to end,complete,128.42,2586.24,-2027.67,-5.4,123.37,0.04,16.94
+Before 40-lot adjustment,401 end to end,complete,128.93,2602.7,-2034.21,-5.43,123.37,0.68,16.6
+Before 40-lot adjustment,401 end to end,complete,129.45,2619.2,-2040.6,-5.47,123.37,1.16,16.94
+Before 40-lot adjustment,401 end to end,complete,129.95,2635.27,-2046.56,-5.5,123.36,1.37,18.54
+Before 40-lot adjustment,401 end to end,complete,130.47,2651.96,-2052.49,-5.54,123.37,1.35,16.73
+Before 40-lot adjustment,401 end to end,complete,130.98,2668.64,-2058.34,-5.75,123.44,0.13,15.97
+Before 40-lot adjustment,401 end to end,complete,131.49,2684.93,-2064.58,-6.16,123.55,-1.89,16.74
+Before 40-lot adjustment,401 end to end,complete,131.99,2700.51,-2071.76,-6.58,123.56,-2.76,16.79
+Before 40-lot adjustment,401 end to end,complete,132.49,2715.62,-2079.91,-6.99,123.62,-2.54,17.25
+Before 40-lot adjustment,401 end to end,complete,133.01,2730.94,-2088.85,-7.41,123.67,-1.72,17.31
+Before 40-lot adjustment,401 end to end,complete,133.51,2745.76,-2097.71,-7.81,123.7,-0.74,26.62
+Before 40-lot adjustment,401 end to end,complete,134.02,2760.67,-2106.63,-8.23,123.7,0.25,15.94
+Before 40-lot adjustment,401 end to end,complete,134.52,2775.48,-2115.33,-8.64,123.7,1.09,16.87
+Before 40-lot adjustment,401 end to end,complete,135.03,2790.94,-2124.02,-9.06,123.69,1.62,15.91
+Before 40-lot adjustment,401 end to end,complete,135.53,2806.12,-2132.08,-9.46,123.69,1.72,16.62
+Before 40-lot adjustment,401 end to end,complete,136.03,2821.44,-2139.84,-9.87,123.7,1.49,16.99
+Before 40-lot adjustment,401 end to end,complete,136.55,2837.36,-2147.68,-10.29,123.7,1.06,16.76
+Before 40-lot adjustment,401 end to end,complete,137.05,2852.8,-2155.22,-10.7,123.71,0.57,16.97
+Before 40-lot adjustment,401 end to end,complete,137.57,2868.69,-2163.1,-11.12,123.7,-0.9,16.88
+Before 40-lot adjustment,401 end to end,complete,138.08,2884.36,-2171.43,-11.53,123.67,-1.94,16.94
+Before 40-lot adjustment,401 end to end,complete,138.59,2899.41,-2180.28,-11.94,123.66,-2.23,15.61
+Before 40-lot adjustment,401 end to end,complete,139.11,2914.4,-2189.8,-12.36,123.68,-1.9,17.49
+Before 40-lot adjustment,401 end to end,complete,139.62,2929.2,-2199.58,-12.77,123.69,-1.26,16.32
+Before 40-lot adjustment,401 end to end,complete,140.12,2943.48,-2209.12,-13.17,123.7,-0.55,16.76
+Before 40-lot adjustment,401 end to end,complete,140.64,2958.23,-2218.99,-13.25,123.48,0.19,17.11
+Before 40-lot adjustment,401 end to end,complete,141.14,2972.52,-2228.45,-13.31,123.41,0.83,16.43
+Before 40-lot adjustment,401 end to end,complete,141.64,2986.92,-2237.75,-13.37,123.39,1.28,16.69
+Before 40-lot adjustment,401 end to end,complete,142.14,3001.47,-2246.83,-13.43,123.38,1.45,17.23
+Before 40-lot adjustment,401 end to end,complete,142.65,3016.45,-2255.86,-13.48,123.38,1.36,18.65
+Before 40-lot adjustment,401 end to end,complete,143.17,3031.63,-2264.8,-13.54,123.38,1.09,16.91
+Before 40-lot adjustment,401 end to end,complete,143.67,3046.39,-2273.52,-13.6,123.38,-0.35,17.87
+Before 40-lot adjustment,401 end to end,complete,144.18,3061.42,-2282.88,-13.67,123.36,-1.78,16.75
+Before 40-lot adjustment,401 end to end,complete,144.68,3075.52,-2292.61,-13.73,123.34,-2.37,16.67
+Before 40-lot adjustment,401 end to end,complete,145.2,3089.62,-2303.3,-13.79,123.36,-2.18,16.97
+Before 40-lot adjustment,401 end to end,complete,145.72,3103.44,-2314.37,-13.86,123.38,-1.54,17.02
+Before 40-lot adjustment,401 end to end,complete,146.22,3116.73,-2325.19,-13.92,123.39,-0.76,15.82
+Before 40-lot adjustment,401 end to end,complete,146.73,3130.45,-2336.39,-13.98,123.39,0.06,17.04
+Before 40-lot adjustment,401 end to end,complete,147.23,3143.81,-2347.21,-14.05,123.39,0.78,17.0
+Before 40-lot adjustment,401 end to end,complete,147.75,3157.67,-2358.15,-14.11,123.39,1.31,16.67
+Before 40-lot adjustment,401 end to end,complete,148.3,3171.76,-2368.88,-14.18,123.38,1.53,47.46
+Before 40-lot adjustment,401 end to end,complete,148.8,3186.39,-2379.6,-14.24,123.39,1.42,16.9
+Before 40-lot adjustment,401 end to end,complete,149.32,3200.79,-2389.9,-14.31,123.39,1.11,17.04
+Before 40-lot adjustment,401 end to end,complete,149.82,3214.78,-2399.79,-14.37,123.39,0.72,16.69
+Before 40-lot adjustment,401 end to end,complete,150.32,3229.03,-2409.83,-14.43,123.39,0.29,16.3
+Before 40-lot adjustment,401 end to end,complete,150.82,3243.04,-2419.71,-14.49,123.39,-0.12,16.83
+Before 40-lot adjustment,401 end to end,complete,151.34,3257.41,-2430.06,-14.55,123.36,-0.6,16.88
+Before 40-lot adjustment,401 end to end,complete,151.86,3271.06,-2441.3,-14.62,123.22,-2.71,16.36
+Before 40-lot adjustment,401 end to end,complete,152.37,3283.36,-2453.61,-14.69,123.24,-3.11,16.78
+Before 40-lot adjustment,401 end to end,complete,152.88,3295.04,-2466.9,-14.77,123.34,-2.37,15.47
+Before 40-lot adjustment,401 end to end,complete,153.38,3306.04,-2480.03,-14.85,123.38,-1.26,17.11
+Before 40-lot adjustment,401 end to end,complete,153.9,3317.38,-2493.65,-14.92,123.4,-0.05,17.21
+Before 40-lot adjustment,401 end to end,complete,154.42,3328.8,-2507.17,-15.0,123.4,1.03,16.94
+Before 40-lot adjustment,401 end to end,complete,154.93,3340.52,-2520.44,-15.08,123.39,1.73,16.84
+Before 40-lot adjustment,401 end to end,complete,155.45,3352.63,-2533.36,-15.16,123.38,1.89,17.05
+Before 40-lot adjustment,401 end to end,complete,155.95,3364.66,-2545.58,-15.23,123.39,1.63,19.22
+Before 40-lot adjustment,401 end to end,complete,156.47,3377.24,-2558.03,-15.31,123.4,1.13,16.02
+Before 40-lot adjustment,401 end to end,complete,156.97,3389.47,-2570.03,-15.39,123.4,0.57,20.59
+Before 40-lot adjustment,401 end to end,complete,157.48,3402.13,-2582.42,-15.47,123.4,-0.02,17.14
+Before 40-lot adjustment,401 end to end,complete,158.0,3414.76,-2594.84,-15.54,123.4,-0.57,17.65
+Before 40-lot adjustment,401 end to end,complete,158.51,3427.12,-2607.51,-15.62,123.33,-1.11,16.3
+Before 40-lot adjustment,401 end to end,complete,159.01,3438.01,-2620.71,-15.71,123.17,-3.02,16.06
+Before 40-lot adjustment,401 end to end,complete,159.53,3447.79,-2635.43,-15.8,123.24,-3.15,16.78
+Before 40-lot adjustment,401 end to end,complete,160.03,3456.38,-2650.24,-15.89,123.35,-2.26,16.86
+Before 40-lot adjustment,401 end to end,complete,160.55,3464.99,-2665.72,-15.98,123.4,-1.01,17.13
+Before 40-lot adjustment,401 end to end,complete,161.05,3473.3,-2680.72,-16.07,123.41,0.23,17.96
+Before 40-lot adjustment,401 end to end,complete,161.57,3482.07,-2696.11,-16.16,123.4,1.3,17.21
+Before 40-lot adjustment,401 end to end,complete,162.08,3491.25,-2711.24,-16.25,123.39,1.88,16.7
+Before 40-lot adjustment,401 end to end,complete,162.58,3500.6,-2725.62,-16.34,123.39,1.91,14.28
+Before 40-lot adjustment,401 end to end,complete,163.1,3510.58,-2740.24,-16.43,123.4,1.54,16.3
+Before 40-lot adjustment,401 end to end,complete,163.6,3520.4,-2754.28,-16.51,123.41,1.0,16.82
+Before 40-lot adjustment,401 end to end,complete,164.12,3530.59,-2768.78,-16.61,123.41,0.39,16.99
+Before 40-lot adjustment,401 end to end,complete,164.62,3540.45,-2782.79,-16.69,123.41,-0.21,17.0
+Before 40-lot adjustment,401 end to end,complete,165.13,3550.58,-2797.32,-16.78,123.41,-0.75,16.13
+Before 40-lot adjustment,401 end to end,complete,165.64,3560.43,-2811.7,-16.87,123.41,-1.14,15.73
+Before 40-lot adjustment,401 end to end,complete,166.14,3569.93,-2825.96,-16.96,123.41,-1.3,17.12
+Before 40-lot adjustment,401 end to end,complete,166.66,3579.56,-2840.83,-17.05,123.41,-1.24,17.07
+Before 40-lot adjustment,401 end to end,complete,167.17,3589.06,-2855.78,-17.14,123.41,-1.02,16.88
+Before 40-lot adjustment,401 end to end,complete,167.67,3598.18,-2870.31,-17.23,123.41,-0.72,16.47
+Before 40-lot adjustment,401 end to end,complete,168.19,3607.57,-2885.31,-17.32,123.41,-0.38,16.01
+Before 40-lot adjustment,401 end to end,complete,168.69,3616.66,-2899.85,-17.41,123.41,-0.04,16.5
+Before 40-lot adjustment,401 end to end,complete,169.21,3626.05,-2914.86,-17.5,123.41,0.29,17.25
+Before 40-lot adjustment,401 end to end,complete,169.71,3635.18,-2929.37,-17.58,123.41,0.58,17.45
+Before 40-lot adjustment,401 end to end,complete,170.22,3644.67,-2944.32,-17.67,123.41,0.81,17.0
+Before 40-lot adjustment,401 end to end,complete,170.72,3653.95,-2958.74,-17.76,123.41,0.92,16.77
+Before 40-lot adjustment,401 end to end,complete,171.24,3663.63,-2973.57,-17.85,123.41,0.92,17.31
+Before 40-lot adjustment,401 end to end,complete,171.76,3673.38,-2988.36,-17.94,123.41,0.83,16.97
+Before 40-lot adjustment,401 end to end,complete,172.27,3683.15,-3003.13,-18.04,123.41,0.07,16.41
+Before 40-lot adjustment,401 end to end,complete,172.77,3692.57,-3017.45,-18.13,123.41,-0.67,16.9
+Before 40-lot adjustment,401 end to end,complete,173.27,3701.83,-3031.87,-18.22,123.41,-1.23,16.22
+Before 40-lot adjustment,401 end to end,complete,173.77,3710.86,-3046.45,-18.31,123.41,-1.5,17.15
+Before 40-lot adjustment,401 end to end,complete,174.29,3719.9,-3061.67,-18.4,123.41,-1.47,16.26
+Before 40-lot adjustment,401 end to end,complete,174.81,3728.75,-3077.01,-18.49,123.41,-1.2,16.99
+Before 40-lot adjustment,401 end to end,complete,175.33,3737.64,-3092.67,-18.59,123.41,-0.81,26.01
+Before 40-lot adjustment,401 end to end,complete,175.85,3746.35,-3108.09,-18.68,123.42,-0.38,17.02
+Before 40-lot adjustment,401 end to end,complete,176.36,3754.91,-3123.27,-18.77,123.42,0.05,17.09
+Before 40-lot adjustment,401 end to end,complete,176.86,3763.35,-3138.19,-18.86,123.42,0.45,17.32
+Before 40-lot adjustment,401 end to end,complete,177.36,3771.85,-3153.07,-18.95,123.41,0.78,16.94
+Before 40-lot adjustment,401 end to end,complete,177.86,3780.46,-3167.89,-19.04,123.41,0.99,16.93
+Before 40-lot adjustment,401 end to end,complete,178.36,3789.18,-3182.65,-19.13,123.41,1.06,17.3
+Before 40-lot adjustment,401 end to end,complete,178.87,3798.32,-3197.82,-19.22,123.41,1.0,16.1
+Before 40-lot adjustment,401 end to end,complete,179.37,3807.25,-3212.45,-19.31,123.41,0.83,16.31
+Before 40-lot adjustment,401 end to end,complete,179.87,3816.22,-3227.06,-19.4,123.41,0.61,16.98
+Before 40-lot adjustment,401 end to end,complete,180.37,3825.22,-3241.65,-19.49,123.42,0.36,16.73
+Before 40-lot adjustment,401 end to end,complete,180.89,3834.52,-3256.72,-19.58,123.42,0.11,16.66
+Before 40-lot adjustment,401 end to end,complete,181.39,3843.52,-3271.31,-19.67,123.42,-0.14,16.54
+Before 40-lot adjustment,401 end to end,complete,181.91,3852.81,-3286.39,-19.77,123.42,-0.38,17.6
+Before 40-lot adjustment,401 end to end,complete,182.42,3862.06,-3301.5,-19.86,123.42,-0.59,15.78
+Before 40-lot adjustment,401 end to end,complete,182.94,3871.26,-3316.63,-19.95,123.42,-0.73,17.77
+Before 40-lot adjustment,401 end to end,complete,183.46,3880.5,-3331.75,-20.04,123.37,0.35,17.3
+Before 40-lot adjustment,401 end to end,complete,183.97,3890.2,-3346.54,-20.12,123.34,2.03,15.25
+Before 40-lot adjustment,401 end to end,complete,184.47,3900.44,-3360.28,-20.2,123.32,2.62,16.25
+Before 40-lot adjustment,401 end to end,complete,184.97,3911.38,-3373.46,-20.28,123.36,2.33,16.59
+Before 40-lot adjustment,401 end to end,complete,185.49,3923.05,-3386.77,-20.37,123.39,1.54,16.69
+Before 40-lot adjustment,401 end to end,complete,186.01,3934.83,-3400.0,-20.45,123.4,0.61,17.93
+Before 40-lot adjustment,401 end to end,complete,186.51,3946.24,-3412.8,-20.53,123.41,-0.28,16.33
+Before 40-lot adjustment,401 end to end,complete,187.02,3957.92,-3426.12,-20.62,123.4,-1.07,15.77
+Before 40-lot adjustment,401 end to end,complete,187.54,3969.35,-3439.63,-20.7,123.4,-1.55,16.51
+Before 40-lot adjustment,401 end to end,complete,188.06,3980.49,-3453.4,-20.79,123.4,-1.63,16.56
+Before 40-lot adjustment,401 end to end,complete,188.56,3991.03,-3466.91,-20.87,123.4,-1.41,16.97
+Before 40-lot adjustment,401 end to end,complete,189.06,4001.45,-3480.54,-20.95,123.41,-1.02,17.15
+Before 40-lot adjustment,401 end to end,complete,189.58,4012.31,-3494.87,-21.03,123.41,-0.55,25.31
+Before 40-lot adjustment,401 end to end,complete,190.08,4022.67,-3508.53,-21.12,123.41,-0.08,17.43
+Before 40-lot adjustment,401 end to end,complete,190.59,4033.45,-3522.2,-21.23,123.31,1.34,16.23
+Before 40-lot adjustment,401 end to end,complete,191.11,4045.46,-3535.18,-21.29,123.18,3.02,17.14
+Before 40-lot adjustment,401 end to end,complete,191.62,4058.65,-3546.95,-21.36,123.25,3.01,16.25
+Before 40-lot adjustment,401 end to end,complete,192.13,4072.23,-3557.84,-21.43,123.35,2.09,16.41
+Before 40-lot adjustment,401 end to end,complete,192.63,4085.76,-3568.36,-21.5,123.38,0.92,16.5
+Before 40-lot adjustment,401 end to end,complete,193.15,4099.75,-3579.21,-21.57,123.39,-0.3,16.97
+Before 40-lot adjustment,401 end to end,complete,193.66,4113.39,-3590.06,-21.64,123.39,-1.29,17.67
+Before 40-lot adjustment,401 end to end,complete,194.17,4126.96,-3601.43,-21.71,123.38,-1.84,16.72
+Before 40-lot adjustment,401 end to end,complete,194.68,4139.97,-3613.02,-21.78,123.38,-1.86,16.6
+Before 40-lot adjustment,401 end to end,complete,195.2,4152.94,-3625.08,-21.85,123.39,-1.51,18.14
+Before 40-lot adjustment,401 end to end,complete,195.72,4165.79,-3637.28,-21.93,123.4,-0.96,17.36
+Before 40-lot adjustment,401 end to end,complete,196.22,4178.17,-3649.11,-22.0,123.4,-0.38,17.13
+Before 40-lot adjustment,401 end to end,complete,196.73,4190.98,-3661.35,-22.07,123.4,0.21,17.36
+Before 40-lot adjustment,401 end to end,complete,197.25,4203.84,-3673.52,-22.14,123.4,0.73,16.41
+Before 40-lot adjustment,401 end to end,complete,197.77,4216.9,-3685.49,-22.21,123.38,1.5,17.78
+Before 40-lot adjustment,401 end to end,complete,198.28,4230.27,-3697.09,-22.28,123.38,1.87,16.4
+Before 40-lot adjustment,401 end to end,complete,198.78,4243.51,-3707.96,-22.34,123.38,1.76,16.19
+Before 40-lot adjustment,401 end to end,complete,199.3,4257.4,-3718.96,-22.41,123.39,1.34,16.8
+Before 40-lot adjustment,401 end to end,complete,199.8,4270.91,-3729.5,-22.48,123.39,0.81,16.34
+Before 40-lot adjustment,401 end to end,complete,200.32,4284.9,-3740.37,-22.55,123.4,0.22,16.54
+Before 40-lot adjustment,401 end to end,complete,200.82,4298.42,-3750.89,-22.62,123.4,-0.33,16.71
+Before 40-lot adjustment,401 end to end,complete,201.32,4311.98,-3761.54,-22.68,123.39,-0.81,19.12
+Before 40-lot adjustment,401 end to end,complete,201.82,4325.51,-3772.36,-22.75,123.39,-1.14,16.92
+Before 40-lot adjustment,401 end to end,complete,202.34,4339.21,-3783.59,-22.82,123.39,-1.26,17.38
+Before 40-lot adjustment,401 end to end,complete,202.86,4352.77,-3794.98,-22.89,123.39,-1.18,16.6
+Before 40-lot adjustment,401 end to end,complete,203.36,4365.81,-3806.1,-22.96,123.39,-0.96,16.55
+Before 40-lot adjustment,401 end to end,complete,203.88,4379.24,-3817.65,-23.02,123.4,-0.66,17.84
+Before 40-lot adjustment,401 end to end,complete,204.39,4392.64,-3829.21,-23.09,123.39,-0.35,16.87
+Before 40-lot adjustment,401 end to end,complete,204.9,4406.09,-3840.28,-23.14,123.28,1.58,17.19
+Before 40-lot adjustment,401 end to end,complete,205.42,4420.6,-3850.37,-23.2,123.18,3.01,17.36
+Before 40-lot adjustment,401 end to end,complete,205.93,4435.95,-3859.15,-23.26,123.26,2.89,17.66
+Before 40-lot adjustment,401 end to end,complete,206.45,4451.71,-3867.21,-23.31,123.34,1.94,17.63
+Before 40-lot adjustment,401 end to end,complete,206.97,4467.57,-3875.06,-23.36,123.37,0.77,16.75
+Before 40-lot adjustment,401 end to end,complete,207.48,4483.44,-3882.93,-23.42,123.38,-0.41,17.35
+Before 40-lot adjustment,401 end to end,complete,208.0,4499.2,-3890.99,-23.47,123.37,-1.35,16.89
+Before 40-lot adjustment,401 end to end,complete,208.52,4514.75,-3899.47,-23.53,123.37,-1.84,17.33
+Before 40-lot adjustment,401 end to end,complete,209.03,4530.04,-3908.38,-23.58,123.37,-1.81,17.37
+Before 40-lot adjustment,401 end to end,complete,209.53,4544.29,-3917.07,-23.63,123.38,-1.46,16.69
+Before 40-lot adjustment,401 end to end,complete,210.05,4559.33,-3926.42,-23.69,123.38,-0.93,17.37
+Before 40-lot adjustment,401 end to end,complete,210.57,4574.33,-3935.81,-23.74,123.38,-0.35,16.86
+Before 40-lot adjustment,401 end to end,complete,211.08,4589.34,-3945.2,-23.79,123.38,0.23,17.29
+Before 40-lot adjustment,401 end to end,complete,211.6,4604.4,-3954.51,-23.85,123.38,0.72,16.16
+Before 40-lot adjustment,401 end to end,complete,212.1,4619.19,-3963.13,-23.89,123.32,1.84,16.31
+Before 40-lot adjustment,401 end to end,complete,212.6,4634.39,-3971.05,-23.94,123.32,2.38,16.46
+Before 40-lot adjustment,401 end to end,complete,213.11,4650.17,-3978.41,-23.99,123.34,2.16,16.66
+Before 40-lot adjustment,401 end to end,complete,213.62,4666.39,-3985.5,-24.03,123.36,1.5,16.17
+Before 40-lot adjustment,401 end to end,complete,214.12,4682.15,-3992.23,-24.08,123.37,0.73,15.53
+Before 40-lot adjustment,401 end to end,complete,214.62,4697.92,-3998.95,-24.12,123.38,-0.06,16.48
+Before 40-lot adjustment,401 end to end,complete,215.12,4713.65,-4005.74,-24.17,123.38,-0.78,17.23
+Before 40-lot adjustment,401 end to end,complete,215.64,4729.83,-4012.94,-24.22,123.37,-1.31,16.37
+Before 40-lot adjustment,401 end to end,complete,216.16,4745.86,-4020.43,-24.26,123.37,-1.52,16.85
+Before 40-lot adjustment,401 end to end,complete,216.66,4761.26,-4027.96,-24.31,123.37,-1.43,16.81
+Before 40-lot adjustment,401 end to end,complete,217.16,4776.57,-4035.65,-24.35,123.38,-1.14,16.83
+Before 40-lot adjustment,401 end to end,complete,217.67,4792.34,-4043.69,-24.4,123.38,-0.74,17.0
+Before 40-lot adjustment,401 end to end,complete,218.19,4808.1,-4051.77,-24.45,123.38,-0.31,16.82
+Before 40-lot adjustment,401 end to end,complete,218.69,4823.36,-4059.58,-24.49,123.38,0.11,16.52
+Before 40-lot adjustment,401 end to end,complete,219.19,4838.62,-4067.37,-24.54,123.38,0.5,17.57
+Before 40-lot adjustment,401 end to end,complete,219.69,4853.92,-4075.1,-24.58,123.38,0.82,13.33
+Before 40-lot adjustment,401 end to end,complete,220.21,4869.76,-4082.95,-24.63,123.38,1.01,16.48
+Before 40-lot adjustment,401 end to end,complete,220.72,4885.76,-4090.52,-24.69,123.28,1.24,15.83
+Before 40-lot adjustment,401 end to end,complete,221.22,4901.59,-4097.04,-24.71,123.25,2.54,14.64
+Before 40-lot adjustment,401 end to end,complete,221.72,4917.82,-4102.48,-24.74,123.28,2.68,16.4
+Before 40-lot adjustment,401 end to end,complete,222.24,4934.83,-4107.35,-24.77,123.33,2.04,16.98
+Before 40-lot adjustment,401 end to end,complete,222.74,4951.38,-4111.78,-24.8,123.36,1.13,16.75
+Before 40-lot adjustment,401 end to end,complete,223.26,4968.5,-4116.31,-24.84,123.36,0.13,17.05
+Before 40-lot adjustment,401 end to end,complete,223.76,4985.04,-4120.76,-24.87,123.36,-0.77,16.45
+Before 40-lot adjustment,401 end to end,complete,224.26,5001.53,-4125.44,-24.9,123.36,-1.42,17.95
+Before 40-lot adjustment,401 end to end,complete,224.77,5018.44,-4130.66,-24.93,123.35,-1.7,16.32
+Before 40-lot adjustment,401 end to end,complete,225.29,5035.24,-4136.26,-24.97,123.36,-1.59,16.68
+Before 40-lot adjustment,401 end to end,complete,225.79,5051.42,-4141.9,-25.0,123.36,-1.23,15.8
+Before 40-lot adjustment,401 end to end,complete,226.31,5068.1,-4147.83,-25.03,123.37,-0.76,17.33
+Before 40-lot adjustment,401 end to end,complete,226.82,5084.76,-4153.8,-25.07,123.37,-0.25,16.01
+Before 40-lot adjustment,401 end to end,complete,227.34,5101.45,-4159.74,-25.1,123.36,0.23,17.95
+Before 40-lot adjustment,401 end to end,complete,227.86,5118.31,-4165.1,-25.11,123.17,1.98,17.44
+Before 40-lot adjustment,401 end to end,complete,228.37,5135.59,-4168.7,-25.14,123.08,3.3,17.25
+Before 40-lot adjustment,401 end to end,complete,228.87,5152.6,-4170.56,-25.15,123.21,2.95,16.96
+Before 40-lot adjustment,401 end to end,complete,229.37,5169.68,-4171.7,-25.16,123.31,1.87,16.5
+Before 40-lot adjustment,401 end to end,complete,229.89,5187.35,-4172.68,-25.18,123.34,0.56,15.98
+Before 40-lot adjustment,401 end to end,complete,230.39,5204.45,-4173.69,-25.19,123.35,-0.66,16.23
+Before 40-lot adjustment,401 end to end,complete,230.91,5222.1,-4175.05,-25.2,123.33,-1.6,16.74
+Before 40-lot adjustment,401 end to end,complete,231.41,5239.14,-4176.89,-25.22,123.33,-1.97,17.27
+Before 40-lot adjustment,401 end to end,complete,231.92,5256.66,-4179.33,-25.23,123.34,-1.83,15.72
+Before 40-lot adjustment,401 end to end,complete,232.42,5273.59,-4181.99,-25.24,123.34,-1.37,17.36
+Before 40-lot adjustment,401 end to end,complete,232.93,5290.76,-4184.83,-25.26,123.35,-0.78,24.44
+Before 40-lot adjustment,401 end to end,complete,233.44,5307.94,-4187.7,-25.27,123.35,-0.16,15.82
+Before 40-lot adjustment,401 end to end,complete,233.94,5324.86,-4190.5,-25.29,123.35,0.43,15.95
+Before 40-lot adjustment,401 end to end,complete,234.44,5341.77,-4193.19,-25.3,123.35,0.95,17.13
+Before 40-lot adjustment,401 end to end,complete,234.96,5359.3,-4195.68,-25.31,123.34,1.52,17.34
+Before 40-lot adjustment,401 end to end,complete,235.47,5376.88,-4197.77,-25.32,123.34,1.68,16.93
+Before 40-lot adjustment,401 end to end,complete,235.97,5393.92,-4199.47,-25.33,123.34,1.5,16.55
+Before 40-lot adjustment,401 end to end,complete,236.49,5411.56,-4201.01,-25.35,123.35,1.11,16.87
+Before 40-lot adjustment,401 end to end,complete,237.01,5429.2,-4202.46,-25.36,123.35,0.63,17.68
+Before 40-lot adjustment,401 end to end,complete,237.53,5447.21,-4203.93,-25.37,123.35,0.12,27.21
+Before 40-lot adjustment,401 end to end,complete,238.05,5464.77,-4205.38,-25.38,123.35,-0.36,16.22
+Before 40-lot adjustment,401 end to end,complete,238.55,5481.84,-4206.85,-25.39,123.35,-0.76,16.9
+Before 40-lot adjustment,401 end to end,complete,239.05,5498.9,-4208.45,-25.4,123.35,-1.04,16.57
+Before 40-lot adjustment,401 end to end,complete,239.56,5516.5,-4210.27,-25.42,123.35,-1.15,15.69
+Before 40-lot adjustment,401 end to end,complete,240.07,5533.53,-4212.2,-25.43,123.35,-1.09,16.83
+Before 40-lot adjustment,401 end to end,complete,240.58,5551.1,-4214.31,-25.44,123.35,-0.91,17.15
+Before 40-lot adjustment,401 end to end,complete,241.08,5568.11,-4216.43,-25.45,123.35,-0.66,16.98
+Before 40-lot adjustment,401 end to end,complete,241.6,5585.68,-4218.64,-25.46,123.35,-0.38,15.96
+Before 40-lot adjustment,401 end to end,complete,242.11,5603.23,-4220.86,-25.47,123.35,-0.09,16.16
+Before 40-lot adjustment,401 end to end,complete,242.62,5620.23,-4223.01,-25.48,123.35,0.19,15.53
+Before 40-lot adjustment,401 end to end,complete,243.12,5637.23,-4225.13,-25.5,123.35,0.45,17.13
+Before 40-lot adjustment,401 end to end,complete,243.62,5654.24,-4227.21,-25.51,123.35,0.65,16.89
+Before 40-lot adjustment,401 end to end,complete,244.13,5671.82,-4229.28,-25.52,123.35,0.79,17.61
+Before 40-lot adjustment,401 end to end,complete,244.64,5688.85,-4231.19,-25.53,123.35,0.84,20.53
+Before 40-lot adjustment,401 end to end,complete,245.15,5706.44,-4233.09,-25.54,123.35,0.8,16.44
+Before 40-lot adjustment,401 end to end,complete,245.67,5724.05,-4234.91,-25.55,123.35,0.69,16.96
+Before 40-lot adjustment,401 end to end,complete,246.17,5741.1,-4236.63,-25.57,123.35,0.54,16.34
+Before 40-lot adjustment,401 end to end,complete,246.68,5758.71,-4238.39,-25.58,123.35,0.36,16.51
+Before 40-lot adjustment,401 end to end,complete,247.18,5775.76,-4240.09,-25.59,123.35,0.19,17.27
+Before 40-lot adjustment,401 end to end,complete,247.7,5793.38,-4241.84,-25.6,123.35,0.0,18.18
+Before 40-lot adjustment,401 end to end,complete,248.22,5811.0,-4243.59,-25.61,123.35,-0.18,16.39
+Before 40-lot adjustment,401 end to end,complete,248.72,5828.05,-4245.3,-25.62,123.35,-0.34,16.18
+Before 40-lot adjustment,401 end to end,complete,249.22,5845.1,-4247.03,-25.64,123.35,-0.48,17.46
+Before 40-lot adjustment,401 end to end,complete,249.73,5862.71,-4248.87,-25.65,123.35,-0.58,16.86
+Before 40-lot adjustment,401 end to end,complete,250.25,5880.3,-4250.75,-25.66,123.35,-0.63,16.9
+Before 40-lot adjustment,401 end to end,complete,250.75,5897.33,-4252.62,-25.67,123.35,-0.63,17.46
+Before 40-lot adjustment,401 end to end,complete,251.27,5914.92,-4254.6,-25.68,123.35,-0.58,16.96
+Before 40-lot adjustment,401 end to end,complete,251.78,5932.51,-4256.62,-25.69,123.35,-0.5,16.42
+Before 40-lot adjustment,401 end to end,complete,252.29,5949.53,-4258.59,-25.71,123.35,-0.39,28.15
+Before 40-lot adjustment,401 end to end,complete,252.81,5967.39,-4260.68,-25.72,123.35,-0.4,17.3
+Before 40-lot adjustment,401 end to end,complete,253.32,5984.97,-4262.76,-25.73,123.35,-0.39,17.01
+Before 40-lot adjustment,401 end to end,complete,253.83,6002.27,-4264.83,-25.74,123.35,-0.35,16.99
+Before 40-lot adjustment,401 end to end,complete,254.35,6019.84,-4266.94,-25.76,123.35,-0.31,16.65
+Before 40-lot adjustment,401 end to end,complete,254.85,6036.86,-4268.99,-25.77,123.35,-0.26,16.76
+Before 40-lot adjustment,401 end to end,complete,255.35,6053.86,-4271.05,-25.78,123.35,-0.2,18.64
+Before 40-lot adjustment,401 end to end,complete,255.87,6071.43,-4273.18,-25.79,123.35,-0.14,16.15
+Before 40-lot adjustment,401 end to end,complete,256.37,6088.45,-4275.24,-25.81,123.35,-0.07,17.14
+Before 40-lot adjustment,401 end to end,complete,256.88,6106.01,-4277.37,-25.82,123.35,-0.01,17.17
+Before 40-lot adjustment,401 end to end,complete,257.38,6123.03,-4279.43,-25.83,123.35,0.05,16.39
+Before 40-lot adjustment,401 end to end,complete,257.88,6140.04,-4281.5,-25.84,123.35,0.12,18.5
+Before 40-lot adjustment,401 end to end,complete,258.4,6157.62,-4283.63,-25.85,123.35,0.18,17.46
+Before 40-lot adjustment,401 end to end,complete,258.91,6175.18,-4285.75,-25.87,123.35,0.23,16.27
+Before 40-lot adjustment,401 end to end,complete,259.42,6192.2,-4287.79,-25.88,123.35,0.28,15.99
+Before 40-lot adjustment,401 end to end,complete,259.92,6209.21,-4289.83,-25.89,123.35,0.31,16.07
+Before 40-lot adjustment,401 end to end,complete,260.42,6226.22,-4291.85,-25.9,123.35,0.34,13.64
+Before 40-lot adjustment,401 end to end,complete,260.92,6243.52,-4293.89,-25.7,123.18,0.34,13.74
+Before 40-lot adjustment,401 end to end,complete,261.42,6260.5,-4295.88,-25.32,123.07,0.34,16.87
+Before 40-lot adjustment,401 end to end,complete,261.94,6278.03,-4297.92,-24.91,123.04,0.32,17.0
+Before 40-lot adjustment,401 end to end,complete,262.46,6295.57,-4299.95,-24.51,123.04,0.29,16.02
+Before 40-lot adjustment,401 end to end,complete,262.96,6312.54,-4301.91,-24.13,123.04,0.25,17.77
+Before 40-lot adjustment,401 end to end,complete,263.47,6330.08,-4303.92,-23.73,123.04,0.21,16.95
+Before 40-lot adjustment,401 end to end,complete,263.98,6347.33,-4305.91,-23.33,123.04,0.16,17.51
+Before 40-lot adjustment,401 end to end,complete,264.48,6364.31,-4307.85,-22.95,123.04,0.11,17.94
+Before 40-lot adjustment,401 end to end,complete,265.0,6381.85,-4309.86,-22.55,123.04,0.06,17.1
+Before 40-lot adjustment,401 end to end,complete,265.52,6399.38,-4311.88,-22.15,123.04,0.01,17.11
+Before 40-lot adjustment,401 end to end,complete,266.03,6416.93,-4313.89,-21.75,123.04,-0.04,16.8
+Before 40-lot adjustment,401 end to end,complete,266.55,6434.46,-4315.9,-21.35,123.04,-0.09,16.74
+Before 40-lot adjustment,401 end to end,complete,267.07,6452.0,-4317.92,-20.95,123.04,-0.13,16.91
+Before 40-lot adjustment,401 end to end,complete,267.58,6469.54,-4319.94,-20.55,123.04,-0.17,16.81
+Before 40-lot adjustment,401 end to end,complete,268.1,6487.08,-4321.96,-20.15,123.04,-0.21,16.61
+Before 40-lot adjustment,401 end to end,complete,268.6,6504.05,-4323.93,-19.76,123.04,-0.24,16.66
+Before 40-lot adjustment,401 end to end,complete,269.12,6521.58,-4325.96,-19.38,123.06,-0.24,16.71
+Before 40-lot adjustment,401 end to end,complete,269.63,6539.14,-4328.01,-19.42,123.28,-0.05,16.6
+Before 40-lot adjustment,401 end to end,complete,270.13,6556.15,-4329.98,-19.44,123.33,0.14,18.0
+Before 40-lot adjustment,401 end to end,complete,270.65,6573.72,-4332.02,-19.45,123.34,0.31,16.72
+Before 40-lot adjustment,401 end to end,complete,271.15,6590.74,-4333.96,-19.46,123.35,0.46,16.56
+Before 40-lot adjustment,401 end to end,complete,271.65,6607.76,-4335.87,-19.47,123.35,0.57,16.84
+Before 40-lot adjustment,401 end to end,complete,272.17,6625.35,-4337.79,-19.48,123.35,0.64,16.73
+Before 40-lot adjustment,401 end to end,complete,272.67,6642.39,-4339.6,-19.49,123.35,0.65,17.53
+Before 40-lot adjustment,401 end to end,complete,273.17,6659.44,-4341.36,-19.5,123.35,0.61,17.91
+Before 40-lot adjustment,401 end to end,complete,273.68,6677.05,-4343.14,-19.52,123.35,0.53,16.84
+Before 40-lot adjustment,401 end to end,complete,274.19,6694.38,-4344.86,-19.53,123.35,0.43,16.71
+Before 40-lot adjustment,401 end to end,complete,274.71,6712.0,-4346.6,-19.54,123.35,0.31,17.1
+Before 40-lot adjustment,401 end to end,complete,275.22,6729.62,-4348.33,-19.55,123.35,0.18,17.22
+Before 40-lot adjustment,401 end to end,complete,275.74,6747.23,-4350.06,-19.56,123.35,0.05,16.46
+Before 40-lot adjustment,401 end to end,complete,276.24,6764.29,-4351.73,-19.57,123.35,-0.07,17.62
+Before 40-lot adjustment,401 end to end,complete,276.76,6781.9,-4353.47,-19.58,123.35,-0.19,16.97
+Before 40-lot adjustment,401 end to end,complete,277.27,6799.52,-4355.21,-19.59,123.35,-0.31,16.3
+Before 40-lot adjustment,401 end to end,complete,277.79,6817.14,-4356.98,-19.61,123.35,-0.4,16.79
+Before 40-lot adjustment,401 end to end,complete,278.29,6834.18,-4358.71,-19.62,123.35,-0.46,13.65
+Before 40-lot adjustment,401 end to end,complete,278.79,6851.22,-4360.47,-19.63,123.35,-0.5,16.95
+Before 40-lot adjustment,401 end to end,complete,279.29,6868.25,-4362.27,-19.64,123.35,-0.5,17.65
+Before 40-lot adjustment,401 end to end,complete,279.81,6885.86,-4364.15,-19.65,123.35,-0.48,17.14
+Before 40-lot adjustment,401 end to end,complete,280.32,6903.46,-4366.06,-19.66,123.35,-0.43,17.19
+Before 40-lot adjustment,401 end to end,complete,280.83,6920.77,-4367.95,-19.67,123.35,-0.36,16.38
+Before 40-lot adjustment,401 end to end,complete,281.33,6937.8,-4369.83,-19.68,123.35,-0.28,16.45
+Before 40-lot adjustment,401 end to end,complete,281.83,6954.83,-4371.71,-19.69,123.35,-0.19,16.52
+Before 40-lot adjustment,401 end to end,complete,282.35,6972.43,-4373.66,-19.71,123.35,-0.1,17.57
+Before 40-lot adjustment,401 end to end,complete,282.87,6990.02,-4375.61,-19.72,123.35,-0.01,16.56
+Before 40-lot adjustment,401 end to end,complete,283.37,7007.06,-4377.49,-19.73,123.35,0.07,17.62
+Before 40-lot adjustment,401 end to end,complete,283.88,7024.65,-4379.43,-19.74,123.35,0.16,16.43
+Before 40-lot adjustment,401 end to end,complete,284.38,7041.68,-4381.31,-19.75,123.35,0.26,15.78
+Before 40-lot adjustment,401 end to end,complete,284.88,7058.71,-4383.17,-19.76,123.35,0.41,17.11
+Before 40-lot adjustment,401 end to end,complete,285.38,7075.75,-4384.99,-19.77,123.35,0.53,17.01
+Before 40-lot adjustment,401 end to end,complete,285.9,7093.35,-4386.83,-19.78,123.35,0.61,17.11
+Before 40-lot adjustment,401 end to end,complete,286.42,7110.96,-4388.62,-19.79,123.35,0.63,16.63
+Before 40-lot adjustment,401 end to end,complete,286.92,7128.01,-4390.31,-19.8,123.35,0.61,16.49
+Before 40-lot adjustment,401 end to end,complete,287.42,7145.07,-4391.95,-19.81,123.35,0.55,16.1
+Before 40-lot adjustment,401 end to end,complete,287.92,7162.12,-4393.57,-19.82,123.35,0.46,17.23
+Before 40-lot adjustment,401 end to end,complete,288.43,7179.75,-4395.22,-19.83,123.35,0.34,17.46
+Before 40-lot adjustment,401 end to end,complete,288.93,7196.81,-4396.81,-19.84,123.35,0.23,16.89
+Before 40-lot adjustment,401 end to end,complete,289.45,7214.44,-4398.46,-19.86,123.35,0.1,17.91
+Before 40-lot adjustment,401 end to end,complete,289.96,7231.77,-4400.07,-19.87,123.35,-0.02,17.25
+Before 40-lot adjustment,401 end to end,complete,290.46,7248.84,-4401.66,-19.88,123.35,-0.13,13.68
+Before 40-lot adjustment,401 end to end,complete,290.97,7266.46,-4403.31,-19.89,123.35,-0.25,16.49
+Before 40-lot adjustment,401 end to end,complete,291.49,7284.08,-4404.97,-19.9,123.35,-0.35,16.69
+Before 40-lot adjustment,401 end to end,complete,291.99,7301.13,-4406.61,-19.91,123.35,-0.42,16.44
+Before 40-lot adjustment,401 end to end,complete,292.49,7318.19,-4408.27,-19.92,123.35,-0.47,17.13
+Before 40-lot adjustment,401 end to end,complete,293.01,7335.8,-4410.01,-19.93,123.35,-0.49,17.18
+Before 40-lot adjustment,401 end to end,complete,293.51,7352.85,-4411.73,-19.94,123.35,-0.48,17.21
+Before 40-lot adjustment,401 end to end,complete,294.02,7370.45,-4413.53,-20.23,123.5,-0.45,15.9
+Before 40-lot adjustment,401 end to end,complete,294.52,7387.52,-4415.29,-20.58,123.61,-0.39,16.78
+Before 40-lot adjustment,401 end to end,complete,295.04,7405.17,-4417.13,-20.95,123.65,-0.32,16.71
+Before 40-lot adjustment,401 end to end,complete,295.54,7422.25,-4418.92,-21.32,123.66,-0.24,16.67
+Before 40-lot adjustment,401 end to end,complete,296.06,7439.89,-4420.78,-21.7,123.67,-0.15,17.32
+Before 40-lot adjustment,401 end to end,complete,296.56,7456.97,-4422.57,-22.07,123.67,-0.07,17.58
+Before 40-lot adjustment,401 end to end,complete,297.07,7474.62,-4424.43,-22.45,123.67,0.02,16.28
+Before 40-lot adjustment,401 end to end,complete,297.59,7492.27,-4426.28,-22.83,123.67,0.11,16.2
+Before 40-lot adjustment,401 end to end,complete,298.11,7509.92,-4428.14,-23.21,123.67,0.19,17.14
+Before 40-lot adjustment,401 end to end,complete,298.61,7526.99,-4429.92,-23.57,123.67,0.27,16.72
+Before 40-lot adjustment,401 end to end,complete,299.12,7544.65,-4431.75,-23.95,123.67,0.33,17.0
+Before 40-lot adjustment,401 end to end,complete,299.64,7562.3,-4433.57,-24.33,123.67,0.38,16.21
+Before 40-lot adjustment,401 end to end,complete,300.14,7579.38,-4435.31,-24.7,123.67,0.4,17.37
+Before 40-lot adjustment,401 end to end,complete,300.66,7597.04,-4437.08,-25.08,123.67,0.41,16.85
+Before 40-lot adjustment,401 end to end,complete,301.17,7614.69,-4438.83,-25.46,123.67,0.39,15.75
+Before 40-lot adjustment,401 end to end,complete,301.67,7631.78,-4440.52,-25.83,123.67,0.36,15.78
+Before 40-lot adjustment,401 end to end,complete,302.17,7648.88,-4442.18,-26.2,123.67,0.32,16.64
+Before 40-lot adjustment,401 end to end,complete,302.69,7666.54,-4443.9,-26.58,123.67,0.26,16.5
+Before 40-lot adjustment,401 end to end,complete,303.19,7683.64,-4445.55,-26.89,123.57,0.2,15.79
+Before 40-lot adjustment,401 end to end,complete,303.69,7700.71,-4447.2,-26.87,123.41,0.14,16.89
+Before 40-lot adjustment,401 end to end,complete,304.19,7717.77,-4448.84,-26.87,123.36,0.08,16.74
+Before 40-lot adjustment,401 end to end,complete,304.71,7735.39,-4450.54,-26.87,123.35,0.01,17.16
+Before 40-lot adjustment,401 end to end,complete,305.22,7753.01,-4452.24,-26.88,123.35,-0.05,16.54
+Before 40-lot adjustment,401 end to end,complete,305.73,7770.35,-4453.92,-26.89,123.35,-0.11,15.94
+Before 40-lot adjustment,401 end to end,complete,306.23,7787.4,-4455.57,-26.91,123.35,-0.17,17.2
+Before 40-lot adjustment,401 end to end,complete,306.75,7805.03,-4457.28,-26.92,123.35,-0.22,17.43
+Before 40-lot adjustment,401 end to end,complete,307.27,7822.65,-4459.0,-26.93,123.35,-0.27,17.1
+Before 40-lot adjustment,401 end to end,complete,307.78,7840.26,-4460.73,-26.94,123.35,-0.3,17.16
+Before 40-lot adjustment,401 end to end,complete,308.3,7857.87,-4462.47,-26.95,123.35,-0.32,16.96
+Before 40-lot adjustment,401 end to end,complete,308.8,7874.93,-4464.17,-26.96,123.35,-0.33,16.54
+Before 40-lot adjustment,401 end to end,complete,309.3,7891.97,-4465.88,-26.97,123.35,-0.32,17.73
+Before 40-lot adjustment,401 end to end,complete,309.81,7909.58,-4467.67,-26.98,123.35,-0.3,16.25
+Before 40-lot adjustment,401 end to end,complete,310.32,7926.63,-4469.4,-26.99,123.35,-0.28,17.27
+Before 40-lot adjustment,401 end to end,complete,310.83,7944.24,-4471.21,-27.0,123.35,-0.24,16.67
+Before 40-lot adjustment,401 end to end,complete,311.33,7961.29,-4472.95,-27.01,123.35,-0.2,16.93
+Before 40-lot adjustment,401 end to end,complete,311.85,7978.89,-4474.76,-27.02,123.35,-0.15,17.05
+Before 40-lot adjustment,401 end to end,complete,312.36,7996.22,-4476.55,-27.03,123.35,-0.1,17.47
+Before 40-lot adjustment,401 end to end,complete,312.87,8013.83,-4478.36,-27.04,123.35,-0.13,15.55
+Before 40-lot adjustment,401 end to end,complete,313.37,8030.87,-4480.12,-27.06,123.35,-0.17,16.47
+Before 40-lot adjustment,401 end to end,complete,313.89,8048.48,-4481.95,-27.07,123.35,-0.21,16.49
+Before 40-lot adjustment,401 end to end,complete,314.39,8065.51,-4483.71,-27.08,123.35,-0.23,16.68
+Before 40-lot adjustment,401 end to end,complete,314.89,8082.56,-4485.49,-27.09,123.35,-0.26,17.22
+Before 40-lot adjustment,401 end to end,complete,315.41,8100.16,-4487.34,-27.1,123.35,-0.27,16.45
+Before 40-lot adjustment,401 end to end,complete,315.91,8117.2,-4489.14,-27.11,123.35,-0.27,16.33
+Before 40-lot adjustment,401 end to end,complete,316.42,8134.8,-4491.0,-27.12,123.35,-0.26,15.89
+Before 40-lot adjustment,401 end to end,complete,316.92,8151.84,-4492.82,-27.13,123.35,-0.25,16.34
+Before 40-lot adjustment,401 end to end,complete,317.44,8169.44,-4494.7,-27.14,123.35,-0.23,16.71
+Before 40-lot adjustment,401 end to end,complete,317.94,8186.48,-4496.52,-27.16,123.35,-0.2,17.24
+Before 40-lot adjustment,401 end to end,complete,318.46,8204.08,-4498.41,-27.17,123.35,-0.17,17.56
+Before 40-lot adjustment,401 end to end,complete,318.97,8221.68,-4500.31,-27.18,123.35,-0.14,16.68
+Before 40-lot adjustment,401 end to end,complete,319.47,8238.71,-4502.14,-27.19,123.35,-0.1,16.91
+Before 40-lot adjustment,401 end to end,complete,319.99,8256.31,-4504.03,-27.2,123.35,-0.07,16.17
+Before 40-lot adjustment,401 end to end,complete,320.49,8273.35,-4505.87,-27.21,123.35,-0.03,16.66
+Before 40-lot adjustment,401 end to end,complete,321.01,8290.95,-4507.76,-27.22,123.35,0.01,17.59
+Before 40-lot adjustment,401 end to end,complete,321.51,8307.98,-4509.6,-27.23,123.35,0.04,16.71
+Before 40-lot adjustment,401 end to end,complete,322.01,8325.01,-4511.43,-27.25,123.35,0.08,16.83
+Before 40-lot adjustment,401 end to end,complete,322.51,8342.05,-4513.27,-27.26,123.35,0.11,18.11
+Before 40-lot adjustment,401 end to end,complete,323.02,8359.65,-4515.16,-27.27,123.35,0.15,15.55
+Before 40-lot adjustment,401 end to end,complete,323.52,8376.69,-4516.99,-27.28,123.35,0.18,16.56
+Before 40-lot adjustment,401 end to end,complete,324.04,8394.29,-4518.88,-27.29,123.35,0.21,17.12
+Before 40-lot adjustment,401 end to end,complete,324.54,8411.32,-4520.7,-27.3,123.35,0.23,17.46
+Before 40-lot adjustment,401 end to end,complete,325.06,8428.94,-4522.57,-27.31,123.35,0.24,17.26
+Before 40-lot adjustment,401 end to end,complete,325.57,8446.53,-4524.44,-27.32,123.35,0.25,16.86
+Before 40-lot adjustment,401 end to end,complete,326.09,8464.14,-4526.29,-27.33,123.35,0.25,17.23
+Before 40-lot adjustment,401 end to end,complete,326.59,8481.17,-4528.08,-27.34,123.35,0.24,17.06
+Before 40-lot adjustment,401 end to end,complete,327.11,8498.78,-4529.93,-27.36,123.35,0.22,16.99
+Before 40-lot adjustment,401 end to end,complete,327.62,8516.38,-4531.77,-27.37,123.35,0.2,17.04
+Before 40-lot adjustment,401 end to end,complete,328.14,8533.99,-4533.6,-27.38,123.35,0.18,16.47
+Before 40-lot adjustment,401 end to end,complete,328.64,8551.04,-4535.38,-27.39,123.35,0.15,16.9
+Before 40-lot adjustment,401 end to end,complete,329.14,8568.08,-4537.15,-27.4,123.35,0.12,17.55
+Before 40-lot adjustment,401 end to end,complete,329.64,8585.11,-4538.92,-27.41,123.35,0.09,16.82
+Before 40-lot adjustment,401 end to end,complete,330.16,8602.72,-4540.74,-27.42,123.35,0.06,15.9
+Before 40-lot adjustment,401 end to end,complete,330.66,8619.77,-4542.51,-27.43,123.35,0.03,17.15
+Before 40-lot adjustment,401 end to end,complete,331.17,8637.38,-4544.34,-27.45,123.35,0.0,17.42
+Before 40-lot adjustment,401 end to end,complete,331.69,8654.86,-4546.16,-27.46,123.35,-0.03,16.3
+Before 40-lot adjustment,401 end to end,complete,332.21,8672.47,-4547.99,-27.47,123.35,-0.06,17.01
+Before 40-lot adjustment,401 end to end,complete,332.71,8689.53,-4549.76,-27.48,123.35,-0.09,18.9
+Before 40-lot adjustment,401 end to end,complete,333.22,8707.12,-4551.59,-27.49,123.35,-0.11,16.19
+Before 40-lot adjustment,401 end to end,complete,333.72,8724.16,-4553.37,-27.5,123.35,-0.14,16.27
+Before 40-lot adjustment,401 end to end,complete,334.24,8741.76,-4555.2,-27.51,123.35,-0.16,17.27
+Before 40-lot adjustment,401 end to end,complete,334.76,8759.37,-4557.05,-27.52,123.35,-0.18,16.84
+Before 40-lot adjustment,401 end to end,complete,335.26,8776.41,-4558.83,-27.54,123.35,-0.19,17.9
+Before 40-lot adjustment,401 end to end,complete,335.77,8794.02,-4560.68,-27.55,123.35,-0.2,16.54
+Before 40-lot adjustment,401 end to end,complete,336.29,8811.63,-4562.54,-27.56,123.35,-0.2,17.1
+Before 40-lot adjustment,401 end to end,complete,336.81,8829.23,-4564.4,-27.57,123.35,-0.2,17.38
+Before 40-lot adjustment,401 end to end,complete,337.32,8846.83,-4566.27,-27.58,123.35,-0.19,15.99
+Before 40-lot adjustment,401 end to end,complete,337.82,8863.87,-4568.08,-27.59,123.35,-0.18,16.48
+Before 40-lot adjustment,401 end to end,complete,338.34,8881.47,-4569.95,-27.6,123.35,-0.17,16.8
+Before 40-lot adjustment,401 end to end,complete,338.84,8898.52,-4571.77,-27.61,123.35,-0.15,16.8
+Before 40-lot adjustment,401 end to end,complete,339.36,8916.11,-4573.65,-27.63,123.35,-0.13,16.32
+Before 40-lot adjustment,401 end to end,complete,339.86,8933.15,-4575.47,-27.64,123.35,-0.11,17.35
+Before 40-lot adjustment,401 end to end,complete,340.37,8950.75,-4577.35,-27.65,123.35,-0.08,16.51
+Before 40-lot adjustment,401 end to end,complete,340.87,8967.79,-4579.17,-27.66,123.35,-0.06,16.25
+Before 40-lot adjustment,401 end to end,complete,341.39,8985.39,-4581.06,-27.67,123.35,-0.04,16.49
+Before 40-lot adjustment,401 end to end,complete,341.89,9002.42,-4582.88,-27.68,123.35,-0.01,16.5
+Before 40-lot adjustment,401 end to end,complete,342.41,9020.02,-4584.76,-27.69,123.35,0.01,18.11
+Before 40-lot adjustment,401 end to end,complete,342.92,9037.63,-4586.64,-27.7,123.35,0.04,16.9
+Before 40-lot adjustment,401 end to end,complete,343.44,9055.23,-4588.53,-27.72,123.35,0.06,16.58
+Before 40-lot adjustment,401 end to end,complete,343.94,9072.27,-4590.35,-27.73,123.35,0.08,17.39
+Before 40-lot adjustment,401 end to end,complete,344.46,9089.87,-4592.23,-27.74,123.35,0.11,16.34
+Before 40-lot adjustment,401 end to end,complete,344.97,9107.47,-4594.12,-27.75,123.35,0.13,17.66
+Before 40-lot adjustment,401 end to end,complete,345.49,9125.07,-4596.0,-27.76,123.35,0.16,17.08
+Before 40-lot adjustment,401 end to end,complete,346.01,9142.68,-4597.88,-27.77,123.35,0.18,17.02
+Before 40-lot adjustment,401 end to end,complete,346.51,9159.72,-4599.69,-27.78,123.35,0.19,17.72
+Before 40-lot adjustment,401 end to end,complete,347.02,9177.31,-4601.56,-27.79,123.35,0.2,15.8
+Before 40-lot adjustment,401 end to end,complete,347.52,9194.36,-4603.37,-27.81,123.35,0.21,16.58
+Before 40-lot adjustment,401 end to end,complete,348.04,9211.96,-4605.23,-27.82,123.35,0.21,17.12
+Before 40-lot adjustment,401 end to end,complete,348.54,9229.0,-4607.02,-27.83,123.35,0.2,17.51
+Before 40-lot adjustment,401 end to end,complete,349.06,9246.6,-4608.87,-27.84,123.35,0.2,16.59
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,0.02,5729.31,-375.92,-2.05,0.0,-0.0,16.35
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,0.52,5729.92,-375.83,-2.04,9.8,0.0,16.2
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,1.02,5732.22,-375.5,-2.04,22.95,0.0,16.72
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,1.53,5737.0,-374.83,-2.04,42.78,0.03,17.38
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,2.03,5744.39,-374.09,-2.03,62.1,-0.66,16.68
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,2.55,5754.85,-373.73,-2.04,81.7,-1.48,16.8
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,3.05,5766.47,-373.98,-2.04,84.9,-1.73,16.49
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,3.57,5778.73,-374.69,-2.05,85.84,-1.56,16.45
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,4.07,5790.64,-375.6,-2.05,86.06,-1.17,16.36
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,4.57,5802.56,-376.58,-2.05,86.13,-0.71,15.19
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,5.08,5814.88,-377.6,-2.05,86.16,-0.22,16.84
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,5.58,5826.81,-378.58,-2.06,86.17,0.24,17.57
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,6.09,5838.74,-379.49,-2.06,86.17,0.63,17.66
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,6.6,5851.08,-380.3,-2.06,86.17,0.9,16.83
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,7.12,5863.43,-380.94,-2.07,86.17,1.01,16.77
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,7.62,5875.39,-381.43,-2.07,86.17,0.97,17.23
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,8.13,5887.74,-381.82,-2.07,86.17,0.82,16.6
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,8.65,5900.11,-382.16,-2.08,86.17,0.62,17.11
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,9.17,5912.47,-382.47,-2.08,86.17,0.4,16.93
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,9.68,5924.83,-382.78,-2.08,86.17,0.17,16.72
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,10.2,5937.2,-383.09,-2.09,86.17,-0.06,16.43
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,10.72,5949.56,-383.41,-2.09,86.17,-0.28,16.62
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,11.22,5961.52,-383.75,-2.09,86.17,-0.46,17.0
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,11.72,5973.56,-384.15,-2.1,86.17,-0.58,26.35
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,12.23,5985.64,-384.61,-2.1,86.17,-0.65,16.4
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,12.74,5998.0,-385.14,-2.1,86.17,-0.65,16.49
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,13.24,6009.95,-385.71,-2.11,86.17,-0.61,16.57
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,13.75,6022.11,-386.33,-2.11,86.17,-0.52,16.14
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,14.25,6034.06,-386.96,-2.11,86.17,-0.41,18.07
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,14.77,6046.41,-387.62,-2.12,86.17,-0.29,16.61
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,15.28,6058.76,-388.28,-2.12,86.17,-0.16,16.04
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,15.78,6070.71,-388.93,-2.12,86.17,-0.03,11.86
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,16.28,6082.66,-389.57,-2.13,86.17,0.09,16.96
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,16.78,6094.61,-390.21,-2.13,86.17,0.21,16.85
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,17.28,6106.56,-390.83,-2.13,86.17,0.31,16.47
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,17.8,6118.91,-391.45,-2.14,86.17,0.39,17.48
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,18.32,6131.27,-392.05,-2.14,86.17,0.45,16.47
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,18.83,6143.62,-392.61,-2.14,86.17,0.47,17.49
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,19.35,6155.97,-393.14,-2.15,86.17,0.46,17.03
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,19.87,6168.33,-393.64,-2.15,86.17,0.42,16.61
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,20.37,6180.3,-394.11,-2.15,86.17,0.37,15.89
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,20.87,6192.45,-394.57,-2.15,86.17,0.31,16.4
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,21.38,6204.4,-395.18,-2.15,86.16,-0.41,16.45
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,21.88,6216.5,-396.44,-2.17,86.12,-1.68,17.11
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,22.39,6228.27,-398.53,-2.19,86.13,-2.07,18.33
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,22.9,6240.32,-401.31,-2.21,86.16,-1.84,16.71
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,23.4,6251.91,-404.29,-2.22,86.18,-1.34,16.49
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,23.92,6263.87,-407.45,-2.24,86.18,-0.72,16.52
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,24.43,6275.82,-410.61,-2.26,86.19,-0.1,17.08
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,24.95,6287.8,-413.73,-2.27,86.19,0.47,17.18
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,25.47,6299.8,-416.71,-2.29,86.18,0.9,16.1
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,25.97,6311.65,-419.45,-2.3,86.18,1.12,16.37
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,26.48,6323.36,-421.98,-2.32,86.19,1.13,16.8
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,26.99,6335.46,-424.54,-2.34,86.19,0.52,17.61
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,27.49,6347.17,-427.03,-2.36,86.19,-0.06,17.31
+Before 40-lot adjustment,Highway 2 at the Trulls junction,complete,28.01,6359.25,-429.67,-2.37,86.19,-0.59,16.83
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,0.02,3929.96,4094.58,37.51,0.0,-0.0,17.66
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,0.53,3930.6,4094.58,37.52,9.77,0.0,27.4
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,1.03,3933.01,4094.59,37.52,23.48,0.0,16.37
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,1.53,3937.72,4094.61,37.52,42.77,0.0,16.48
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,2.05,3945.45,4094.63,37.52,62.87,0.01,16.46
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,2.55,3955.64,4094.66,37.52,82.0,0.01,17.61
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,3.07,3967.69,4094.7,37.52,85.01,0.02,17.08
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,3.58,3979.97,4094.74,37.52,85.86,0.02,16.65
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,4.08,3991.91,4094.77,37.52,86.07,0.03,16.99
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,4.6,4004.27,4094.81,37.52,86.13,0.03,16.62
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,5.12,4016.64,4094.85,37.52,86.15,0.04,17.07
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,5.62,4028.6,4094.88,37.52,86.16,0.05,17.71
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,6.12,4040.58,4094.92,37.52,86.16,0.05,17.67
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,6.63,4052.93,4094.96,37.52,86.16,0.06,15.91
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,7.14,4064.91,4094.99,37.52,86.16,0.06,16.54
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,7.65,4077.25,4095.03,37.52,86.16,0.07,17.06
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,8.17,4089.61,4095.07,37.52,86.16,0.08,16.92
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,8.67,4101.58,4095.11,37.52,86.16,0.08,16.46
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,9.18,4113.95,4095.14,37.52,86.16,0.09,16.6
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,9.7,4126.3,4095.18,37.53,86.16,0.1,17.85
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,10.22,4138.67,4095.2,37.52,86.17,-0.18,16.72
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,10.72,4150.64,4095.2,37.52,86.17,-0.45,17.6
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,11.23,4163.0,4095.13,37.52,86.17,-0.65,17.02
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,11.75,4175.37,4094.97,37.51,86.17,-0.76,16.44
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,12.25,4187.33,4094.72,37.51,86.17,-0.78,16.65
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,12.77,4199.7,4094.39,37.51,86.17,-0.72,17.17
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,13.27,4211.66,4094.02,37.51,86.17,-0.61,16.66
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,13.78,4223.82,4093.61,37.5,86.17,-0.47,16.97
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,14.29,4236.19,4093.17,37.5,86.17,-0.31,16.82
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,14.79,4248.14,4092.75,37.5,86.17,-0.15,16.46
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,15.31,4260.5,4092.31,37.5,86.17,0.01,16.8
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,15.81,4272.46,4091.9,37.49,86.17,0.16,17.05
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,16.32,4284.2,4091.5,37.49,86.17,0.3,16.27
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,16.83,4296.16,4091.12,37.49,86.17,0.42,16.73
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,17.34,4308.52,4090.76,37.49,86.17,0.5,16.97
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,17.86,4320.89,4090.45,37.48,86.17,0.54,17.78
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,18.38,4333.25,4090.18,37.48,86.17,0.53,16.68
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,18.89,4345.62,4089.95,37.48,86.17,0.49,17.14
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,19.39,4357.58,4089.75,37.48,86.17,0.43,16.54
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,19.89,4369.55,4089.56,37.48,86.17,0.35,17.3
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,20.39,4381.36,4089.39,37.47,86.17,0.26,16.25
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,20.9,4393.53,4089.21,37.47,86.17,0.17,17.13
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,21.42,4405.9,4089.06,37.47,86.16,0.37,16.54
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,21.93,4418.26,4088.96,37.47,86.16,0.57,16.06
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,22.45,4430.62,4088.94,37.47,86.16,0.7,16.45
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,22.96,4442.78,4089.0,37.47,86.16,0.75,15.8
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,23.46,4454.76,4089.13,37.47,86.16,0.72,17.17
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,23.96,4466.73,4089.32,37.47,86.16,0.63,17.16
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,24.48,4479.08,4089.55,37.48,86.16,0.5,16.18
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,24.98,4491.05,4089.79,37.48,86.16,0.36,17.49
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,25.49,4503.41,4090.04,37.48,86.16,0.21,16.65
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,25.99,4515.38,4090.29,37.48,86.16,0.07,16.56
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,26.51,4527.74,4090.55,37.48,86.16,-0.08,17.21
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,27.01,4539.71,4090.79,37.48,86.16,-0.22,16.83
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,27.53,4552.07,4091.01,37.48,86.16,-0.35,17.06
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,28.04,4564.44,4091.21,37.48,86.16,-0.44,16.73
+Before 40-lot adjustment,Taunton past Townline and the yard,complete,28.56,4576.8,4091.38,37.48,86.16,-0.5,17.69
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,0.02,6185.79,2146.89,19.8,0.0,-0.0,16.95
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,0.52,6185.78,2147.5,19.8,9.74,0.0,16.49
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,1.03,6185.74,2149.92,19.83,23.26,0.0,16.67
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,1.55,6185.67,2154.79,19.87,43.0,0.0,17.31
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,2.07,6185.56,2162.53,19.94,62.92,0.01,17.08
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,2.58,6185.41,2173.11,20.04,82.52,0.01,15.89
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,3.09,6185.24,2184.94,20.15,84.9,0.02,16.81
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,3.61,6185.07,2197.2,20.26,85.75,0.02,16.74
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,4.13,6184.9,2209.53,20.37,85.94,0.03,16.87
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,4.64,6184.72,2221.86,20.48,86.0,0.04,16.24
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,5.15,6184.55,2234.01,20.59,86.01,0.05,17.12
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,5.67,6184.38,2246.35,20.7,86.01,0.05,16.94
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,6.17,6184.21,2258.3,20.81,86.02,0.06,16.76
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,6.68,6184.03,2270.64,20.93,86.02,0.07,16.88
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,7.2,6183.86,2282.98,21.04,86.02,0.07,17.4
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,7.7,6183.69,2294.93,21.15,86.02,0.08,17.67
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,8.22,6183.51,2307.27,21.26,86.02,0.08,16.16
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,8.72,6183.33,2319.21,21.37,86.02,0.09,15.78
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,9.23,6183.15,2331.56,21.48,86.02,0.09,17.36
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,9.73,6182.98,2343.5,21.59,86.02,0.09,17.22
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,10.23,6182.8,2355.46,21.7,86.02,0.09,17.73
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,10.75,6182.62,2367.8,21.81,86.02,0.09,16.97
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,11.25,6182.44,2379.74,21.92,86.02,0.08,17.16
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,11.77,6182.25,2392.08,22.03,86.02,0.08,16.13
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,12.28,6182.07,2404.43,22.14,86.02,0.08,16.36
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,12.78,6181.89,2416.37,22.25,86.02,0.07,16.18
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,13.3,6181.7,2428.71,22.36,86.02,0.06,16.47
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,13.8,6181.52,2440.66,22.47,86.02,0.06,16.37
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,14.32,6181.33,2453.0,22.58,86.02,0.05,16.23
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,14.82,6181.15,2464.95,22.69,86.02,0.05,15.94
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,15.32,6180.97,2476.89,22.8,86.02,0.04,16.55
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,15.83,6180.78,2489.23,22.91,86.02,0.03,17.59
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,16.34,6180.59,2501.38,23.02,86.02,0.03,16.84
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,16.86,6180.4,2513.72,23.14,86.02,0.02,16.85
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,17.36,6180.22,2525.67,23.25,86.02,-0.05,16.94
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,17.88,6180.04,2538.01,23.36,86.02,-0.15,17.02
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,18.39,6179.86,2550.36,23.47,86.02,-0.24,17.09
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,18.92,6179.7,2562.99,23.59,86.02,-0.31,28.21
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,19.43,6179.56,2575.04,23.7,86.02,-0.36,16.51
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,19.94,6179.44,2587.38,23.81,86.02,-0.39,16.97
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,20.46,6179.35,2599.73,23.92,86.02,-0.4,17.94
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,20.97,6179.27,2612.07,24.03,86.02,-0.39,15.84
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,21.48,6179.22,2624.22,24.14,86.02,-0.35,16.44
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,21.98,6179.18,2636.17,24.25,86.02,-0.31,16.27
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,22.5,6179.14,2648.51,24.36,86.02,-0.25,16.98
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,23.02,6179.11,2660.86,24.48,86.02,-0.19,15.91
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,23.52,6179.09,2672.8,24.59,86.02,-0.13,16.75
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,24.03,6179.06,2685.14,24.7,86.02,-0.07,15.84
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,24.53,6179.04,2697.09,24.81,86.02,-0.01,16.64
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,25.03,6179.02,2709.04,24.91,86.02,0.05,17.61
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,25.55,6178.99,2721.38,25.03,86.02,0.11,16.66
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,26.05,6178.96,2733.33,25.14,86.02,0.17,16.99
+Before 40-lot adjustment,Trulls at Prince Rupert,complete,26.57,6178.92,2745.67,25.25,86.02,0.22,16.78
+Before 40-lot adjustment,Prince Rupert past number 46,complete,0.02,6174.6,2518.0,23.16,-0.0,0.0,16.37
+Before 40-lot adjustment,Prince Rupert past number 46,complete,0.52,6173.96,2518.02,23.16,9.98,0.0,16.26
+Before 40-lot adjustment,Prince Rupert past number 46,complete,1.03,6171.55,2518.12,23.13,23.66,0.0,16.83
+Before 40-lot adjustment,Prince Rupert past number 46,complete,1.55,6166.62,2518.33,23.14,43.49,0.0,16.12
+Before 40-lot adjustment,Prince Rupert past number 46,complete,2.06,6159.72,2518.62,23.15,50.26,0.01,16.39
+Before 40-lot adjustment,Prince Rupert past number 46,complete,2.57,6152.59,2518.92,23.15,50.53,0.01,17.36
+Before 40-lot adjustment,Prince Rupert past number 46,complete,3.08,6145.34,2519.23,23.15,50.54,0.02,16.51
+Before 40-lot adjustment,Prince Rupert past number 46,complete,3.58,6138.33,2519.53,23.15,50.54,0.02,16.64
+Before 40-lot adjustment,Prince Rupert past number 46,complete,4.08,6131.32,2519.82,23.16,50.54,0.03,17.05
+Before 40-lot adjustment,Prince Rupert past number 46,complete,4.58,6124.31,2520.12,23.16,50.54,0.03,16.46
+Before 40-lot adjustment,Prince Rupert past number 46,complete,5.1,6117.06,2520.42,23.16,50.38,0.04,16.89
+Before 40-lot adjustment,Prince Rupert past number 46,complete,5.62,6111.05,2520.68,23.17,40.95,0.04,17.37
+Before 40-lot adjustment,Prince Rupert past number 46,complete,6.13,6105.11,2520.93,23.17,41.56,0.04,17.28
+Before 40-lot adjustment,Prince Rupert past number 46,complete,6.63,6099.34,2521.17,23.17,41.56,0.05,17.43
+Before 40-lot adjustment,Prince Rupert past number 46,complete,7.15,6093.38,2521.42,23.17,41.56,0.05,16.81
+Before 40-lot adjustment,Prince Rupert past number 46,complete,7.67,6087.43,2521.69,23.17,41.56,0.06,16.92
+Before 40-lot adjustment,Prince Rupert past number 46,complete,8.17,6081.58,2522.23,23.18,42.1,-0.02,16.76
+Before 40-lot adjustment,Prince Rupert past number 46,complete,8.7,6075.01,2523.58,23.2,50.1,-1.09,41.5
+Before 40-lot adjustment,Prince Rupert past number 46,complete,9.21,6067.9,2525.85,23.23,50.51,-1.51,16.91
+Before 40-lot adjustment,Prince Rupert past number 46,complete,9.71,6061.37,2528.41,23.25,50.52,-1.44,16.64
+Before 40-lot adjustment,Prince Rupert past number 46,complete,10.21,6054.92,2531.17,23.27,50.52,-1.16,17.06
+Before 40-lot adjustment,Prince Rupert past number 46,complete,10.73,6048.32,2534.08,23.29,50.52,-0.8,16.82
+Before 40-lot adjustment,Prince Rupert past number 46,complete,11.24,6041.7,2537.01,23.32,50.52,-0.42,17.36
+Before 40-lot adjustment,Prince Rupert past number 46,complete,11.74,6035.28,2539.85,23.34,50.52,-0.06,18.52
+Before 40-lot adjustment,Prince Rupert past number 46,complete,12.26,6028.63,2542.75,23.36,50.52,0.28,16.34
+Before 40-lot adjustment,Prince Rupert past number 46,complete,12.76,6022.17,2545.49,23.39,50.52,0.54,16.41
+Before 40-lot adjustment,Prince Rupert past number 46,complete,13.26,6015.67,2548.13,23.41,50.52,0.68,16.26
+Before 40-lot adjustment,Prince Rupert past number 46,complete,13.77,6008.91,2550.75,23.43,50.52,0.73,16.54
+Before 40-lot adjustment,Prince Rupert past number 46,complete,14.28,6002.34,2553.22,23.46,50.52,0.69,16.65
+Before 40-lot adjustment,Prince Rupert past number 46,complete,14.79,5995.53,2555.72,23.48,50.52,0.6,16.81
+Before 40-lot adjustment,Prince Rupert past number 46,complete,15.29,5988.94,2558.1,23.5,50.52,0.48,16.7
+Before 40-lot adjustment,Prince Rupert past number 46,complete,15.79,5982.33,2560.48,23.52,50.52,0.34,17.03
+Before 40-lot adjustment,Prince Rupert past number 46,complete,16.29,5975.72,2562.85,23.55,50.52,0.2,16.92
+Before 40-lot adjustment,Prince Rupert past number 46,complete,16.79,5969.12,2565.22,23.57,50.52,0.06,17.0
+Before 40-lot adjustment,Prince Rupert past number 46,complete,17.31,5962.29,2567.65,23.59,50.52,0.2,16.43
+Before 40-lot adjustment,Prince Rupert past number 46,complete,17.81,5955.65,2569.93,23.61,50.52,0.39,17.02
+Before 40-lot adjustment,Prince Rupert past number 46,complete,18.32,5948.85,2572.07,23.63,50.53,0.75,16.95
+Before 40-lot adjustment,Prince Rupert past number 46,complete,18.83,5941.86,2574.02,23.64,50.53,0.96,17.76
+Before 40-lot adjustment,Prince Rupert past number 46,complete,19.35,5934.82,2575.78,23.66,50.53,0.97,16.04
+Before 40-lot adjustment,Prince Rupert past number 46,complete,19.85,5927.96,2577.22,23.67,50.52,0.72,16.15
+Before 40-lot adjustment,Prince Rupert past number 46,complete,20.35,5921.01,2578.14,23.68,50.52,1.07,15.65
+Before 40-lot adjustment,Prince Rupert past number 46,complete,20.87,5913.77,2578.52,23.68,50.53,1.38,16.51
+Before 40-lot adjustment,Prince Rupert past number 46,complete,21.37,5906.63,2578.53,23.68,50.54,1.31,17.05
+Before 40-lot adjustment,Prince Rupert past number 46,complete,21.89,5899.39,2578.31,23.68,50.53,1.02,17.11
+Before 40-lot adjustment,Prince Rupert past number 46,complete,22.39,5892.38,2577.83,23.68,50.54,0.94,18.82
+Before 40-lot adjustment,Prince Rupert past number 46,complete,22.91,5885.17,2577.06,23.67,50.54,1.08,16.45
+Before 40-lot adjustment,Prince Rupert past number 46,complete,23.41,5878.22,2576.12,23.66,50.54,1.02,16.65
+Before 40-lot adjustment,Prince Rupert past number 46,complete,23.92,5871.04,2575.04,23.65,50.54,0.84,16.52
+Before 40-lot adjustment,Prince Rupert past number 46,complete,24.42,5864.11,2573.92,23.64,50.54,0.6,16.48
+Before 40-lot adjustment,Prince Rupert past number 46,complete,24.94,5856.98,2572.62,23.63,50.54,0.67,17.47
+Before 40-lot adjustment,Prince Rupert past number 46,complete,25.44,5850.11,2571.17,23.62,50.55,0.89,16.59
+Before 40-lot adjustment,Prince Rupert past number 46,complete,25.94,5843.28,2569.54,23.6,50.55,0.93,19.74
+Before 40-lot adjustment,Prince Rupert past number 46,complete,26.46,5836.26,2567.69,23.59,50.54,0.8,16.91
+Before 40-lot adjustment,Prince Rupert past number 46,complete,26.97,5829.35,2565.51,23.57,50.54,0.95,16.9
+Before 40-lot adjustment,Prince Rupert past number 46,complete,27.49,5822.55,2562.97,23.54,50.55,1.18,16.57
+Before 40-lot adjustment,Prince Rupert past number 46,complete,27.99,5816.07,2560.27,23.52,50.55,1.14,16.38
+Before 40-lot adjustment,Prince Rupert past number 46,complete,28.49,5809.71,2557.3,23.49,50.54,0.8,17.6
+Before 40-lot adjustment,Prince Rupert past number 46,complete,28.99,5803.58,2553.89,23.46,50.55,1.14,17.6
+Before 40-lot adjustment,Prince Rupert past number 46,complete,29.49,5797.69,2550.05,23.42,50.56,1.35,17.6
+Before 40-lot adjustment,Prince Rupert past number 46,complete,30.01,5791.79,2545.84,23.39,50.56,1.25,16.45
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,0.02,4233.68,-3697.49,-22.28,0.0,-0.0,17.82
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,0.52,4234.15,-3697.88,-22.29,9.76,-0.0,17.1
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,1.02,4235.94,-3699.37,-22.3,22.97,0.0,16.68
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,1.53,4239.66,-3702.46,-22.32,42.84,0.0,16.31
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,2.04,4245.38,-3707.23,-22.35,62.37,0.0,16.62
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,2.55,4253.47,-3713.96,-22.39,82.22,0.01,16.55
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,3.07,4262.95,-3721.85,-22.43,90.56,0.02,17.29
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,3.59,4273.72,-3730.81,-22.49,103.31,0.02,17.79
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,4.1,4285.86,-3740.92,-22.55,115.44,0.03,16.11
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,4.6,4298.69,-3751.6,-22.62,122.4,0.04,17.16
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,5.1,4311.83,-3762.53,-22.68,123.18,0.05,14.48
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,5.62,4325.42,-3773.85,-22.75,123.34,0.06,17.27
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,6.12,4338.59,-3784.82,-22.82,123.38,0.07,17.05
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,6.63,4352.19,-3796.14,-22.89,123.39,0.09,17.26
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,7.14,4365.37,-3807.11,-22.96,123.39,0.1,16.98
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,7.65,4378.98,-3818.44,-23.03,123.4,0.11,16.3
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,8.15,4392.16,-3829.39,-23.09,123.39,0.1,17.12
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,8.65,4405.58,-3840.04,-23.14,123.29,1.63,17.34
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,9.17,4420.2,-3850.0,-23.2,123.22,2.89,17.21
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,9.67,4435.05,-3858.5,-23.25,123.28,2.78,17.19
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,10.18,4450.76,-3866.63,-23.31,123.35,1.92,16.55
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,10.68,4466.09,-3874.3,-23.36,123.37,0.85,16.97
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,11.19,4481.42,-3881.97,-23.41,123.38,-0.22,17.33
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,11.7,4497.18,-3890.03,-23.47,123.38,-1.17,15.16
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,12.2,4512.26,-3898.16,-23.52,123.37,-1.71,16.92
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,12.72,4527.62,-3906.99,-23.57,123.37,-1.79,17.01
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,13.22,4542.29,-3915.83,-23.63,123.38,-1.52,16.59
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,13.73,4557.11,-3924.99,-23.68,123.38,-1.05,18.25
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,14.24,4572.14,-3934.36,-23.73,123.38,-0.5,17.77
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,14.76,4587.16,-3943.73,-23.79,123.38,0.06,16.67
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,15.28,4602.21,-3953.05,-23.84,123.38,0.56,16.3
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,15.79,4617.45,-3962.08,-23.88,123.33,1.65,17.04
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,16.29,4632.57,-3970.13,-23.93,123.32,2.34,16.66
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,16.81,4648.56,-3977.72,-23.98,123.34,2.23,17.15
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,17.33,4664.76,-3984.84,-24.03,123.36,1.62,16.6
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,17.84,4681.03,-3991.81,-24.07,123.37,0.83,17.1
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,18.34,4696.8,-3998.53,-24.12,123.38,0.04,17.5
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,18.86,4713.06,-4005.52,-24.17,123.38,-0.72,16.81
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,19.38,4729.25,-4012.71,-24.21,123.37,-1.27,17.28
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,19.89,4745.3,-4020.17,-24.26,123.37,-1.52,17.35
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,20.39,4760.71,-4027.67,-24.31,123.37,-1.45,17.44
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,20.89,4776.04,-4035.36,-24.35,123.37,-1.18,17.57
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,21.41,4791.81,-4043.39,-24.4,123.38,-0.78,16.78
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,21.93,4807.56,-4051.46,-24.44,123.38,-0.35,16.62
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,22.43,4822.82,-4059.28,-24.49,123.38,0.07,16.55
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,22.94,4838.59,-4067.33,-24.54,123.38,0.48,16.34
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,23.47,4854.79,-4075.51,-24.58,123.38,0.81,29.06
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,23.98,4870.25,-4083.18,-24.63,123.38,1.01,16.47
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,24.48,4886.0,-4090.63,-24.69,123.26,1.27,19.45
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,24.99,4901.84,-4097.14,-24.71,123.24,2.55,12.27
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,25.5,4918.61,-4102.72,-24.74,123.28,2.66,16.15
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,26.0,4935.09,-4107.42,-24.77,123.33,2.02,16.62
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,26.51,4951.92,-4111.92,-24.8,123.36,1.09,16.58
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,27.03,4969.03,-4116.45,-24.84,123.36,0.1,16.67
+Before 40-lot adjustment,401 repeat 6.72 to 7.60 km,complete,27.54,4986.12,-4121.05,-24.87,123.36,-0.82,16.11

@@ -1,0 +1,206 @@
+{
+  "complete": true,
+  "quests": [
+    {
+      "quest": 1,
+      "name": "Mulch Money",
+      "reward": 40,
+      "location": [
+        2999.9999999971124,
+        -3000.000000000155,
+        31.09164592393499
+      ],
+      "startSave": {
+        "CurrentQuestID": 1,
+        "QuestStage": 1,
+        "CompletedQuests": 0,
+        "Cash": 0,
+        "Affinity": 0,
+        "TruckParked": 0,
+        "CarryingItem": 0
+      },
+      "objectiveSave": {
+        "CurrentQuestID": 1,
+        "QuestStage": 2,
+        "CompletedQuests": 0,
+        "Cash": 0,
+        "Affinity": 0,
+        "TruckParked": 0,
+        "CarryingItem": 1
+      },
+      "turnInSave": {
+        "CurrentQuestID": 0,
+        "QuestStage": 0,
+        "CompletedQuests": 1,
+        "Cash": 40,
+        "Affinity": 1,
+        "TruckParked": 0,
+        "CarryingItem": 0
+      },
+      "passed": true
+    },
+    {
+      "quest": 2,
+      "name": "Parts Run",
+      "reward": 50,
+      "location": [
+        6516.36625996453,
+        26667.253299537555,
+        -152.50554607980274
+      ],
+      "startSave": {
+        "CurrentQuestID": 2,
+        "QuestStage": 1,
+        "CompletedQuests": 1,
+        "Cash": 40,
+        "Affinity": 1,
+        "TruckParked": 0,
+        "CarryingItem": 0
+      },
+      "objectiveSave": {
+        "CurrentQuestID": 2,
+        "QuestStage": 2,
+        "CompletedQuests": 1,
+        "Cash": 40,
+        "Affinity": 1,
+        "TruckParked": 0,
+        "CarryingItem": 1
+      },
+      "turnInSave": {
+        "CurrentQuestID": 0,
+        "QuestStage": 0,
+        "CompletedQuests": 2,
+        "Cash": 90,
+        "Affinity": 2,
+        "TruckParked": 0,
+        "CarryingItem": 0
+      },
+      "passed": true
+    },
+    {
+      "quest": 3,
+      "name": "Check the Lot",
+      "reward": 30,
+      "location": [
+        696325.5604931694,
+        57669.905873761105,
+        -262.9298873989069
+      ],
+      "startSave": {
+        "CurrentQuestID": 3,
+        "QuestStage": 1,
+        "CompletedQuests": 2,
+        "Cash": 90,
+        "Affinity": 2,
+        "TruckParked": 0,
+        "CarryingItem": 0
+      },
+      "objectiveSave": {
+        "CurrentQuestID": 3,
+        "QuestStage": 2,
+        "CompletedQuests": 2,
+        "Cash": 90,
+        "Affinity": 2,
+        "TruckParked": 0,
+        "CarryingItem": 0
+      },
+      "turnInSave": {
+        "CurrentQuestID": 0,
+        "QuestStage": 0,
+        "CompletedQuests": 3,
+        "Cash": 120,
+        "Affinity": 3,
+        "TruckParked": 0,
+        "CarryingItem": 0
+      },
+      "passed": true
+    },
+    {
+      "quest": 4,
+      "name": "Fancy Delivery",
+      "reward": 60,
+      "location": [
+        3356.790172512382,
+        -63945.05832172444,
+        307.4407185001118
+      ],
+      "startSave": {
+        "CurrentQuestID": 4,
+        "QuestStage": 1,
+        "CompletedQuests": 3,
+        "Cash": 120,
+        "Affinity": 3,
+        "TruckParked": 0,
+        "CarryingItem": 1
+      },
+      "objectiveSave": {
+        "CurrentQuestID": 4,
+        "QuestStage": 2,
+        "CompletedQuests": 3,
+        "Cash": 120,
+        "Affinity": 3,
+        "TruckParked": 0,
+        "CarryingItem": 0
+      },
+      "turnInSave": {
+        "CurrentQuestID": 0,
+        "QuestStage": 0,
+        "CompletedQuests": 4,
+        "Cash": 180,
+        "Affinity": 4,
+        "TruckParked": 0,
+        "CarryingItem": 0
+      },
+      "passed": true
+    },
+    {
+      "quest": 5,
+      "name": "Lake Run",
+      "reward": 100,
+      "location": [
+        581682.4589098182,
+        439191.19892267644,
+        -1762.4791488084643
+      ],
+      "startSave": {
+        "CurrentQuestID": 5,
+        "QuestStage": 1,
+        "CompletedQuests": 4,
+        "Cash": 180,
+        "Affinity": 4,
+        "TruckParked": 0,
+        "CarryingItem": 0
+      },
+      "returnSave": {
+        "CurrentQuestID": 5,
+        "QuestStage": 1,
+        "CompletedQuests": 4,
+        "Cash": 180,
+        "Affinity": 4,
+        "TruckParked": 0,
+        "CarryingItem": 1
+      },
+      "objectiveSave": {
+        "CurrentQuestID": 5,
+        "QuestStage": 2,
+        "CompletedQuests": 4,
+        "Cash": 180,
+        "Affinity": 4,
+        "TruckParked": 1,
+        "CarryingItem": 0
+      },
+      "turnInSave": {
+        "CurrentQuestID": 0,
+        "QuestStage": 0,
+        "CompletedQuests": 5,
+        "Cash": 280,
+        "Affinity": 5,
+        "TruckParked": 1,
+        "CarryingItem": 0
+      },
+      "passed": true
+    }
+  ],
+  "method": "Staging PIE. Blueprint quest start, simulated E or proximity, direct truck possession for Lake Run, turn-in and readback of the staging save. Travel is teleported.",
+  "resetVerified": true
+}

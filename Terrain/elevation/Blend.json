@@ -1,0 +1,10 @@
+{
+  "final_pad_fixups": 171,
+  "max_pad_change_m": 0.045623779296875,
+  "grid_cells": 4068289,
+  "source_available": 1797059,
+  "adjusted": 1352572,
+  "adjusted_gt_10cm": 1289953,
+  "maximum_abs_change_m": 10.00152587890625,
+  "method": "Compare the measured blend to the pre-blend design before edge fixes, in units of 130 m per 65536 integer steps."
+}

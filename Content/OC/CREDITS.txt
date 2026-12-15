@@ -1,0 +1,14 @@
+Contains information licensed under the Open Government Licence – Canada.
+Natural Resources Canada, CanElevation HRDEM, 1 m bare-earth DTM. The level uses adapted elevations. The reference coverage and attribution are documented in Terrain/elevation/DTM.md.
+https://open.canada.ca/en/open-government-licence-canada
+
+© OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+The current version contains no new OpenStreetMap extract. This attribution is included for the road and footprint import workflow. OSM data is licensed under the ODbL.
+
+Toronto Financial District reference point from GeoNames, CC BY 4.0. Adapted to game coordinates.
+https://www.geonames.org/7870795/financial-district.html
+https://creativecommons.org/licenses/by/4.0/
+
+The prior map used Google Maps and Street View as visual references. No Google tiles, imagery or extracted geometry are included.
+The existing character credits are in Characters/CREDITS.txt.

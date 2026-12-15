@@ -1,0 +1,41 @@
+{
+  "modes": {
+    "BP_B1_DowntownBlock": [
+      "B1_Bay3_0",
+      "B1_Bay3_1",
+      "B1_Bay3_2",
+      "B1_Bay2_0",
+      "B1_Bay2_1",
+      "B1_Bay2_2",
+      "B1_Bay4_0",
+      "B1_Bay4_1",
+      "B1_Bay4_2",
+      "B1_Midrise",
+      "B1_Museum"
+    ],
+    "BP_B2_PlazaStrip": [
+      "B2_Strip",
+      "B2_Anchor",
+      "B2_Industrial"
+    ],
+    "BP_B3_PadBuilding": [
+      "B3_QSR",
+      "B3_Bank",
+      "B3_Pumps",
+      "B3_Auto",
+      "B3_Kiosk"
+    ],
+    "BP_B4_LowRise": [
+      "B4_Lowrise",
+      "B4_Estate"
+    ],
+    "H6_Prewar": [
+      "H6_Gable",
+      "H6_Hip"
+    ],
+    "BP_BuildingLot": [
+      "Lot_Parking"
+    ]
+  },
+  "issues": []
+}

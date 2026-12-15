@@ -1,0 +1,3 @@
+[2026.12.14-12.45.28:506][502]LogConsoleManager: Warning: Performance warning: Console object named 'r.Water.OceanFallbackDepth' shows many (500) FindConsoleObject() calls (consider caching e.g. using static)
+[2026.12.14-12.45.28:900][551]LogWorldPartitionHLODsBuilder: Display: #### Built 547 HLOD actors ####
+[2026.12.14-12.45.29:094][551]LogInit: Display: Success - 0 error(s), 1 warning(s)

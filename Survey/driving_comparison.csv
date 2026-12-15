@@ -1,0 +1,11 @@
+Run,Road,Result,Peak km/h,Frames at 80+,Mean ms,Median ms,P95 ms,Max ms,Frames >50 ms,Frames >100 ms
+Final,Highway 2,complete,93.26,730,33.337,33.262,36.553,152.595,6,1
+Final,Trulls Rd,complete,93.21,724,33.541,33.282,38.289,61.579,4,0
+First,Highway 2,complete,93.26,1063,23.358,24.193,25.937,652.812,1,1
+First,Trulls Rd,complete,93.21,966,25.23,25.014,26.322,90.241,4,0
+Repeat,Highway 2,complete,93.26,965,25.89,24.991,28.281,821.449,1,1
+Repeat,Trulls Rd,complete,93.21,965,25.108,25.024,26.465,36.329,0,0
+210 m,Highway 2,complete,93.26,982,24.658,24.931,26.209,39.183,0,0
+210 m,Trulls Rd,complete,93.21,972,26.018,25.005,26.074,1106.683,1,1
+Incremental,Highway 2,complete,93.26,1018,23.767,24.66,25.972,34.761,0,0
+Incremental,Trulls Rd,complete,93.21,977,25.504,24.95,25.961,719.906,2,1

@@ -1,0 +1,25 @@
+{
+  "test": "PIE. Input H, activate the Spawn supercar button, force a meeting, call GoHome.",
+  "carsBefore": 4,
+  "menu": true,
+  "resumed": true,
+  "carsAfter": 5,
+  "homeBefore": [
+    438439.4191308353,
+    -410208.4541067319,
+    1743.2904241471444
+  ],
+  "visiting": true,
+  "meet": [
+    2500.0,
+    -2500.0,
+    107.33584873276322
+  ],
+  "returned": true,
+  "homeAfter": [
+    438439.4191308353,
+    -410208.4541067319,
+    1743.2904241471444
+  ],
+  "passed": true
+}

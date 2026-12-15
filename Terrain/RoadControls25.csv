@@ -1,0 +1,30 @@
+Location,Lat,Lon,East_m,North_m,RoadA,OffsetA_m,RoadB,OffsetB_m,Within25m,Max_m
+Simcoe St & King St,43.897582,-78.863643,0.0,0.0,Simcoe St,0.0,King St,0.0,True,0.0
+Simcoe St & Taunton Rd,43.932992,-78.878872,0.0,4101.5666,Simcoe St,0.0,Taunton Rd E,0.003,True,0.0034
+Simcoe St & Highway 401,43.881281,-78.856626,0.4845,-1888.3081,Simcoe St,0.004,Highway 401,0.002,True,0.0044
+Townline Rd & Taunton Rd,43.944071,-78.829743,4126.898,4097.2825,Townline Rd,0.003,Taunton Rd E,0.003,True,0.0032
+Townline Rd & Highway 2,43.90654,-78.813385,4143.5,-255.1408,Townline Rd,0.0,Highway 2,0.001,True,0.0008
+Courtice Rd & Highway 2,43.911976,-78.777959,7035.2556,-527.6991,Courtice Rd,0.004,Highway 2,0.001,True,0.0044
+Courtice Rd & Highway 401,43.878772,-78.76364,7038.2227,-4374.6687,Courtice Rd,0.003,Highway 401,0.002,True,0.0027
+Courtice Rd & Taunton Rd,43.951971,-78.795784,6987.4654,4119.8618,Courtice Rd,0.005,Taunton Rd E,0.002,True,0.0049
+Trulls Rd & Highway 2,43.910892,-78.788404,6199.7345,-392.5809,Trulls Rd,0.004,Highway 2,0.0,True,0.0045
+Trulls Rd & Nash Rd,43.914029,-78.78967,6206.1016,-31.2064,Trulls Rd,0.002,Nash Rd,0.004,True,0.0036
+Trulls Rd & Prince Rupert Dr,43.935951,-78.799458,6178.5448,2516.6327,Trulls Rd,0.005,Prince Rupert Dr,0.006,True,0.0055
+Harmony Rd & King St,43.904372,-78.833995,2493.8987,8.406,Harmony Rd,0.001,King St,0.004,True,0.0041
+Ritson Rd & Bloor St,43.882625,-78.846005,858.0453,-2000.1865,Ritson Rd,0.005,Bloor St,0.003,True,0.0047
+Simcoe St & Bond St,43.898441,-78.864029,-1.2684,99.8943,Simcoe St,0.002,Bond St,0.004,True,0.0043
+Centre St & King St,43.897111,-78.865735,-175.7055,0.263,Centre St,0.005,King St,0.003,True,0.0045
+Simcoe St & Athol St,43.896562,-78.863171,2.5516,-118.9435,Simcoe St,0.002,Athol St,0.004,True,0.0035
+Simcoe St & Bloor St,43.880431,-78.8557,43.3996,-2000.1535,Simcoe St,0.002,Bloor St,0.004,True,0.0035
+Simcoe St & Rossland Rd,43.915102,-78.87117,0.6077,2029.165,Simcoe St,0.002,Rossland Rd,0.005,True,0.005
+Simcoe St & Adelaide Ave,43.903992,-78.866497,-7.4439,744.7975,Simcoe St,0.004,Adelaide Ave,0.003,True,0.0039
+Ritson Rd & King St,43.8998764,-78.8537988,829.3771,7.0003,Ritson Rd,0.003,King St,0.0,True,0.0029
+Wilson Rd & King St,43.9021915,-78.8438498,1667.4609,13.6818,Wilson Rd,0.001,King St,0.002,True,0.0018
+Townline Rd & Nash Rd,43.90865,-78.814301,4142.8461,-10.5339,Townline Rd,0.004,Nash Rd,0.006,True,0.0055
+Courtice Rd & Nash Rd,43.916238,-78.779822,7032.9572,-33.3114,Courtice Rd,0.003,Nash Rd,0.001,True,0.0028
+Trulls Rd & Taunton Rd,43.949645,-78.805496,6167.1707,4106.3676,Trulls Rd,0.001,Taunton Rd E,0.002,True,0.0024
+Trulls Rd & Bloor St,43.894844,-78.781387,6208.551,-2254.1834,Trulls Rd,0.001,Bloor St,0.003,True,0.0034
+Trulls Rd & Pebblestone Rd,43.932072,-78.797703,6185.1865,2065.2531,Trulls Rd,0.003,Pebblestone Rd,0.003,True,0.0035
+Trulls Rd & Baseline Rd,43.879298,-78.774798,6201.1259,-4052.5715,Trulls Rd,0.004,Baseline Rd W,0.001,True,0.0044
+Harmony Rd & Taunton Rd,43.939555,-78.849449,2469.1936,4091.3869,Harmony Rd,0.004,Taunton Rd E,0.003,True,0.0036
+Courtice Rd & Baseline Rd,43.881649,-78.764927,7034.4192,-4040.237,Courtice Rd,0.001,Baseline Rd W,0.003,True,0.003

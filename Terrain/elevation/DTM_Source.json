@@ -1,0 +1,45 @@
+{
+  "source": "Natural Resources Canada, CanElevation HRDEM, DTM 1 m",
+  "crs": "EPSG:2958",
+  "core": {
+    "cols": 2017,
+    "rows": 2017,
+    "westVertex": -1700,
+    "northVertex": 3300,
+    "spacing": [
+      5.6,
+      4
+    ],
+    "valid_samples": 1797059,
+    "coverage_percent": 44.1724,
+    "min_ASL": 72.856,
+    "max_ASL": 181.179,
+    "range_exceptions": 0
+  },
+  "source_buffer": {
+    "cols": 2297,
+    "rows": 2829,
+    "westVertex": -2702.4,
+    "northVertex": 5860,
+    "spacing": [
+      5.6,
+      4
+    ],
+    "valid_samples": 2367918,
+    "coverage_percent": 36.4395
+  },
+  "input_files": [
+    {
+      "name": "dtm_1m_utm17_e_17_86.tif",
+      "index": 1,
+      "bytes": 192204814,
+      "sha256": "ea293b00d2cad1e781d5bb3e090e92a821a0bfe6e3797922908e7570a7481b42",
+      "UTM17West": 670000.0,
+      "UTM17North": 4870000.0,
+      "sample_count": 2367918,
+      "CountFull": 2367918,
+      "CountCore": 1797059,
+      "url": "https://download-telecharger.services.geo.ca/pub/elevation/dem_mne/highresolution_hauteresolution/dtm_mnt/1m/CLOCA/South_Central_Durham/utm17/dtm_1m_utm17_e_17_86.tif"
+    }
+  ]
+}

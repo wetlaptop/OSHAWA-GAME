@@ -1,0 +1,27 @@
+[
+ {
+  "Name": "Q1",
+  "Tag": "TalkToNPC",
+  "DevComment": "Mulch Money|Som e prick down town owes me fort y bucks for mulch. Go get it. Dont let him cry at ya.|Talk to Gary at Simcoe & King   [E]|40|0|3000.00000|-3000.00000|26.10881"
+ },
+ {
+  "Name": "Q2",
+  "Tag": "InteractObject",
+  "DevComment": "Parts Run|Need a fuck in part for the truck. Car muse um on Simc oe South, side door, theres a box with my name on it. Dont ask.|Collect the crate south of the museum   [E]|50|0|6516.36630|26667.25330|-146.22138"
+ },
+ {
+  "Name": "Q3",
+  "Tag": "ReachMarker",
+  "DevComment": "Check the Lot|Drive out to the gas stat ion by High way 2 and Court ice Road and see if my buddys truck is still park ed ther. Just look. Dont touch noth in.|Check the gas lot at Courtice Rd & Hwy 2|30|0|696325.56050|57669.90590|-336.62078"
+ },
+ {
+  "Name": "Q4",
+  "Tag": "DeliverItem",
+  "DevComment": "Fancy Delivery|Take this lett er to the fanc y-pants Park wood place on Simc oe North. Leave it at the gate. Wipe ur god damn feet.|Deliver the letter to Parkwood gate   [E]|60|0|3356.79020|-63945.05830|468.75332"
+ },
+ {
+  "Name": "Q5",
+  "Tag": "ReachMarker",
+  "DevComment": "Lake Run|Take my truck down to Darl ington by the lake, dump the bag of clipp ings in the bin, bring her back in one piece. One. Piece.|Drive Jimbo\u2019s truck to Darlington Park|100|1|581682.45890|439191.19890|-2672.32284"
+ }
+]

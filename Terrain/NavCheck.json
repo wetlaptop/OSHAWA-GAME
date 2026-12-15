@@ -1,0 +1,459 @@
+{
+  "complete": true,
+  "movement": "Live Jimbo AIController moves to short reachable destinations. Player moved nearby to stream each site. Arrival, distance, vertical change and floor support measured in game.",
+  "sites": [
+    {
+      "site": "Taunton home",
+      "passed": true,
+      "anchor": [
+        4384.3942,
+        -4102.0845,
+        38.2224
+      ],
+      "spawn_delta_cm": 2.2,
+      "origin": [
+        4384.3942,
+        -4102.0845,
+        38.2005
+      ],
+      "floor_start_cm": 2.15,
+      "target": [
+        4383.2042,
+        -4102.0845,
+        37.3505
+      ],
+      "path_cm": 119.0,
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "end": [
+        4383.3402,
+        -4102.0845,
+        38.2005
+      ],
+      "walked_cm": 105.4,
+      "remaining_cm": 13.6,
+      "max_drop_cm": 0.0,
+      "peak_cm_s": 110.0,
+      "floor_end_cm": 2.15,
+      "falling": false
+    },
+    {
+      "site": "Corners",
+      "passed": true,
+      "anchor": [
+        25.0,
+        -25.0,
+        1.112
+      ],
+      "spawn_delta_cm": 7.0,
+      "origin": [
+        25.0,
+        -25.0,
+        1.0421
+      ],
+      "floor_start_cm": 2.15,
+      "target": [
+        23.81,
+        -25.0,
+        0.1921
+      ],
+      "path_cm": 119.0,
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "end": [
+        23.9415,
+        -25.0,
+        1.0421
+      ],
+      "walked_cm": 105.8,
+      "remaining_cm": 13.2,
+      "max_drop_cm": 0.0,
+      "peak_cm_s": 110.0,
+      "floor_end_cm": 2.18,
+      "falling": false
+    },
+    {
+      "site": "Coffee",
+      "passed": true,
+      "anchor": [
+        217.25,
+        -90.6,
+        1.511
+      ],
+      "spawn_delta_cm": 6.9,
+      "origin": [
+        217.25,
+        -90.6,
+        1.4419
+      ],
+      "floor_start_cm": 2.15,
+      "target": [
+        216.06,
+        -90.6,
+        0.5919
+      ],
+      "path_cm": 119.0,
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "end": [
+        216.1866,
+        -90.6,
+        1.4419
+      ],
+      "walked_cm": 106.3,
+      "remaining_cm": 12.7,
+      "max_drop_cm": 0.0,
+      "peak_cm_s": 110.0,
+      "floor_end_cm": 2.15,
+      "falling": false
+    },
+    {
+      "site": "Athol",
+      "passed": true,
+      "anchor": [
+        25.3829,
+        125.8256,
+        0.1901
+      ],
+      "spawn_delta_cm": 6.8,
+      "origin": [
+        25.3829,
+        125.8256,
+        0.1223
+      ],
+      "floor_start_cm": 2.15,
+      "target": [
+        24.1929,
+        125.8256,
+        -0.7277
+      ],
+      "path_cm": 119.0,
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "end": [
+        24.3193,
+        125.8256,
+        0.1223
+      ],
+      "walked_cm": 106.4,
+      "remaining_cm": 12.6,
+      "max_drop_cm": 0.0,
+      "peak_cm_s": 110.0,
+      "floor_end_cm": 2.15,
+      "falling": false
+    },
+    {
+      "site": "Arena",
+      "passed": true,
+      "anchor": [
+        414.661,
+        236.8306,
+        -0.5196
+      ],
+      "spawn_delta_cm": 6.9,
+      "origin": [
+        414.661,
+        236.8306,
+        -0.5887
+      ],
+      "floor_start_cm": 2.15,
+      "target": [
+        413.471,
+        236.8306,
+        -1.4387
+      ],
+      "path_cm": 119.0,
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "end": [
+        413.5117,
+        237.1101,
+        -0.5887
+      ],
+      "walked_cm": 118.3,
+      "remaining_cm": 28.2,
+      "max_drop_cm": 0.0,
+      "peak_cm_s": 110.0,
+      "floor_end_cm": 2.35,
+      "falling": false
+    },
+    {
+      "site": "Ritson",
+      "passed": true,
+      "anchor": [
+        840.0,
+        -28.94,
+        1.1349
+      ],
+      "spawn_delta_cm": 6.9,
+      "origin": [
+        840.0,
+        -28.94,
+        1.0655
+      ],
+      "floor_start_cm": 2.15,
+      "target": [
+        838.81,
+        -28.94,
+        0.2155
+      ],
+      "path_cm": 99.0,
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "end": [
+        838.9457,
+        -28.94,
+        1.0655
+      ],
+      "walked_cm": 105.4,
+      "remaining_cm": 13.6,
+      "max_drop_cm": 0.0,
+      "peak_cm_s": 110.0,
+      "floor_end_cm": 2.15,
+      "falling": false
+    },
+    {
+      "site": "Townline",
+      "passed": true,
+      "anchor": [
+        4123.5,
+        235.1408,
+        -0.4763
+      ],
+      "spawn_delta_cm": 6.8,
+      "origin": [
+        4123.5,
+        235.1408,
+        -0.5442
+      ],
+      "floor_start_cm": 2.15,
+      "target": [
+        4122.31,
+        235.1408,
+        -1.3942
+      ],
+      "path_cm": 119.0,
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "end": [
+        4122.4459,
+        235.1408,
+        -0.5442
+      ],
+      "walked_cm": 105.4,
+      "remaining_cm": 13.6,
+      "max_drop_cm": 0.0,
+      "peak_cm_s": 110.0,
+      "floor_end_cm": 2.15,
+      "falling": false
+    },
+    {
+      "site": "Plaza",
+      "passed": true,
+      "anchor": [
+        7050.0,
+        506.7,
+        -2.1334
+      ],
+      "spawn_delta_cm": 6.8,
+      "origin": [
+        7050.0,
+        506.7,
+        -2.2017
+      ],
+      "floor_start_cm": 2.15,
+      "target": [
+        7048.81,
+        506.7,
+        -3.0517
+      ],
+      "path_cm": 119.0,
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "end": [
+        7048.946,
+        506.7,
+        -2.2017
+      ],
+      "walked_cm": 105.4,
+      "remaining_cm": 13.6,
+      "max_drop_cm": 0.0,
+      "peak_cm_s": 110.0,
+      "floor_end_cm": 2.15,
+      "falling": false
+    },
+    {
+      "site": "Lakeview",
+      "passed": true,
+      "anchor": [
+        1539.5,
+        4111.44,
+        -24.1212
+      ],
+      "spawn_delta_cm": 6.9,
+      "origin": [
+        1539.5,
+        4111.44,
+        -24.1906
+      ],
+      "floor_start_cm": 2.15,
+      "target": [
+        1538.31,
+        4111.44,
+        -25.0406
+      ],
+      "path_cm": 119.0,
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "end": [
+        1538.4458,
+        4111.44,
+        -24.1906
+      ],
+      "walked_cm": 105.4,
+      "remaining_cm": 13.6,
+      "max_drop_cm": 0.0,
+      "peak_cm_s": 110.0,
+      "floor_end_cm": 2.15,
+      "falling": false
+    },
+    {
+      "site": "Darlington",
+      "passed": true,
+      "anchor": [
+        5807.8246,
+        4381.912,
+        -25.7724
+      ],
+      "spawn_delta_cm": 6.8,
+      "origin": [
+        5807.8246,
+        4381.912,
+        -25.8401
+      ],
+      "floor_start_cm": 2.15,
+      "target": [
+        5806.6346,
+        4381.912,
+        -26.6901
+      ],
+      "path_cm": 119.0,
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "end": [
+        5806.7702,
+        4381.912,
+        -25.8401
+      ],
+      "walked_cm": 105.4,
+      "remaining_cm": 13.6,
+      "max_drop_cm": 0.0,
+      "peak_cm_s": 110.0,
+      "floor_end_cm": 2.15,
+      "falling": false
+    }
+  ],
+  "drive": {
+    "method": "StartDrive, live kinematic timer, Uninterrupted Blueprint route timer at up to 16x game time, normal completion and repark. No change to the route clock or progress. Sampled positions against the spline, no traffic collision test.",
+    "length_m": 3870.15,
+    "points": 20,
+    "truck_initial": [
+      4392.3929,
+      -4101.1857,
+      37.4503
+    ],
+    "started": true,
+    "passed": true,
+    "travelled_by_timer_m": 3.01,
+    "progress_m": 3350.56,
+    "samples": 1039,
+    "max_error_cm": 0.0,
+    "furthest_m": 1925.37,
+    "route_samples": [
+      [
+        7.022,
+        [
+          4385.372,
+          -4101.1845,
+          37.3408
+        ]
+      ],
+      [
+        388.447,
+        [
+          4005.3734,
+          -4094.3287,
+          37.3587
+        ]
+      ],
+      [
+        777.327,
+        [
+          3616.493,
+          -4094.6014,
+          37.3612
+        ]
+      ],
+      [
+        1164.339,
+        [
+          3229.4816,
+          -4094.8727,
+          37.3637
+        ]
+      ],
+      [
+        1549.541,
+        [
+          2844.2797,
+          -4094.7727,
+          37.3628
+        ]
+      ],
+      [
+        1938.449,
+        [
+          2476.031,
+          -4089.3643,
+          37.3569
+        ]
+      ],
+      [
+        2323.579,
+        [
+          2861.1589,
+          -4090.7327,
+          37.3642
+        ]
+      ],
+      [
+        2710.647,
+        [
+          3248.2265,
+          -4090.7124,
+          37.3631
+        ]
+      ],
+      [
+        3099.542,
+        [
+          3637.1215,
+          -4090.382,
+          37.3601
+        ]
+      ],
+      [
+        3483.785,
+        [
+          4021.3646,
+          -4090.0556,
+          37.3572
+        ]
+      ]
+    ],
+    "finished": true,
+    "truck_after": [
+      4392.393,
+      -4101.1859,
+      37.3691
+    ],
+    "park_error_m": 0.0
+  },
+  "ai": "AIC_Jimbo_C",
+  "capsule_half_cm": 88.0,
+  "max_walk_cm_s": 110.0,
+  "seconds": 34.28,
+  "walked": 10,
+  "slot_unchanged": true,
+  "passed": true
+}

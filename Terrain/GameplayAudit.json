@@ -1,0 +1,243 @@
+{
+ "kind": "Live editor actor and DataTable verification. Distances in metres. Static checks do not test mission progression.",
+ "actorCounts": {
+  "BP_Jimbo_C": 1,
+  "BP_JimboTruck_C": 1,
+  "BP_JimboSpawnPoint_C": 9,
+  "BP_QuestTarget_C": 5,
+  "BP_SimpleNPC_C": 1,
+  "BP_JimboEncounterManager_C": 1,
+  "NavMeshBoundsVolume": 10,
+  "BP_OCVehicle_C": 4,
+  "PlayerStart": 1
+ },
+ "countsPass": true,
+ "home": [
+  4384.39419,
+  4102.08454,
+  37.42236
+ ],
+ "truckHome": [
+  4392.39419,
+  4101.18454,
+  37.41417
+ ],
+ "homeGap": 0.0,
+ "truckGap": 0.0,
+ "homeReferences": true,
+ "route": {
+  "points": 20,
+  "length": 3870.155,
+  "first": [
+   4392.39419,
+   4101.18454,
+   37.34081
+  ],
+  "last": [
+   4392.39419,
+   4101.18454,
+   37.34081
+  ],
+  "truckStartGap": 0.0,
+  "closed": true
+ },
+ "spawns": [
+  {
+   "name": "Meet • Athol",
+   "weight": 3.0,
+   "location": [
+    25.38294,
+    -125.82559,
+    0.19008
+   ],
+   "navCentreDistance": 0.0
+  },
+  {
+   "name": "Meet • Coffee",
+   "weight": 3.0,
+   "location": [
+    217.25,
+    90.6,
+    1.51103
+   ],
+   "navCentreDistance": 0.0
+  },
+  {
+   "name": "Meet • Ritson",
+   "weight": 1.0,
+   "location": [
+    840.0,
+    28.94,
+    1.13489
+   ],
+   "navCentreDistance": 0.0
+  },
+  {
+   "name": "Meet • Plaza",
+   "weight": 1.0,
+   "location": [
+    7050.0,
+    -506.7,
+    -2.13336
+   ],
+   "navCentreDistance": 0.0
+  },
+  {
+   "name": "Meet • Corners",
+   "weight": 3.0,
+   "location": [
+    25.0,
+    25.0,
+    1.11199
+   ],
+   "navCentreDistance": 0.0
+  },
+  {
+   "name": "Meet • Townline",
+   "weight": 1.0,
+   "location": [
+    4123.50001,
+    -235.14079,
+    -0.47634
+   ],
+   "navCentreDistance": 0.0
+  },
+  {
+   "name": "Meet • Arena",
+   "weight": 3.0,
+   "location": [
+    414.66097,
+    -236.83058,
+    -0.51964
+   ],
+   "navCentreDistance": 0.0
+  },
+  {
+   "name": "Meet • Lakeview",
+   "weight": 0.5,
+   "location": [
+    1539.5,
+    -4111.44,
+    -24.12116
+   ],
+   "navCentreDistance": 0.0
+  },
+  {
+   "name": "Meet • Darlington",
+   "weight": 0.5,
+   "location": [
+    5807.82459,
+    -4381.91199,
+    -25.77241
+   ],
+   "navCentreDistance": 0.0
+  }
+ ],
+ "playerStart": [
+  4.05,
+  -14.0,
+  1.48803
+ ],
+ "vehicles": {
+  "Darlington": [
+   5791.82459,
+   -4385.91199,
+   -25.98904
+  ],
+  "Courtice": [
+   7115.25561,
+   -559.69906,
+   -2.41444
+  ],
+  "Townline": [
+   4223.50001,
+   -285.14079,
+   -0.97181
+  ],
+  "Museum": [
+   11.16366,
+   -235.67253,
+   -0.56455
+  ]
+ },
+ "questChecks": [
+  {
+   "name": "Q1 • Gary",
+   "id": 1,
+   "location": [
+    30.0,
+    30.0,
+    0.26109
+   ],
+   "cached": [
+    30.0,
+    30.0,
+    0.26109
+   ],
+   "error": 0.0
+  },
+  {
+   "name": "Q2 • Crate",
+   "id": 2,
+   "location": [
+    65.16366,
+    -266.67253,
+    -1.46221
+   ],
+   "cached": [
+    65.16366,
+    -266.67253,
+    -1.46221
+   ],
+   "error": 0.0
+  },
+  {
+   "name": "Q3 • Gas lot",
+   "id": 3,
+   "location": [
+    6963.25561,
+    -576.69906,
+    -3.36621
+   ],
+   "cached": [
+    6963.25561,
+    -576.69906,
+    -3.36621
+   ],
+   "error": 0.0
+  },
+  {
+   "name": "Q4 • Parkwood gate",
+   "id": 4,
+   "location": [
+    33.5679,
+    639.45058,
+    4.68753
+   ],
+   "cached": [
+    33.5679,
+    639.45058,
+    4.68753
+   ],
+   "error": 0.0
+  },
+  {
+   "name": "Q5 • Darlington",
+   "id": 5,
+   "location": [
+    5816.82459,
+    -4391.91199,
+    -26.72323
+   ],
+   "cached": [
+    5816.82459,
+    -4391.91199,
+    -26.72323
+   ],
+   "error": 0.0
+  }
+ ],
+ "questCachePass": true,
+ "routePass": true,
+ "spawnPass": true
+}

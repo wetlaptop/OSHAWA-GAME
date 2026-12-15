@@ -1,0 +1,1922 @@
+[
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.NavMeshBoundsVolume_UAID_FCB214D34509171E03_1842969136",
+  "Label": "Nav • Lakeview",
+  "Kind": "NavMeshBoundsVolume",
+  "Folder": "Jimbo/Navigation",
+  "AnchorIntersection": "Lakeview Park & Simcoe St",
+  "LocalOffset": [
+   0.0,
+   -5.0,
+   -3.3999999999999986
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   300.0,
+   -3950.0,
+   -19.604665498077857
+  ],
+  "RoadPoint": null,
+  "After": [
+   1539.5,
+   -4111.44,
+   -19.986591331326256
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_JimboSpawnPoint_C_UAID_FCB214D34509171E03_1842893121",
+  "Label": "Meet • Athol",
+  "Kind": "BP_JimboSpawnPoint_C",
+  "Folder": "Jimbo/Points",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   20.0,
+   -6.0,
+   0.98
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   20.0,
+   -116.0,
+   0.19072217189236482
+  ],
+  "RoadPoint": null,
+  "After": [
+   25.382934639589394,
+   -125.82559033378587,
+   0.12552291105051394
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552930276",
+  "Label": "Map • 401  /  Courtice",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Courtice Rd & Highway 401",
+  "LocalOffset": [
+   0.0,
+   0.0,
+   0.15000000000000213
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   6600.0,
+   -2900.0,
+   -11.581045289398839
+  ],
+  "RoadPoint": null,
+  "After": [
+   7038.2227338567955,
+   -4374.670273817739,
+   -17.468199720557006
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.TargetPoint_UAID_FCB214D34509171E03_1410920099",
+  "Label": "TP_JimboTruck_Home",
+  "Kind": "TargetPoint",
+  "Folder": "Taunton/Home",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -442.0,
+   4.600000000000364,
+   0.14999999999999858
+  ],
+  "Yaw": 180.0,
+  "Before": [
+   3958.0,
+   5004.6,
+   19.333468196650358
+  ],
+  "RoadPoint": null,
+  "After": [
+   4392.394191308353,
+   4101.1845410673195,
+   16.678708778227705
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_SimpleNPC_C_UAID_FCB214D34509171E03_1842821108",
+  "Label": "Gary",
+  "Kind": "BP_SimpleNPC_C",
+  "Folder": "Jimbo/Jobs",
+  "AnchorIntersection": "Simcoe St & King St",
+  "LocalOffset": [
+   30.0,
+   30.0,
+   0.07999999999999999
+  ],
+  "Yaw": 132.0,
+  "Before": [
+   30.0,
+   30.0,
+   0.28969749156997293
+  ],
+  "RoadPoint": null,
+  "After": [
+   29.999999999971124,
+   30.00000000000155,
+   0.2909164592393499
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.NavMeshBoundsVolume_UAID_FCB214D34509171E03_1842927128",
+  "Label": "Nav • Yard",
+  "Kind": "NavMeshBoundsVolume",
+  "Folder": "Jimbo/Navigation",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -450.0,
+   5.5,
+   -3.4000000000000004
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   3950.0,
+   5005.5,
+   15.787348224068724
+  ],
+  "RoadPoint": null,
+  "After": [
+   4384.394191308353,
+   4102.084541067319,
+   13.158048274193069
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_OCVehicle_C_UAID_FCB214D34509151E03_1217121211",
+  "Label": "Darlington",
+  "Kind": "BP_OCVehicle_C",
+  "Folder": "Transport",
+  "AnchorIntersection": "Darlington registration",
+  "LocalOffset": [
+   -25.0,
+   0.0,
+   0.679999999999982
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   7775.0,
+   -4200.0,
+   -16.217234684373253
+  ],
+  "RoadPoint": null,
+  "After": [
+   5791.824589098182,
+   -4385.9119892267645,
+   -17.020671404726833
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552904266",
+  "Label": "Map • Parkwood",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Simcoe St & Adelaide Ave",
+  "LocalOffset": [
+   58.0,
+   -236.0,
+   0.15000000000000036
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   58.0,
+   1164.0,
+   5.3694744163526
+  ],
+  "RoadPoint": null,
+  "After": [
+   51.56790172512382,
+   653.4505832172445,
+   3.185279346713841
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_QuestTarget_C_UAID_FCB214D34509171E03_1842848112",
+  "Label": "Q4 • Parkwood gate",
+  "Kind": "BP_QuestTarget_C",
+  "Folder": "Jimbo/Jobs",
+  "AnchorIntersection": "Simcoe St & Adelaide Ave",
+  "LocalOffset": [
+   40.0,
+   -250.0,
+   0.09999999999999964
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   40.0,
+   1150.0,
+   5.291538805840802
+  ],
+  "RoadPoint": null,
+  "After": [
+   33.56790172512382,
+   639.4505832172445,
+   3.0744071850011183
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552917271",
+  "Label": "Map • Lakeview Park",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Lakeview Park & Simcoe St",
+  "LocalOffset": [
+   0.0,
+   0.0,
+   0.14999999999999858
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   300.0,
+   -3945.0,
+   -16.045701086891363
+  ],
+  "RoadPoint": null,
+  "After": [
+   1525.528633006961,
+   -4106.440723495408,
+   -16.421230541481727
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.NavMeshBoundsVolume_UAID_FCB214D34509171E03_1842949132",
+  "Label": "Nav • Arena",
+  "Kind": "NavMeshBoundsVolume",
+  "Folder": "Jimbo/Navigation",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   380.0,
+   -88.0,
+   -3.4000000000000004
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   380.0,
+   -198.0,
+   -4.67875460168419
+  ],
+  "RoadPoint": null,
+  "After": [
+   414.6609664213345,
+   -236.830582738357,
+   -4.881511122517285
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_JimboTruck_C_UAID_FCB214D34509171E03_1842796106",
+  "Label": "Jimbo’s pickup",
+  "Kind": "BP_JimboTruck_C",
+  "Folder": "Jimbo",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -442.0,
+   4.600000000000364,
+   0.75
+  ],
+  "Yaw": 180.0,
+  "Before": [
+   3958.0,
+   5004.6,
+   19.93346819665036
+  ],
+  "RoadPoint": null,
+  "After": [
+   4392.394191308353,
+   4101.1845410673195,
+   17.278708778227706
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552922273",
+  "Label": "Map • 401  /  Simcoe",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Simcoe St & Highway 401",
+  "LocalOffset": [
+   0.0,
+   0.0,
+   0.15000000000000036
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   0.0,
+   -2600.0,
+   -9.863557781780312
+  ],
+  "RoadPoint": null,
+  "After": [
+   0.4844917477944364,
+   -1888.310004884489,
+   -7.092746620596122
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_JimboSpawnPoint_C_UAID_FCB214D34509171E03_1842888120",
+  "Label": "Meet • Coffee",
+  "Kind": "BP_JimboSpawnPoint_C",
+  "Folder": "Jimbo/Points",
+  "AnchorIntersection": "Simcoe St & Bond St",
+  "LocalOffset": [
+   200.0,
+   6.0,
+   0.98
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   200.0,
+   96.0,
+   1.6390929804155814
+  ],
+  "RoadPoint": null,
+  "After": [
+   217.25,
+   90.6,
+   1.6045953736552985
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552914270",
+  "Label": "Map • Darlington Park",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Darlington registration",
+  "LocalOffset": [
+   -30.0,
+   20.0,
+   0.14999999999999858
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   7770.0,
+   -4180.0,
+   -16.671219027290306
+  ],
+  "RoadPoint": null,
+  "After": [
+   5777.824589098182,
+   -4341.9119892267645,
+   -17.33447656757769
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_ObjectiveMarker_C_UAID_FCB214D345091B1E03_1552890263",
+  "Label": "Objective • live destination",
+  "Kind": "BP_ObjectiveMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -450.0,
+   5.5,
+   0.3500000000000014
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   3950.0,
+   5005.5,
+   19.537348224068726
+  ],
+  "RoadPoint": null,
+  "After": [
+   4384.394191308353,
+   4102.084541067319,
+   16.90804827419307
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_JimboEncounterManager_C_UAID_FCB214D34509171E03_1842814107",
+  "Label": "Jimbo • encounters and jobs",
+  "Kind": "BP_JimboEncounterManager_C",
+  "Folder": "Jimbo",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -442.0,
+   4.600000000000364,
+   0.1999999999999993
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   3958.0,
+   5004.6,
+   19.38346819665036
+  ],
+  "RoadPoint": null,
+  "After": [
+   4392.394191308353,
+   4101.1845410673195,
+   16.75534833035117
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_Jimbo_C_UAID_FCB214D34509171E03_1842780105",
+  "Label": "Jimbo",
+  "Kind": "BP_Jimbo_C",
+  "Folder": "Jimbo",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -450.0,
+   5.5,
+   0.9299999999999997
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   3950.0,
+   5005.5,
+   20.117348224068724
+  ],
+  "RoadPoint": null,
+  "After": [
+   4384.394191308353,
+   4102.084541067319,
+   17.461402800469553
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.TargetPoint_UAID_FCB214D34509171E03_1410914098",
+  "Label": "TP_Jimbo_Home",
+  "Kind": "TargetPoint",
+  "Folder": "Taunton/Home",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -450.0,
+   5.5,
+   0.14999999999999858
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   3950.0,
+   5005.5,
+   19.337348224068723
+  ],
+  "RoadPoint": null,
+  "After": [
+   4384.394191308353,
+   4102.084541067319,
+   16.681402800469552
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_QuestTarget_C_UAID_FCB214D34509171E03_1842835110",
+  "Label": "Q2 • Crate",
+  "Kind": "BP_QuestTarget_C",
+  "Folder": "Jimbo/Jobs",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   60.0,
+   -141.0,
+   0.10000000000000009
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   60.0,
+   -251.0,
+   -1.4505994196502088
+  ],
+  "RoadPoint": null,
+  "After": [
+   65.1636625996453,
+   -266.67253299537555,
+   -1.5250554607980273
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_QuestTarget_C_UAID_FCB214D34509171E03_1842828109",
+  "Label": "Q1 • Gary",
+  "Kind": "BP_QuestTarget_C",
+  "Folder": "Jimbo/Jobs",
+  "AnchorIntersection": "Simcoe St & King St",
+  "LocalOffset": [
+   30.0,
+   30.0,
+   0.1
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   30.0,
+   30.0,
+   0.30969749156997295
+  ],
+  "RoadPoint": null,
+  "After": [
+   29.999999999971124,
+   30.00000000000155,
+   0.3109164592393499
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.NavMeshBoundsVolume_UAID_FCB214D34509171E03_1842944131",
+  "Label": "Nav • Athol",
+  "Kind": "NavMeshBoundsVolume",
+  "Folder": "Jimbo/Navigation",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   20.0,
+   -6.0,
+   -3.3999999999999995
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   20.0,
+   -116.0,
+   -4.189277828107635
+  ],
+  "RoadPoint": null,
+  "After": [
+   25.382934639589394,
+   -125.82559033378587,
+   -4.2518725955539365
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.NavMeshBoundsVolume_UAID_FCB214D34509171E03_1842964135",
+  "Label": "Nav • Plaza",
+  "Kind": "NavMeshBoundsVolume",
+  "Folder": "Jimbo/Navigation",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   9.0,
+   11.0,
+   -3.4
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   6609.0,
+   461.0,
+   -1.0608190600175744
+  ],
+  "RoadPoint": null,
+  "After": [
+   7050,
+   -506.7,
+   -5.8867190472751645
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_QuestTarget_C_UAID_FCB214D34509171E03_1842841111",
+  "Label": "Q3 • Gas lot",
+  "Kind": "BP_QuestTarget_C",
+  "Folder": "Jimbo/Jobs",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   20.0,
+   -20.0,
+   0.10000000000000009
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   6620.0,
+   430.0,
+   2.3396377520387492
+  ],
+  "RoadPoint": null,
+  "After": [
+   6963.255604931694,
+   -576.699058737611,
+   -2.629298873989068
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.StaticMeshActor_UAID_FCB214D34509171E03_1842869116",
+  "Label": "Handoff 2",
+  "Kind": "StaticMeshActor",
+  "Folder": "Jimbo/Jobs",
+  "AnchorIntersection": "Simcoe St & Adelaide Ave",
+  "LocalOffset": [
+   40.0,
+   -250.0,
+   0.7800000000000002
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   40.0,
+   1150.0,
+   5.971538805840803
+  ],
+  "RoadPoint": null,
+  "After": [
+   33.56790172512382,
+   639.4505832172445,
+   3.755624759169689
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_OCVehicle_C_UAID_FCB214D34509151E03_1217108210",
+  "Label": "Courtice",
+  "Kind": "BP_OCVehicle_C",
+  "Folder": "Transport",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   80.0,
+   -32.0,
+   0.6799999999999717
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   6680.0,
+   418.0,
+   2.8806100814531965
+  ],
+  "RoadPoint": null,
+  "After": [
+   7115.255604931694,
+   -559.699058737611,
+   -1.9907243307984093
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_JimboSpawnPoint_C_UAID_FCB214D34509171E03_1842903123",
+  "Label": "Meet • Ritson",
+  "Kind": "BP_JimboSpawnPoint_C",
+  "Folder": "Jimbo/Points",
+  "AnchorIntersection": "Ritson Rd & King St",
+  "LocalOffset": [
+   0.0,
+   20.0,
+   0.9800000000000001
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   800.0,
+   20.0,
+   1.1199512027152898
+  ],
+  "RoadPoint": null,
+  "After": [
+   840,
+   28.94,
+   1.1826264585479134
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.NavMeshBoundsVolume_UAID_FCB214D34509171E03_1842934129",
+  "Label": "Nav • Corners",
+  "Kind": "NavMeshBoundsVolume",
+  "Folder": "Jimbo/Navigation",
+  "AnchorIntersection": "Simcoe St & King St",
+  "LocalOffset": [
+   25.0,
+   25.0,
+   -3.4000000000000004
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   25.0,
+   25.0,
+   -3.2251470477981004
+  ],
+  "RoadPoint": null,
+  "After": [
+   24.999999999971124,
+   25.00000000000155,
+   -3.2251470477980897
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_JimboSpawnPoint_C_UAID_FCB214D34509171E03_1842912125",
+  "Label": "Meet • Plaza",
+  "Kind": "BP_JimboSpawnPoint_C",
+  "Folder": "Jimbo/Points",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   9.0,
+   11.0,
+   0.98
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   6609.0,
+   461.0,
+   3.3191809399824255
+  ],
+  "RoadPoint": null,
+  "After": [
+   7050,
+   -506.7,
+   -1.5071139765487906
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_QuestTarget_C_UAID_FCB214D34509171E03_1842854113",
+  "Label": "Q5 • Darlington",
+  "Kind": "BP_QuestTarget_C",
+  "Folder": "Jimbo/Jobs",
+  "AnchorIntersection": "Darlington registration",
+  "LocalOffset": [
+   0.0,
+   0.0,
+   0.10000000000000142
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   7800.0,
+   -4200.0,
+   -16.797234684373233
+  ],
+  "RoadPoint": null,
+  "After": [
+   5816.824589098182,
+   -4391.9119892267645,
+   -17.624791488084643
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552909268",
+  "Label": "Map • Townline plaza",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Townline Rd & Highway 2",
+  "LocalOffset": [
+   60.0,
+   -53.0,
+   0.1499999999999999
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   4460.0,
+   247.0,
+   1.6813594084706416
+  ],
+  "RoadPoint": null,
+  "After": [
+   4203.500006995588,
+   -308.14078572850997,
+   -1.6537440822021097
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_JimboSpawnPoint_C_UAID_FCB214D34509171E03_1842883119",
+  "Label": "Meet • Corners",
+  "Kind": "BP_JimboSpawnPoint_C",
+  "Folder": "Jimbo/Points",
+  "AnchorIntersection": "Simcoe St & King St",
+  "LocalOffset": [
+   25.0,
+   25.0,
+   0.98
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   25.0,
+   25.0,
+   1.1548529522019
+  ],
+  "RoadPoint": null,
+  "After": [
+   24.999999999971124,
+   25.00000000000155,
+   1.1548529522019109
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_JimboSpawnPoint_C_UAID_FCB214D34509171E03_1842907124",
+  "Label": "Meet • Townline",
+  "Kind": "BP_JimboSpawnPoint_C",
+  "Folder": "Jimbo/Points",
+  "AnchorIntersection": "Townline Rd & Highway 2",
+  "LocalOffset": [
+   -20.0,
+   20.0,
+   0.98
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   4380.0,
+   320.0,
+   2.831540779342392
+  ],
+  "RoadPoint": null,
+  "After": [
+   4123.500006995588,
+   -235.14078572850997,
+   -0.49322304004184425
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552927275",
+  "Label": "Map • 401  /  Harmony",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Ritson Rd & Bloor St",
+  "LocalOffset": [
+   2100.0,
+   -1231.818181818182,
+   0.15000000000000036
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   2900.0,
+   -2731.818181818182,
+   -10.714317394685649
+  ],
+  "RoadPoint": null,
+  "After": [
+   3555.0,
+   -2794.5,
+   -11.072372223876053
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_JimboSpawnPoint_C_UAID_FCB214D34509171E03_1842897122",
+  "Label": "Meet • Arena",
+  "Kind": "BP_JimboSpawnPoint_C",
+  "Folder": "Jimbo/Points",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   380.0,
+   -88.0,
+   0.98
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   380.0,
+   -198.0,
+   -0.29875460168418977
+  ],
+  "RoadPoint": null,
+  "After": [
+   414.6609664213345,
+   -236.830582738357,
+   -0.5014430301233814
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552906267",
+  "Label": "Map • Downtown Oshawa",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Simcoe St & King St",
+  "LocalOffset": [
+   0.0,
+   -0.0,
+   0.15
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   0.0,
+   -0.0,
+   0.15
+  ],
+  "RoadPoint": null,
+  "After": [
+   -2.887645678129047e-11,
+   1.5489831639570184e-12,
+   0.15000000000001085
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.NavMeshBoundsVolume_UAID_FCB214D34509171E03_1842974137",
+  "Label": "Nav • Darlington",
+  "Kind": "NavMeshBoundsVolume",
+  "Folder": "Jimbo/Navigation",
+  "AnchorIntersection": "Darlington registration",
+  "LocalOffset": [
+   0.0,
+   -20.0,
+   -3.3999999999999986
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   7800.0,
+   -4220.0,
+   -20.376011365272895
+  ],
+  "RoadPoint": null,
+  "After": [
+   5807.824589098182,
+   -4381.9119892267645,
+   -21.04700304225436
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.StaticMeshActor_UAID_FCB214D34509171E03_1842879118",
+  "Label": "Handoff 4",
+  "Kind": "StaticMeshActor",
+  "Folder": "Jimbo/Jobs",
+  "AnchorIntersection": "Darlington registration",
+  "LocalOffset": [
+   3.0,
+   0.0,
+   0.6999999999999993
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   7803.0,
+   -4200.0,
+   -16.197234684373235
+  ],
+  "RoadPoint": null,
+  "After": [
+   5819.824589098182,
+   -4391.9119892267645,
+   -16.98622756726157
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552901265",
+  "Label": "Map • Automotive Museum",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   60.0,
+   -112.0,
+   0.1499999999999999
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   60.0,
+   -222.0,
+   -1.2563965874338332
+  ],
+  "RoadPoint": null,
+  "After": [
+   65.1636625996453,
+   -237.67253299537555,
+   -1.3356892539142833
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_OCVehicle_C_UAID_FCB214D34509151E03_1217095209",
+  "Label": "Townline",
+  "Kind": "BP_OCVehicle_C",
+  "Folder": "Transport",
+  "AnchorIntersection": "Townline Rd & Highway 2",
+  "LocalOffset": [
+   80.0,
+   -30.0,
+   0.679999999999982
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   4480.0,
+   270.0,
+   2.319199113263603
+  ],
+  "RoadPoint": null,
+  "After": [
+   4223.500006995588,
+   -285.14078572850997,
+   -1.027601974008445
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552898264",
+  "Label": "Map • 1432 Taunton Rd E",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -450.0,
+   5.5,
+   0.14999999999999858
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   3950.0,
+   5005.5,
+   19.337348224068723
+  ],
+  "RoadPoint": null,
+  "After": [
+   4384.394191308353,
+   4102.084541067319,
+   16.708048274193068
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552911269",
+  "Label": "Map • Courtice plaza",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   70.0,
+   -65.0,
+   0.1499999999999999
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   6670.0,
+   385.0,
+   2.240333485882655
+  ],
+  "RoadPoint": null,
+  "After": [
+   7105.255604931694,
+   -592.699058737611,
+   -2.638692087874003
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_OCVehicle_C_UAID_FCB214D34509151E03_1217080208",
+  "Label": "Museum",
+  "Kind": "BP_OCVehicle_C",
+  "Folder": "Transport",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   6.0,
+   -110.0,
+   0.6800000000000169
+  ],
+  "Yaw": -89.99999999437944,
+  "Before": [
+   6.0,
+   -220.0,
+   -0.7160466866586649
+  ],
+  "RoadPoint": null,
+  "After": [
+   11.16366259964531,
+   -235.67253299537555,
+   -0.6957610029144855
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_JimboSpawnPoint_C_UAID_FCB214D34509171E03_1842917126",
+  "Label": "Meet • Lakeview",
+  "Kind": "BP_JimboSpawnPoint_C",
+  "Folder": "Jimbo/Points",
+  "AnchorIntersection": "Lakeview Park & Simcoe St",
+  "LocalOffset": [
+   0.0,
+   -5.0,
+   0.9799999999999986
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   300.0,
+   -3950.0,
+   -15.22466549807786
+  ],
+  "RoadPoint": null,
+  "After": [
+   1539.5,
+   -4111.44,
+   -15.648354230400878
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.StaticMeshActor_UAID_FCB214D34509171E03_1842865115",
+  "Label": "Handoff 1",
+  "Kind": "StaticMeshActor",
+  "Folder": "Jimbo/Jobs",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   60.0,
+   -141.0,
+   1.14
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   60.0,
+   -251.0,
+   -0.41059941965020896
+  ],
+  "RoadPoint": null,
+  "After": [
+   65.1636625996453,
+   -266.67253299537555,
+   -0.48401203003491977
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552925274",
+  "Label": "Map • 401  /  Ritson",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Simcoe St & Highway 401",
+  "LocalOffset": [
+   800.0,
+   -36.36363636363649,
+   0.15000000000000036
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   800.0,
+   -2636.3636363636365,
+   -10.105632002966235
+  ],
+  "RoadPoint": null,
+  "After": [
+   833.481181279547,
+   -1888.1018951073324,
+   -7.091974585287077
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.NavMeshBoundsVolume_UAID_FCB214D34509171E03_1842959134",
+  "Label": "Nav • Townline",
+  "Kind": "NavMeshBoundsVolume",
+  "Folder": "Jimbo/Navigation",
+  "AnchorIntersection": "Townline Rd & Highway 2",
+  "LocalOffset": [
+   -20.0,
+   20.0,
+   -3.4
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   4380.0,
+   320.0,
+   -1.548459220657608
+  ],
+  "RoadPoint": null,
+  "After": [
+   4123.500006995588,
+   -235.14078572850997,
+   -4.873097697814313
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.NavMeshBoundsVolume_UAID_FCB214D34509171E03_1842939130",
+  "Label": "Nav • Coffee",
+  "Kind": "NavMeshBoundsVolume",
+  "Folder": "Jimbo/Navigation",
+  "AnchorIntersection": "Simcoe St & Bond St",
+  "LocalOffset": [
+   200.0,
+   6.0,
+   -3.4
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   200.0,
+   96.0,
+   -2.7409070195844185
+  ],
+  "RoadPoint": null,
+  "After": [
+   217.25,
+   90.6,
+   -2.7766406666193637
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_JimboSpawnPoint_C_UAID_FCB214D34509171E03_1842922127",
+  "Label": "Meet • Darlington",
+  "Kind": "BP_JimboSpawnPoint_C",
+  "Folder": "Jimbo/Points",
+  "AnchorIntersection": "Darlington registration",
+  "LocalOffset": [
+   0.0,
+   -20.0,
+   0.9800000000000004
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   7800.0,
+   -4220.0,
+   -15.996011365272896
+  ],
+  "RoadPoint": null,
+  "After": [
+   5807.824589098182,
+   -4381.9119892267645,
+   -16.7045913438705
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.PlayerStart_UAID_FCB214D34509151E03_1217031207",
+  "Label": "Downtown • Simcoe & King",
+  "Kind": "PlayerStart",
+  "Folder": "Transport",
+  "AnchorIntersection": "Simcoe St & King St",
+  "LocalOffset": [
+   4.05,
+   -14.0,
+   1.25
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   4.05,
+   -14.0,
+   1.151990420264485
+  ],
+  "RoadPoint": null,
+  "After": [
+   4.049999999971123,
+   -13.999999999998451,
+   1.2461462207812428
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.StaticMeshActor_UAID_FCB214D34509171E03_1842860114",
+  "Label": "Handoff 0",
+  "Kind": "StaticMeshActor",
+  "Folder": "Jimbo/Jobs",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   60.0,
+   -141.0,
+   0.5799999999999998
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   60.0,
+   -251.0,
+   -0.970599419650209
+  ],
+  "RoadPoint": null,
+  "After": [
+   65.1636625996453,
+   -266.67253299537555,
+   -1.0440120300349198
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.StaticMeshActor_UAID_FCB214D34509171E03_1842874117",
+  "Label": "Handoff 3",
+  "Kind": "StaticMeshActor",
+  "Folder": "Jimbo/Jobs",
+  "AnchorIntersection": "Simcoe St & Adelaide Ave",
+  "LocalOffset": [
+   40.0,
+   -250.0,
+   1.54
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   40.0,
+   1150.0,
+   6.7315388058408026
+  ],
+  "RoadPoint": null,
+  "After": [
+   33.56790172512382,
+   639.4505832172445,
+   4.515624759169689
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.NavMeshBoundsVolume_UAID_FCB214D34509171E03_1842954133",
+  "Label": "Nav • Ritson",
+  "Kind": "NavMeshBoundsVolume",
+  "Folder": "Jimbo/Navigation",
+  "AnchorIntersection": "Ritson Rd & King St",
+  "LocalOffset": [
+   0.0,
+   20.0,
+   -3.4
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   800.0,
+   20.0,
+   -3.26004879728471
+  ],
+  "RoadPoint": null,
+  "After": [
+   840,
+   28.94,
+   -3.1976842091403253
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_MapStaticMarker_C_UAID_FCB214D345091B1E03_1552919272",
+  "Label": "Map • Arena",
+  "Kind": "BP_MapStaticMarker_C",
+  "Folder": "Navigation",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   388.0,
+   -72.0,
+   0.1499999999999999
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   388.0,
+   -182.0,
+   -1.039534574261955
+  ],
+  "RoadPoint": null,
+  "After": [
+   422.6609664213345,
+   -220.830582738357,
+   -1.2503512664753877
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752324660",
+  "Label": "99   |   Canadian Automotive Museum",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   11.738,
+   -80.0,
+   1.47
+  ],
+  "Yaw": 180.0,
+  "Before": [
+   11.738,
+   -190.0,
+   0.23544853697789114
+  ],
+  "RoadPoint": null,
+  "After": [
+   16.90166259964531,
+   -205.67253299537555,
+   0.14962519230390536
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752331662",
+  "Label": "50   |   Oshawa City Hall",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Simcoe St & Bond St",
+  "LocalOffset": [
+   179.0,
+   467.83799999999997,
+   1.4699999999999998
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   179.0,
+   557.838,
+   4.130710314840345
+  ],
+  "RoadPoint": null,
+  "After": [
+   180.31820493738837,
+   428.7367188153769,
+   3.7055481306728653
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752318659",
+  "Label": "CANADIAN  AUTOMOTIVE  MUSEUM",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   11.427999999999999,
+   -110.0,
+   5.39
+  ],
+  "Yaw": 180.0,
+  "Before": [
+   11.427999999999999,
+   -220.0,
+   3.9939533133413176
+  ],
+  "RoadPoint": null,
+  "After": [
+   16.59166259964531,
+   -235.67253299537555,
+   3.9142507384674086
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752337664",
+  "Label": "99   |   Tribute Communities Centre",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   386.0,
+   -74.838,
+   1.47
+  ],
+  "Yaw": -89.99999999437944,
+  "Before": [
+   386.0,
+   -184.838,
+   0.264403268868421
+  ],
+  "RoadPoint": null,
+  "After": [
+   420.6609664213345,
+   -223.66858273835703,
+   0.055008637536972715
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752334663",
+  "Label": "TRIBUTE  COMMUNITIES  CENTRE",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Simcoe St & Athol St",
+  "LocalOffset": [
+   400.0,
+   -92.838,
+   9.0
+  ],
+  "Yaw": -89.99999999437944,
+  "Before": [
+   400.0,
+   -202.838,
+   7.694912635679122
+  ],
+  "RoadPoint": null,
+  "After": [
+   434.6609664213345,
+   -241.66858273835703,
+   7.494606477743619
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752375677",
+  "Label": "North Coffee",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   65.0,
+   60.638000000000034,
+   4.1
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   6665.0,
+   510.63800000000003,
+   6.599678467442544
+  ],
+  "RoadPoint": null,
+  "After": [
+   7100.255604931694,
+   -467.061058737611,
+   1.741422820279964
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752346667",
+  "Label": "FRESH MARKET",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Townline Rd & Highway 2",
+  "LocalOffset": [
+   102.0,
+   -113.338,
+   5.299999999999999
+  ],
+  "Yaw": -89.99999999437944,
+  "Before": [
+   4502.0,
+   186.662,
+   6.515866449115467
+  ],
+  "RoadPoint": null,
+  "After": [
+   4245.500006995588,
+   -368.47878572850993,
+   3.2671642245708616
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752354670",
+  "Label": "Courtice Village",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   51.83799999999974,
+   -38.0,
+   8.0
+  ],
+  "Yaw": 180.0,
+  "Before": [
+   6651.838,
+   412.0,
+   10.180920789569628
+  ],
+  "RoadPoint": null,
+  "After": [
+   7087.093604931693,
+   -565.699058737611,
+   5.3111970174049485
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752361672",
+  "Label": "Village Books",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   61.0,
+   -99.03800000000001,
+   4.18
+  ],
+  "Yaw": -89.99999999437944,
+  "Before": [
+   6661.0,
+   350.962,
+   6.149703872747246
+  ],
+  "RoadPoint": null,
+  "After": [
+   7096.255604931694,
+   -626.737058737611,
+   1.2570617678217273
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752392680",
+  "Label": "1600   |   Darlington Provincial Park",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Darlington registration",
+  "LocalOffset": [
+   -55.16200000000026,
+   70.0,
+   1.4700000000000006
+  ],
+  "Yaw": 180.0,
+  "Before": [
+   7744.838,
+   -4130.0,
+   -15.175773084823936
+  ],
+  "RoadPoint": null,
+  "After": [
+   5752.662589098181,
+   -4291.9119892267645,
+   -15.804149408585205
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752363673",
+  "Label": "Corner Café",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   84.0,
+   -99.03800000000001,
+   4.18
+  ],
+  "Yaw": -89.99999999437944,
+  "Before": [
+   6684.0,
+   350.962,
+   6.149703872747246
+  ],
+  "RoadPoint": null,
+  "After": [
+   7119.255604931694,
+   -626.737058737611,
+   1.2570617678217273
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752357671",
+  "Label": "Oak & Vine",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   38.0,
+   -99.03800000000001,
+   4.18
+  ],
+  "Yaw": -89.99999999437944,
+  "Before": [
+   6638.0,
+   350.962,
+   6.149703872747246
+  ],
+  "RoadPoint": null,
+  "After": [
+   7073.255604931694,
+   -626.737058737611,
+   1.2570617678217273
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752343666",
+  "Label": "HABITAT",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Townline Rd & Highway 2",
+  "LocalOffset": [
+   36.0,
+   -113.338,
+   5.299999999999999
+  ],
+  "Yaw": -89.99999999437944,
+  "Before": [
+   4436.0,
+   186.662,
+   6.515866449115467
+  ],
+  "RoadPoint": null,
+  "After": [
+   4179.500006995588,
+   -368.47878572850993,
+   3.2671642245708616
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752348668",
+  "Label": "OUTFITTERS",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Townline Rd & Highway 2",
+  "LocalOffset": [
+   168.0,
+   -113.338,
+   5.299999999999999
+  ],
+  "Yaw": -89.99999999437944,
+  "Before": [
+   4568.0,
+   186.662,
+   6.515866449115467
+  ],
+  "RoadPoint": null,
+  "After": [
+   4311.500006995588,
+   -368.47878572850993,
+   3.2671642245708616
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752378678",
+  "Label": "Fries & Co.",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   128.0,
+   75.63799999999992,
+   4.1
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   6728.0,
+   525.6379999999999,
+   6.64961660945832
+  ],
+  "RoadPoint": null,
+  "After": [
+   7163.255604931694,
+   -452.0610587376111,
+   1.7894246779672658
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752388679",
+  "Label": "55   |   Lakeview Park",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Lakeview Park & Simcoe St",
+  "LocalOffset": [
+   -278.162,
+   -5.0,
+   1.4700000000000024
+  ],
+  "Yaw": 180.0,
+  "Before": [
+   21.838,
+   -3950.0,
+   -14.734665498077856
+  ],
+  "RoadPoint": null,
+  "After": [
+   1247.366633006961,
+   -4111.440723495408,
+   -15.1165935722825
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752328661",
+  "Label": "270   |   Parkwood National Historic Site",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Simcoe St & Adelaide Ave",
+  "LocalOffset": [
+   10.838,
+   -267.0,
+   1.4699999999999998
+  ],
+  "Yaw": 180.0,
+  "Before": [
+   10.838,
+   1133.0,
+   6.624467245052663
+  ],
+  "RoadPoint": null,
+  "After": [
+   4.405901725123816,
+   622.4505832172445,
+   4.375491549257653
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752339665",
+  "Label": "Welcome to Clarington  /  Courtice",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Townline Rd & Highway 2",
+  "LocalOffset": [
+   31.837999999999738,
+   -19.0,
+   1.4699999999999998
+  ],
+  "Yaw": 180.0,
+  "Before": [
+   4431.838,
+   281.0,
+   3.158430138517099
+  ],
+  "RoadPoint": null,
+  "After": [
+   4175.338006995587,
+   -274.14078572850997,
+   -0.18790600868102292
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752351669",
+  "Label": "Courtice Shopping Centre",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Townline Rd & Highway 2",
+  "LocalOffset": [
+   33.83799999999974,
+   -45.0,
+   8.0
+  ],
+  "Yaw": 180.0,
+  "Before": [
+   4433.838,
+   255.0,
+   9.569633547655236
+  ],
+  "RoadPoint": null,
+  "After": [
+   4177.338006995587,
+   -300.14078572850997,
+   6.229365192336425
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509171E03_1409289731",
+  "Label": "SUPPLY YARD – MULCH • STONE • SOIL",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Taunton/Signs",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -428.0,
+   10.9350000000004,
+   3.1999999999999993
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   3972.0,
+   5010.935,
+   22.411013999169732
+  ],
+  "RoadPoint": null,
+  "After": [
+   4406.394191308353,
+   4107.519541067319,
+   19.77452432108788
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752366674",
+  "Label": "The Pantry",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   107.0,
+   -99.03800000000001,
+   4.18
+  ],
+  "Yaw": -89.99999999437944,
+  "Before": [
+   6707.0,
+   350.962,
+   6.149703872747246
+  ],
+  "RoadPoint": null,
+  "After": [
+   7142.255604931694,
+   -626.737058737611,
+   1.2570617678217273
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.Note_UAID_FCB214D34509191E03_1409388911",
+  "Label": "Jimbo • implementation notes",
+  "Kind": "Note",
+  "Folder": "Editor Notes",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -457.0,
+   7.0,
+   2.1499999999999986
+  ],
+  "Yaw": 0.0,
+  "Before": [
+   3943.0,
+   5007.0,
+   21.34383955707022
+  ],
+  "RoadPoint": null,
+  "After": [
+   4377.394191308353,
+   4103.584541067319,
+   18.712566109533626
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509171E03_1409284730",
+  "Label": "1432",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Taunton/Signs",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -459.0,
+   5.710000000000036,
+   1.5399999999999991
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   3941.0,
+   5005.71,
+   20.728255159619735
+  ],
+  "RoadPoint": null,
+  "After": [
+   4375.394191308353,
+   4102.29454106732,
+   18.098679422143267
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752371676",
+  "Label": "Grill House",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   -65.0,
+   40.638000000000034,
+   4.100000000000001
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   6535.0,
+   490.63800000000003,
+   6.534382297023487
+  ],
+  "RoadPoint": null,
+  "After": [
+   6970.255604931694,
+   -487.061058737611,
+   1.6771788038714517
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509171E03_1409293732",
+  "Label": "1432",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Taunton/Signs",
+  "AnchorIntersection": "Townline Rd & Taunton Rd",
+  "LocalOffset": [
+   -428.0,
+   10.9350000000004,
+   5.150000000000002
+  ],
+  "Yaw": 89.99999999437944,
+  "Before": [
+   3972.0,
+   5010.935,
+   24.361013999169735
+  ],
+  "RoadPoint": null,
+  "After": [
+   4406.394191308353,
+   4107.519541067319,
+   21.724524321087884
+  ]
+ },
+ {
+  "ActorPath": "/Game/OC/Maps/L_OshawaCourtice.L_OshawaCourtice:PersistentLevel.BP_StreetSign_C_UAID_FCB214D34509151E03_1752368675",
+  "Label": "Bakery",
+  "Kind": "BP_StreetSign_C",
+  "Folder": "Landmarks/Names",
+  "AnchorIntersection": "Courtice Rd & Highway 2",
+  "LocalOffset": [
+   130.0,
+   -99.03800000000001,
+   4.18
+  ],
+  "Yaw": -89.99999999437944,
+  "Before": [
+   6730.0,
+   350.962,
+   6.149703872747246
+  ],
+  "RoadPoint": null,
+  "After": [
+   7165.255604931694,
+   -626.737058737611,
+   1.2570617678217273
+  ]
+ }
+]

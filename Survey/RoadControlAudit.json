@@ -1,0 +1,480 @@
+{
+  "source": "World spline mesh export",
+  "definition": "Distance from each surveyed intersection to each of its two named centrelines. This checks the controls, not the unmeasured curves between them.",
+  "total": 29,
+  "within40": 29,
+  "exceptions": [],
+  "controls": [
+    {
+      "name": "Simcoe St & King St",
+      "SourceMeasured": true,
+      "road_m": {
+        "Simcoe St": 0.0,
+        "King St": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Simcoe St & Taunton Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Simcoe St": 0.0,
+        "Taunton Rd E": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Simcoe St & Highway 401",
+      "SourceMeasured": true,
+      "road_m": {
+        "Simcoe St": 0.0,
+        "Highway 401": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Townline Rd & Taunton Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Townline Rd": 0.0,
+        "Taunton Rd E": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Townline Rd & Highway 2",
+      "SourceMeasured": true,
+      "road_m": {
+        "Townline Rd": 0.0,
+        "Highway 2": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Courtice Rd & Highway 2",
+      "SourceMeasured": true,
+      "road_m": {
+        "Courtice Rd": 0.0,
+        "Highway 2": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Courtice Rd & Highway 401",
+      "SourceMeasured": true,
+      "road_m": {
+        "Courtice Rd": 0.0,
+        "Highway 401": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Courtice Rd & Taunton Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Courtice Rd": 0.0,
+        "Taunton Rd E": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Trulls Rd & Highway 2",
+      "SourceMeasured": true,
+      "road_m": {
+        "Trulls Rd": 0.0,
+        "Highway 2": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Trulls Rd & Nash Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Trulls Rd": 0.0,
+        "Nash Rd": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Trulls Rd & Prince Rupert Dr",
+      "SourceMeasured": true,
+      "road_m": {
+        "Trulls Rd": 0.0,
+        "Prince Rupert Dr": 0.01
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Harmony Rd & King St",
+      "SourceMeasured": true,
+      "road_m": {
+        "Harmony Rd": 0.0,
+        "King St": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Ritson Rd & Bloor St",
+      "SourceMeasured": true,
+      "road_m": {
+        "Ritson Rd": 0.0,
+        "Bloor St": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Simcoe St & Bond St",
+      "SourceMeasured": true,
+      "road_m": {
+        "Simcoe St": 0.0,
+        "Bond St": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Centre St & King St",
+      "SourceMeasured": true,
+      "road_m": {
+        "Centre St": 0.0,
+        "King St": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Simcoe St & Athol St",
+      "SourceMeasured": true,
+      "road_m": {
+        "Simcoe St": 0.0,
+        "Athol St": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Simcoe St & Bloor St",
+      "SourceMeasured": true,
+      "road_m": {
+        "Simcoe St": 0.0,
+        "Bloor St": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Simcoe St & Rossland Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Simcoe St": 0.0,
+        "Rossland Rd": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Simcoe St & Adelaide Ave",
+      "SourceMeasured": true,
+      "road_m": {
+        "Simcoe St": 0.0,
+        "Adelaide Ave": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Ritson Rd & King St",
+      "SourceMeasured": true,
+      "road_m": {
+        "Ritson Rd": 0.0,
+        "King St": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Wilson Rd & King St",
+      "SourceMeasured": true,
+      "road_m": {
+        "Wilson Rd": 0.0,
+        "King St": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Townline Rd & Nash Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Townline Rd": 0.0,
+        "Nash Rd": 0.01
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Courtice Rd & Nash Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Courtice Rd": 0.0,
+        "Nash Rd": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Trulls Rd & Taunton Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Trulls Rd": 0.0,
+        "Taunton Rd E": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Trulls Rd & Bloor St",
+      "SourceMeasured": true,
+      "road_m": {
+        "Trulls Rd": 0.0,
+        "Bloor St": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Trulls Rd & Pebblestone Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Trulls Rd": 0.0,
+        "Pebblestone Rd": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Trulls Rd & Baseline Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Trulls Rd": 0.0,
+        "Baseline Rd W": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Harmony Rd & Taunton Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Harmony Rd": 0.0,
+        "Taunton Rd E": 0.0
+      },
+      "within_40m": true
+    },
+    {
+      "name": "Courtice Rd & Baseline Rd",
+      "SourceMeasured": true,
+      "road_m": {
+        "Courtice Rd": 0.0,
+        "Baseline Rd W": 0.0
+      },
+      "within_40m": true
+    }
+  ],
+  "hero": [
+    {
+      "x": 6178.54,
+      "y": 2516.63,
+      "a": "Trulls Rd",
+      "b": "Prince Rupert Dr"
+    },
+    {
+      "x": 5368.56,
+      "y": 2184.98,
+      "a": "Tooley Rd",
+      "b": "Prince Rupert Dr"
+    },
+    {
+      "x": 5770.01,
+      "y": 2527.74,
+      "a": "Lord Duncan Ct",
+      "b": "Prince Rupert Dr"
+    }
+  ],
+  "total_spans": 1015,
+  "total_km": 136.831,
+  "streets": [
+    {
+      "StreetName": "Mary St",
+      "mesh_spans": 12,
+      "metres": 1231.6,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Ritson Rd",
+      "mesh_spans": 73,
+      "metres": 6392.3,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Athol St",
+      "mesh_spans": 5,
+      "metres": 1101.1,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Centre St",
+      "mesh_spans": 15,
+      "metres": 1381.8,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Simcoe St",
+      "mesh_spans": 85,
+      "metres": 8691.7,
+      "max_plan_to_mesh_error_m": 0.001
+    },
+    {
+      "StreetName": "King St",
+      "mesh_spans": 27,
+      "metres": 6145.8,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Bond St",
+      "mesh_spans": 21,
+      "metres": 4323.3,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Bloor St",
+      "mesh_spans": 41,
+      "metres": 8836.3,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Courtice Rd",
+      "mesh_spans": 87,
+      "metres": 8862.8,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Rossland Rd",
+      "mesh_spans": 20,
+      "metres": 5733.6,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Adelaide Ave",
+      "mesh_spans": 24,
+      "metres": 5885.1,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Nash Rd",
+      "mesh_spans": 13,
+      "metres": 2892.1,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Taunton Rd E",
+      "mesh_spans": 35,
+      "metres": 9930.3,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Townline Rd",
+      "mesh_spans": 72,
+      "metres": 6133.2,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Harmony Rd",
+      "mesh_spans": 74,
+      "metres": 5932.2,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Trulls Rd",
+      "mesh_spans": 82,
+      "metres": 8159.6,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Highway 2",
+      "mesh_spans": 24,
+      "metres": 5330.5,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Courtice Rd ramp",
+      "mesh_spans": 18,
+      "metres": 3120.0,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Wilson Rd",
+      "mesh_spans": 59,
+      "metres": 6097.9,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Highway 401",
+      "mesh_spans": 59,
+      "metres": 11892.5,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Simcoe St ramp",
+      "mesh_spans": 16,
+      "metres": 760.7,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Darlington Park Rd",
+      "mesh_spans": 18,
+      "metres": 1953.5,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Harmony Rd ramp",
+      "mesh_spans": 16,
+      "metres": 1214.2,
+      "max_plan_to_mesh_error_m": 0.001
+    },
+    {
+      "StreetName": "Pebblestone Rd",
+      "mesh_spans": 12,
+      "metres": 3466.7,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Baseline Rd W",
+      "mesh_spans": 10,
+      "metres": 2820.1,
+      "max_plan_to_mesh_error_m": 0.001
+    },
+    {
+      "StreetName": "Prestonvale Rd",
+      "mesh_spans": 36,
+      "metres": 3654.4,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Drew St ramp",
+      "mesh_spans": 8,
+      "metres": 753.7,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Drew St",
+      "mesh_spans": 2,
+      "metres": 217.0,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Tooley Rd",
+      "mesh_spans": 28,
+      "metres": 2633.4,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Prince Rupert Dr",
+      "mesh_spans": 18,
+      "metres": 1007.7,
+      "max_plan_to_mesh_error_m": 0.0
+    },
+    {
+      "StreetName": "Lord Duncan Ct",
+      "mesh_spans": 5,
+      "metres": 276.2,
+      "max_plan_to_mesh_error_m": 0.0
+    }
+  ]
+}

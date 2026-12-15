@@ -1,0 +1,35 @@
+# Unreal Engine local builds, autosaves and player data
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Build/*/FileOpenOrder/
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+Content/Developers/
+Content/Collections/
+*.sav
+*.log
+
+# Local IDE and OS files
+.DS_Store
+._*
+.vs/
+.vscode/
+.idea/
+*.xcworkspace/
+*.xcodeproj/
+*.sln
+*.suo
+*.VC.db
+*.code-workspace
+*.opensdf
+*.sdf
+*.user
+*.slnx
+.env
+.env.*
+*.pem
+*.p12
+*.keystore
+*.bundle

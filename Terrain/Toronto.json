@@ -1,0 +1,27 @@
+{
+  "source": "https://www.geonames.org/7870795/financial-district.html",
+  "latlon": [
+    43.64713,
+    -79.38094
+  ],
+  "ue_m": [
+    -47859.93371982788,
+    14077.966085792299
+  ],
+  "map_rotation_deg": -17.327676930205694,
+  "grid_yaw_deg": 163.60879040101906,
+  "distance_m": 49887.49727916841,
+  "compass_deg": 236.28111347081335,
+  "sky_radius_m": 65536.0,
+  "triangles": 292,
+  "haze": "Altitude plus ground haze",
+  "base_z_m": -31.290999999999997,
+  "angle_width_deg": 4.782444509876617,
+  "angle_height_deg": 0.38244474584022775,
+  "view_yaws": {
+    "401 Harmony": 166.49860541646257,
+    "north Taunton": 160.5025804105182,
+    "Lakeview": 168.5843762928581,
+    "Darlington": 169.73839841862502
+  }
+}

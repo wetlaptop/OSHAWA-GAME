@@ -1,0 +1,21 @@
+Test,Location,Run,Render scale %,Map east m,Map north m,Engine sample frames,Engine frame ms,Estimated fps,Change vs original ms,Change vs prior ms,Within +1 ms,Game thread ms,GPU ms,Texture demand loaded %,Editor samples,Editor mean ms,Editor P95 ms,Editor maximum ms,Frames over 50 ms,Frames over 100 ms,Peak km/h,Drive result
+Stationary,Simcoe & King,Original map,85,0,0,352,16.6668,59.9993,0.0,,Yes,6.8953,9.2743,100.0,360,16.677,19.519,24.503,0,0,,
+Stationary,Townline & Highway 2,Original map,85,4400,300,334,17.6098,56.7865,0.0,,Yes,7.4561,9.7453,100.0,342,17.581,24.186,42.337,0,0,,
+Stationary,Trulls & Prince Rupert,Original map,85,5500,850,320,18.2902,54.674,0.0,,Yes,7.4007,9.5552,100.0,328,18.353,25.832,36.167,0,0,,
+Stationary,Taunton & Townline,Original map,85,4400,5000,312,18.7648,53.2912,0.0,,Yes,7.407,9.4681,100.0,320,18.807,26.471,58.724,1,0,,
+Stationary,Simcoe & King,Prior release test,85,0.0,0.0,223,25.9924,38.4728,9.3255,0.0,No,8.2321,16.8673,100.0,231,26.072,30.457,123.845,3,1,,
+Stationary,Townline & Highway 2,Prior release test,85,4143.5,-255.14,127,39.1518,25.5416,21.542,0.0,No,12.4283,19.4049,100.0,135,44.482,102.043,264.632,25,7,,
+Stationary,Trulls & Prince Rupert,Prior release test,85,6178.54,2516.63,210,27.4473,36.4335,9.157,0.0,No,9.4501,11.421,100.0,218,27.524,32.054,92.763,4,0,,
+Stationary,Taunton & Townline,Prior release test,85,4126.9,4097.28,202,28.673,34.8761,9.9081,0.0,No,8.1332,10.1721,100.0,210,28.688,30.592,42.687,0,0,,
+Stationary,Simcoe & King,Charger,85,0.0,0.0,350,16.809,59.492,0.1421,-9.1834,Yes,5.9951,9.2798,100.0,358,16.805,17.927,26.508,0,0,,
+Stationary,Townline & Highway 2,Charger,85,4143.5,-255.14,349,16.8093,59.491,-0.8005,-22.3426,Yes,6.0829,9.4001,100.0,357,16.807,18.422,27.055,0,0,,
+Stationary,Trulls & Prince Rupert,Charger,85,6178.54,2516.63,351,16.7609,59.6628,-1.5294,-10.6864,Yes,5.8006,9.3948,100.0,359,16.76,17.806,27.308,0,0,,
+Stationary,Taunton & Townline,Charger,85,4126.9,4097.28,350,16.8109,59.4853,-1.9539,-11.8621,Yes,5.8932,9.6416,100.0,358,16.804,17.856,29.32,0,0,,
+Stationary,Simcoe & King,Charger,100,0.0,0.0,352,16.6907,59.9135,0.0239,-9.3017,Yes,5.8061,10.3284,100.0,360,16.688,17.503,26.648,0,0,,
+Stationary,Townline & Highway 2,Charger,100,4143.5,-255.14,351,16.7134,59.8321,-0.8964,-22.4384,Yes,5.8959,9.7879,100.0,359,16.714,17.621,26.598,0,0,,
+Stationary,Trulls & Prince Rupert,Charger,100,6178.54,2516.63,353,16.6665,60.0007,-1.6238,-10.7808,Yes,5.7784,10.0247,100.0,361,16.667,17.504,27.113,0,0,,
+Stationary,Taunton & Townline,Charger,100,4126.9,4097.28,351,16.7375,59.7459,-2.0273,-11.9354,Yes,6.011,9.6775,100.0,359,16.737,17.749,27.116,0,0,,
+Drive at 80+ km/h,Highway 2,Prior release test,85,,,,,,,,,,,,804,31.179,40.803,259.01,13,1,93.26,complete
+Drive at 80+ km/h,Trulls Rd,Prior release test,85,,,,,,,,,,,,755,33.577,43.942,62.652,11,0,93.21,complete
+Drive at 80+ km/h,Highway 2,Charger,100,,,,,,,,,,,,1413,17.135,21.038,31.217,0,0,93.26,complete
+Drive at 80+ km/h,Trulls Rd,Charger,100,,,,,,,,,,,,1450,16.713,17.584,26.448,0,0,93.21,complete

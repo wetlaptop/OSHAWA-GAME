@@ -1,0 +1,10 @@
+{
+  "method": "Accelerated event calls to EncounterRoll in PIE, natural Weighted Point and GoHome events. No changes to Blueprint chance or cooldown. Elapsed 90 second interval not tested.",
+  "rolls": 30,
+  "encounter": true,
+  "distance_m": 229.481,
+  "forced": false,
+  "home_distance_m": 0.0,
+  "returned": true,
+  "passed": true
+}

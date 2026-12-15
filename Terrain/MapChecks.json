@@ -1,0 +1,106 @@
+{
+  "world_cm": [
+    -240000.0,
+    -576000.0,
+    985000.0,
+    515000.0
+  ],
+  "road_spans": 1024,
+  "road_names": 33,
+  "footprints": 7054,
+  "styles": {
+    "H4": 2008,
+    "H1": 1155,
+    "H3": 527,
+    "H2": 744,
+    "H5": 112,
+    "B1": 1313,
+    "B4": 10,
+    "B3": 177,
+    "H6": 803,
+    "B2": 205
+  },
+  "sample_grid": 513,
+  "relief": {
+    "source": "Natural Resources Canada, CanElevation HRDEM, DTM 1 m",
+    "represented_percent": 39.15,
+    "method": "Slope-modulated relief where covered by processed bare-earth data, game relief elsewhere. Full texture rectangle including lake.",
+    "source_files": [
+      "dtm_1m_utm17_e_17_86.tif"
+    ]
+  },
+  "waterways": [
+    "Oshawa",
+    "Harmony",
+    "Farewell"
+  ],
+  "labels": {
+    "Prince Rupert Dr": 1,
+    "Trulls Rd": 3,
+    "Lord Duncan Ct": 1,
+    "Courtice Rd": 2,
+    "Simcoe St": 2,
+    "Harmony Rd": 2,
+    "Ritson Rd": 2,
+    "Townline Rd": 2,
+    "Highway 401": 2,
+    "Wilson Rd": 2,
+    "Bloor St": 2,
+    "Prestonvale Rd": 2,
+    "Taunton Rd E": 2,
+    "Tooley Rd": 1,
+    "King St": 2,
+    "Adelaide Ave": 2,
+    "Highway 2": 2,
+    "Bond St": 2,
+    "Rossland Rd": 2,
+    "Darlington Park Rd": 1,
+    "Centre St": 1,
+    "Nash Rd": 1,
+    "Mary St": 1,
+    "Pebblestone Rd": 2,
+    "Baseline Rd W": 1,
+    "Athol St": 1,
+    "John St": 1,
+    "Richmond St": 1,
+    "Drew St": 1
+  },
+  "projection": {
+    "Simcoe / King": {
+      "pixel": [
+        802.4816326530612,
+        2162.507791017415
+      ],
+      "uv": [
+        0.19591836734693877,
+        0.5279560036663611
+      ],
+      "round_trip_cm": 0.0,
+      "alignment_error_px": 0.0
+    },
+    "Trulls / Prince Rupert": {
+      "pixel": [
+        2868.3836604081635,
+        1217.6758496791933
+      ],
+      "uv": [
+        0.7002889795918368,
+        0.2972841429880843
+      ],
+      "round_trip_cm": 0.0,
+      "alignment_error_px": 0.0
+    }
+  },
+  "bake_verification": {
+    "terrain_reimport_mae": 0.0,
+    "labels_reimport_mae": 0.0,
+    "opaque_label_samples": 29052,
+    "opaque_label_median_error": 0.0,
+    "unlabelled_roof_centres": 6964,
+    "ground_matches_in_bake": 6964,
+    "unlabelled_road_centre_checks": 1020,
+    "road_centre_hits": 1020,
+    "hero_checks": 100,
+    "hero_hits": 100
+  }
+}

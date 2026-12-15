@@ -1,0 +1,93 @@
+[
+  {
+    "Name": "Freeway",
+    "AsphaltWidth": 26,
+    "LaneCount": 6,
+    "CurbType": "Median",
+    "SidewalkLeft": false,
+    "SidewalkRight": false,
+    "SidewalkWidth": 0,
+    "BoulevardWidth": 0,
+    "LineMarkings": "Divided",
+    "StreetlightMesh": "Gantry",
+    "Spacing": 0
+  },
+  {
+    "Name": "Arterial4",
+    "AsphaltWidth": 16,
+    "LaneCount": 4,
+    "CurbType": "Barrier",
+    "SidewalkLeft": true,
+    "SidewalkRight": true,
+    "SidewalkWidth": 1.7,
+    "BoulevardWidth": 2.0,
+    "LineMarkings": "Double yellow",
+    "StreetlightMesh": "Cobra",
+    "Spacing": 48
+  },
+  {
+    "Name": "Arterial2Rural",
+    "AsphaltWidth": 8,
+    "LaneCount": 2,
+    "CurbType": "Gravel",
+    "SidewalkLeft": false,
+    "SidewalkRight": false,
+    "SidewalkWidth": 0,
+    "BoulevardWidth": 1.7,
+    "LineMarkings": "Double yellow",
+    "StreetlightMesh": "Wood Pole",
+    "Spacing": 52
+  },
+  {
+    "Name": "Collector",
+    "AsphaltWidth": 11,
+    "LaneCount": 2,
+    "CurbType": "Barrier",
+    "SidewalkLeft": true,
+    "SidewalkRight": true,
+    "SidewalkWidth": 1.5,
+    "BoulevardWidth": 2.05,
+    "LineMarkings": "Double yellow",
+    "StreetlightMesh": "Cobra",
+    "Spacing": 42
+  },
+  {
+    "Name": "Local",
+    "AsphaltWidth": 8.5,
+    "LaneCount": 2,
+    "CurbType": "Rolled",
+    "SidewalkLeft": true,
+    "SidewalkRight": true,
+    "SidewalkWidth": 1.5,
+    "BoulevardWidth": 2.2,
+    "LineMarkings": "Unmarked",
+    "StreetlightMesh": "Cobra",
+    "Spacing": 40
+  },
+  {
+    "Name": "LocalRural",
+    "AsphaltWidth": 7.2,
+    "LaneCount": 2,
+    "CurbType": "Grassy ditch",
+    "SidewalkLeft": false,
+    "SidewalkRight": false,
+    "SidewalkWidth": 0,
+    "BoulevardWidth": 3.1,
+    "LineMarkings": "Unmarked",
+    "StreetlightMesh": "Wood Pole",
+    "Spacing": 42
+  },
+  {
+    "Name": "Ramp",
+    "AsphaltWidth": 7,
+    "LaneCount": 1,
+    "CurbType": "Shoulder",
+    "SidewalkLeft": false,
+    "SidewalkRight": false,
+    "SidewalkWidth": 0,
+    "BoulevardWidth": 0,
+    "LineMarkings": "Edge",
+    "StreetlightMesh": "None",
+    "Spacing": 0
+  }
+]

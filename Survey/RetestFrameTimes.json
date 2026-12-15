@@ -1,0 +1,199 @@
+{
+  "run": "confirm",
+  "viewport": [
+    2027,
+    1090
+  ],
+  "locations": [
+    [
+      "Simcoe & King",
+      0.0,
+      0.0,
+      0
+    ],
+    [
+      "Townline & Hwy 2",
+      4143.5,
+      -255.14,
+      0
+    ],
+    [
+      "Trulls & Prince Rupert",
+      6178.54,
+      2516.63,
+      -90
+    ],
+    [
+      "Taunton & Townline",
+      4126.9,
+      4097.28,
+      180
+    ]
+  ],
+  "engine": "5.8.3-58210709+++UE5+Release-5.8",
+  "throttle": false,
+  "callbacks": 1153,
+  "csv_frames": 1153,
+  "points": [
+    {
+      "name": "Simcoe & King",
+      "positionUE": [
+        0.0,
+        0.0,
+        101.551
+      ],
+      "viewport": [
+        2027,
+        1090
+      ],
+      "street": "Simcoe St",
+      "summary": {
+        "n": 231,
+        "mean": 26.072,
+        "fps": 38.35,
+        "median": 25.259,
+        "p95": 30.457,
+        "p99": 50.243,
+        "maximum": 123.845,
+        "above50ms": 3,
+        "above100ms": 1
+      },
+      "csv_means": {
+        "FrameTime": 25.9924,
+        "GameThreadTime": 8.2321,
+        "RenderThreadTime": 24.9616,
+        "GPUTime": 16.8673,
+        "RHIThreadTime": 2.3513,
+        "TextureStreaming/StreamingPool": 25.2354,
+        "TextureStreaming/CachedMips": 0.0,
+        "TextureStreaming/WantedMips": 25.2354,
+        "TextureStreaming/DesiredDataLoadedPercent": 100.0,
+        "TextureStreaming/PendingStreamInData": 0.0,
+        "TextureStreaming/ResidentMeshMem": 0.0,
+        "TextureStreaming/StreamedMeshMem": 0.0,
+        "TextureStreaming/NonStreamingMips": 188.5605,
+        "TextureStreaming/RenderAssetStreamingUpdate": 0.0115
+      }
+    },
+    {
+      "name": "Townline & Hwy 2",
+      "positionUE": [
+        414350.0,
+        25514.0,
+        -55.479
+      ],
+      "viewport": [
+        2027,
+        1090
+      ],
+      "street": "Townline Rd",
+      "summary": {
+        "n": 135,
+        "mean": 44.482,
+        "fps": 22.48,
+        "median": 33.57,
+        "p95": 102.043,
+        "p99": 241.829,
+        "maximum": 264.632,
+        "above50ms": 25,
+        "above100ms": 7
+      },
+      "csv_means": {
+        "FrameTime": 39.1518,
+        "GameThreadTime": 12.4283,
+        "RenderThreadTime": 40.5223,
+        "GPUTime": 19.4049,
+        "RHIThreadTime": 3.3395,
+        "TextureStreaming/StreamingPool": 25.2354,
+        "TextureStreaming/CachedMips": 0.0,
+        "TextureStreaming/WantedMips": 25.2354,
+        "TextureStreaming/DesiredDataLoadedPercent": 100.0,
+        "TextureStreaming/PendingStreamInData": 0.0,
+        "TextureStreaming/ResidentMeshMem": 0.0,
+        "TextureStreaming/StreamedMeshMem": 0.0,
+        "TextureStreaming/NonStreamingMips": 188.5605,
+        "TextureStreaming/RenderAssetStreamingUpdate": 0.0147
+      }
+    },
+    {
+      "name": "Trulls & Prince Rupert",
+      "positionUE": [
+        617854.0,
+        -251662.95,
+        1048.317
+      ],
+      "viewport": [
+        2027,
+        1090
+      ],
+      "street": "Trulls Rd",
+      "summary": {
+        "n": 218,
+        "mean": 27.524,
+        "fps": 36.33,
+        "median": 25.966,
+        "p95": 32.054,
+        "p99": 61.78,
+        "maximum": 92.763,
+        "above50ms": 4,
+        "above100ms": 0
+      },
+      "csv_means": {
+        "FrameTime": 27.4473,
+        "GameThreadTime": 9.4501,
+        "RenderThreadTime": 26.4753,
+        "GPUTime": 11.421,
+        "RHIThreadTime": 2.6168,
+        "TextureStreaming/StreamingPool": 25.2354,
+        "TextureStreaming/CachedMips": 0.0,
+        "TextureStreaming/WantedMips": 25.2354,
+        "TextureStreaming/DesiredDataLoadedPercent": 100.0,
+        "TextureStreaming/PendingStreamInData": 0.0,
+        "TextureStreaming/ResidentMeshMem": 0.0,
+        "TextureStreaming/StreamedMeshMem": 0.0,
+        "TextureStreaming/NonStreamingMips": 188.5605,
+        "TextureStreaming/RenderAssetStreamingUpdate": 0.009
+      }
+    },
+    {
+      "name": "Taunton & Townline",
+      "positionUE": [
+        412690.0,
+        -409728.0,
+        1755.923
+      ],
+      "viewport": [
+        2027,
+        1090
+      ],
+      "street": "Townline Rd",
+      "summary": {
+        "n": 210,
+        "mean": 28.688,
+        "fps": 34.86,
+        "median": 28.978,
+        "p95": 30.592,
+        "p99": 37.868,
+        "maximum": 42.687,
+        "above50ms": 0,
+        "above100ms": 0
+      },
+      "csv_means": {
+        "FrameTime": 28.673,
+        "GameThreadTime": 8.1332,
+        "RenderThreadTime": 28.6666,
+        "GPUTime": 10.1721,
+        "RHIThreadTime": 2.7049,
+        "TextureStreaming/StreamingPool": 25.2354,
+        "TextureStreaming/CachedMips": 0.0,
+        "TextureStreaming/WantedMips": 25.2354,
+        "TextureStreaming/DesiredDataLoadedPercent": 100.0,
+        "TextureStreaming/PendingStreamInData": 0.0,
+        "TextureStreaming/ResidentMeshMem": 0.0,
+        "TextureStreaming/StreamedMeshMem": 0.0,
+        "TextureStreaming/NonStreamingMips": 188.5605,
+        "TextureStreaming/RenderAssetStreamingUpdate": 0.0094
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "source": "RoadClipFlags.csv",
+  "coded_samples": 2734,
+  "enabled": 0,
+  "count_by_type": {
+    "Creek corridor": 375,
+    "Elevated deck": 2359
+  },
+  "scope": "Stored collision audit. The widget plots enabled rows using transient editor markers."
+}

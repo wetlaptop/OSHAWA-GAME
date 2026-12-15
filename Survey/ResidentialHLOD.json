@@ -1,0 +1,30 @@
+{
+  "sourceGridCellCm": 25200,
+  "proxyGridCellCm": 50400,
+  "proxyLoadingRangeCm": 100800,
+  "builder": "Instancing",
+  "registration": "MainGrid / ResidentialProxy",
+  "districtAssignment": "Centroid of each existing house ISM batch",
+  "houseBatches": {
+    "OldOshawa": 127,
+    "Oshawa_Postwar": 172,
+    "Courtice_1980s90s": 142,
+    "NorthOshawa_1990s2000s": 251,
+    "Courtice_2000s": 80
+  },
+  "houseInstances": {
+    "OldOshawa": 700,
+    "Oshawa_Postwar": 2084,
+    "Courtice_1980s90s": 1410,
+    "NorthOshawa_1990s2000s": 952,
+    "Courtice_2000s": 203
+  },
+  "excludedLotDetailBatches": 357,
+  "assets": {
+    "Courtice_2000s": "/Game/OC/Residential/HLOD/HLOD_Courtice_2000s.HLOD_Courtice_2000s",
+    "Courtice_1980s90s": "/Game/OC/Residential/HLOD/HLOD_Courtice_1980s90s.HLOD_Courtice_1980s90s",
+    "NorthOshawa_1990s2000s": "/Game/OC/Residential/HLOD/HLOD_NorthOshawa_1990s2000s.HLOD_NorthOshawa_1990s2000s",
+    "Oshawa_Postwar": "/Game/OC/Residential/HLOD/HLOD_Oshawa_Postwar.HLOD_Oshawa_Postwar",
+    "OldOshawa": "/Game/OC/Residential/HLOD/HLOD_OldOshawa.HLOD_OldOshawa"
+  }
+}

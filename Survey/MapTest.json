@@ -1,0 +1,39 @@
+{
+  "expected": [
+    0.7002889795918368,
+    0.2972841429880843
+  ],
+  "component_index": 26,
+  "component_category": 6,
+  "minimap": false,
+  "fullmap": true,
+  "anchor_uv": [
+    0.7002889795918368,
+    0.2972841429880843
+  ],
+  "complete": true,
+  "before": [
+    0.5328081633358105,
+    0.15240332451169028
+  ],
+  "input": "OnClicked broadcast",
+  "focus": [
+    0.7002889795918368,
+    0.2972841429880843
+  ],
+  "zoom": 0.091,
+  "pin_visible": "<SlateVisibility.VISIBLE: 0>",
+  "widget_size": [
+    21.0,
+    21.0
+  ],
+  "widget_translation": [
+    0.0,
+    0.0
+  ],
+  "max_uv_error": 0.0,
+  "captures": [
+    "ScreenShot00026.png"
+  ],
+  "unpaused": true
+}

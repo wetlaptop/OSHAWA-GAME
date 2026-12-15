@@ -1,0 +1,526 @@
+{
+  "OriginalSplineActors": 761,
+  "OriginalActorsKept": 761,
+  "TotalSplineActors": 1015,
+  "DistanceKm": 136.8313084873589,
+  "Classes": {
+    "Arterial4": 583,
+    "Collector": 140,
+    "Arterial2Rural": 150,
+    "Freeway": 59,
+    "Ramp": 58,
+    "Local": 2,
+    "LocalRural": 23
+  },
+  "Intersections": [
+    {
+      "a": "Bond St",
+      "b": "King St",
+      "x": -1973.39,
+      "y": 4.1
+    },
+    {
+      "a": "Centre St",
+      "b": "King St",
+      "x": -175.71,
+      "y": 0.26
+    },
+    {
+      "a": "Simcoe St",
+      "b": "King St",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "a": "Mary St",
+      "b": "King St",
+      "x": 156.0,
+      "y": 1.0
+    },
+    {
+      "a": "Ritson Rd",
+      "b": "King St",
+      "x": 829.38,
+      "y": 7.0
+    },
+    {
+      "a": "Wilson Rd",
+      "b": "King St",
+      "x": 1667.46,
+      "y": 13.68
+    },
+    {
+      "a": "Harmony Rd",
+      "b": "King St",
+      "x": 2493.9,
+      "y": 8.41
+    },
+    {
+      "a": "Townline Rd",
+      "b": "King St",
+      "x": 4143.5,
+      "y": -255.14
+    },
+    {
+      "a": "Centre St",
+      "b": "Bond St",
+      "x": -176.0,
+      "y": 99.48
+    },
+    {
+      "a": "Simcoe St",
+      "b": "Bond St",
+      "x": -1.27,
+      "y": 99.89
+    },
+    {
+      "a": "Mary St",
+      "b": "Bond St",
+      "x": 155.76,
+      "y": 101.42
+    },
+    {
+      "a": "Ritson Rd",
+      "b": "Bond St",
+      "x": 828.78,
+      "y": 107.99
+    },
+    {
+      "a": "Wilson Rd",
+      "b": "Bond St",
+      "x": 1666.46,
+      "y": 115.97
+    },
+    {
+      "a": "Prestonvale Rd",
+      "b": "Highway 2",
+      "x": 5391.91,
+      "y": -421.78
+    },
+    {
+      "a": "Trulls Rd",
+      "b": "Highway 2",
+      "x": 6199.73,
+      "y": -392.58
+    },
+    {
+      "a": "Courtice Rd",
+      "b": "Highway 2",
+      "x": 7035.26,
+      "y": -527.7
+    },
+    {
+      "a": "Centre St",
+      "b": "Athol St",
+      "x": -174.54,
+      "y": -117.71
+    },
+    {
+      "a": "Simcoe St",
+      "b": "Athol St",
+      "x": 2.55,
+      "y": -118.94
+    },
+    {
+      "a": "Mary St",
+      "b": "Athol St",
+      "x": 156.48,
+      "y": -118.0
+    },
+    {
+      "a": "Simcoe St",
+      "b": "Centre St",
+      "x": -7.44,
+      "y": 744.8
+    },
+    {
+      "a": "Simcoe St",
+      "b": "Taunton Rd E",
+      "x": 0.0,
+      "y": 4101.57
+    },
+    {
+      "a": "Ritson Rd",
+      "b": "Taunton Rd E",
+      "x": 817.15,
+      "y": 4102.0
+    },
+    {
+      "a": "Wilson Rd",
+      "b": "Taunton Rd E",
+      "x": 1647.81,
+      "y": 4098.39
+    },
+    {
+      "a": "Harmony Rd",
+      "b": "Taunton Rd E",
+      "x": 2469.19,
+      "y": 4091.39
+    },
+    {
+      "a": "Townline Rd",
+      "b": "Taunton Rd E",
+      "x": 4126.9,
+      "y": 4097.28
+    },
+    {
+      "a": "Trulls Rd",
+      "b": "Taunton Rd E",
+      "x": 6167.17,
+      "y": 4106.37
+    },
+    {
+      "a": "Courtice Rd",
+      "b": "Taunton Rd E",
+      "x": 6987.47,
+      "y": 4119.86
+    },
+    {
+      "a": "Simcoe St",
+      "b": "Rossland Rd",
+      "x": 0.61,
+      "y": 2029.17
+    },
+    {
+      "a": "Ritson Rd",
+      "b": "Rossland Rd",
+      "x": 819.0,
+      "y": 2030.06
+    },
+    {
+      "a": "Wilson Rd",
+      "b": "Rossland Rd",
+      "x": 1657.0,
+      "y": 2042.02
+    },
+    {
+      "a": "Harmony Rd",
+      "b": "Rossland Rd",
+      "x": 2475.21,
+      "y": 2051.93
+    },
+    {
+      "a": "Townline Rd",
+      "b": "Rossland Rd",
+      "x": 4133.44,
+      "y": 2049.55
+    },
+    {
+      "a": "Tooley Rd",
+      "b": "Pebblestone Rd",
+      "x": 5365.94,
+      "y": 2058.61
+    },
+    {
+      "a": "Trulls Rd",
+      "b": "Pebblestone Rd",
+      "x": 6185.19,
+      "y": 2065.25
+    },
+    {
+      "a": "Courtice Rd",
+      "b": "Pebblestone Rd",
+      "x": 7003.14,
+      "y": 2071.25
+    },
+    {
+      "a": "Ritson Rd",
+      "b": "Adelaide Ave",
+      "x": 825.0,
+      "y": 749.99
+    },
+    {
+      "a": "Wilson Rd",
+      "b": "Adelaide Ave",
+      "x": 1660.03,
+      "y": 773.4
+    },
+    {
+      "a": "Harmony Rd",
+      "b": "Adelaide Ave",
+      "x": 2479.82,
+      "y": 959.25
+    },
+    {
+      "a": "Townline Rd",
+      "b": "Adelaide Ave",
+      "x": 4139.34,
+      "y": 931.11
+    },
+    {
+      "a": "Townline Rd",
+      "b": "Nash Rd",
+      "x": 4142.85,
+      "y": -10.53
+    },
+    {
+      "a": "Tooley Rd",
+      "b": "Nash Rd",
+      "x": 5187.57,
+      "y": -23.74
+    },
+    {
+      "a": "Trulls Rd",
+      "b": "Nash Rd",
+      "x": 6206.1,
+      "y": -31.21
+    },
+    {
+      "a": "Courtice Rd",
+      "b": "Nash Rd",
+      "x": 7032.96,
+      "y": -33.31
+    },
+    {
+      "a": "Simcoe St",
+      "b": "Bloor St",
+      "x": 43.4,
+      "y": -2000.15
+    },
+    {
+      "a": "Ritson Rd",
+      "b": "Bloor St",
+      "x": 858.05,
+      "y": -2000.19
+    },
+    {
+      "a": "Wilson Rd",
+      "b": "Bloor St",
+      "x": 1684.81,
+      "y": -1999.37
+    },
+    {
+      "a": "Bloor St",
+      "b": "Highway 401",
+      "x": 2236.25,
+      "y": -1922.49
+    },
+    {
+      "a": "Harmony Rd",
+      "b": "Bloor St",
+      "x": 2513.88,
+      "y": -1840.58
+    },
+    {
+      "a": "Townline Rd",
+      "b": "Bloor St",
+      "x": 4153.27,
+      "y": -2035.84
+    },
+    {
+      "a": "Prestonvale Rd",
+      "b": "Bloor St",
+      "x": 5162.56,
+      "y": -2266.7
+    },
+    {
+      "a": "Trulls Rd",
+      "b": "Bloor St",
+      "x": 6208.55,
+      "y": -2254.18
+    },
+    {
+      "a": "Courtice Rd",
+      "b": "Bloor St",
+      "x": 7026.7,
+      "y": -2231.68
+    },
+    {
+      "a": "Simcoe St",
+      "b": "Highway 401",
+      "x": 0.48,
+      "y": -1888.31
+    },
+    {
+      "a": "Ritson Rd",
+      "b": "Highway 401",
+      "x": 856.91,
+      "y": -1888.0
+    },
+    {
+      "a": "Wilson Rd",
+      "b": "Highway 401",
+      "x": 1684.67,
+      "y": -1888.09
+    },
+    {
+      "a": "Trulls Rd",
+      "b": "Baseline Rd W",
+      "x": 6201.13,
+      "y": -4052.57
+    },
+    {
+      "a": "Trulls Rd",
+      "b": "Prince Rupert Dr",
+      "x": 6178.54,
+      "y": 2516.63
+    },
+    {
+      "a": "Courtice Rd",
+      "b": "Darlington Park Rd",
+      "x": 7142.2,
+      "y": -4711.75
+    },
+    {
+      "a": "Courtice Rd",
+      "b": "Highway 401",
+      "x": 7038.22,
+      "y": -4374.67
+    },
+    {
+      "a": "Courtice Rd",
+      "b": "Baseline Rd W",
+      "x": 7034.42,
+      "y": -4040.24
+    },
+    {
+      "a": "Prestonvale Rd",
+      "b": "Baseline Rd W",
+      "x": 5160.0,
+      "y": -4054.0
+    },
+    {
+      "a": "Tooley Rd",
+      "b": "Prince Rupert Dr",
+      "x": 5368.56,
+      "y": 2184.98
+    },
+    {
+      "a": "Lord Duncan Ct",
+      "b": "Prince Rupert Dr",
+      "x": 5770.01,
+      "y": 2527.74
+    }
+  ],
+  "Verification": {
+    "Expected": 1015,
+    "Tagged": 1015,
+    "MatchingDecimetreBuckets": 1010,
+    "SpansByStreet": {
+      "Mary St": 12,
+      "Ritson Rd": 73,
+      "Athol St": 5,
+      "Centre St": 15,
+      "Simcoe St": 85,
+      "King St": 27,
+      "Bond St": 21,
+      "Bloor St": 41,
+      "Courtice Rd": 87,
+      "Rossland Rd": 20,
+      "Adelaide Ave": 24,
+      "Nash Rd": 13,
+      "Taunton Rd E": 35,
+      "Townline Rd": 72,
+      "Harmony Rd": 74,
+      "Trulls Rd": 82,
+      "Highway 2": 24,
+      "Courtice Rd ramp": 18,
+      "Wilson Rd": 59,
+      "Highway 401": 59,
+      "Simcoe St ramp": 16,
+      "Darlington Park Rd": 18,
+      "Harmony Rd ramp": 16,
+      "Pebblestone Rd": 12,
+      "Baseline Rd W": 10,
+      "Prestonvale Rd": 36,
+      "Drew St ramp": 8,
+      "Drew St": 2,
+      "Tooley Rd": 28,
+      "Prince Rupert Dr": 18,
+      "Lord Duncan Ct": 5
+    }
+  },
+  "TODO": [
+    "Re-survey every unconfirmed centreline against map clicks. Any carried-over segments follow the geographic warp, not a fresh observation.",
+    "Freeway connections use the project\u2019s traversable at-grade approximation. Compare each ramp, median opening, sound wall and gantry against its signed path before traffic deployment.",
+    "Confirm painted lines, side-specific sidewalks, crosswalks, traffic timing and pole spacing outside the street-view sample. Intersection plates and instance spacing use class defaults.",
+    "Shoreline between the measured Lakeview reference and the two corrected park approaches is interpolated for continuous play. Validate transitions against terrain data.",
+    "Earthwork outside the original Landscape uses matching north-extension fill and collision strips. The grassy swale is a shallow surface detail, not excavated terrain."
+  ],
+  "RampTieIns": [
+    {
+      "ramp": "Simcoe St ramp",
+      "target": "Highway 401",
+      "before": [
+        -370.0,
+        -1900.0
+      ],
+      "after": [
+        -370.0006,
+        -1898.4077
+      ]
+    },
+    {
+      "ramp": "Drew St ramp",
+      "target": "Highway 401",
+      "before": [
+        980.0,
+        -1899.0
+      ],
+      "after": [
+        979.9887,
+        -1897.1817
+      ]
+    },
+    {
+      "ramp": "Harmony Rd ramp",
+      "target": "Highway 401",
+      "before": [
+        2240.0,
+        -1907.0
+      ],
+      "after": [
+        2238.6136,
+        -1912.8227
+      ]
+    },
+    {
+      "ramp": "Harmony Rd ramp",
+      "target": "Highway 401",
+      "before": [
+        1780.0,
+        -1902.0
+      ],
+      "after": [
+        1780.0286,
+        -1898.9274
+      ]
+    },
+    {
+      "ramp": "Courtice Rd ramp",
+      "target": "Highway 401",
+      "before": [
+        6270.0,
+        -4278.0
+      ],
+      "after": [
+        6269.6991,
+        -4280.5602
+      ]
+    },
+    {
+      "ramp": "Courtice Rd ramp",
+      "target": "Courtice Rd",
+      "before": [
+        7034.0,
+        -4555.0
+      ],
+      "after": [
+        7046.1222,
+        -4551.0
+      ]
+    },
+    {
+      "ramp": "Courtice Rd ramp",
+      "target": "Courtice Rd",
+      "before": [
+        7034.0,
+        -4547.0
+      ],
+      "after": [
+        7046.1222,
+        -4551.0
+      ]
+    }
+  ]
+}

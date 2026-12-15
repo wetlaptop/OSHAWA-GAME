@@ -1,0 +1,15 @@
+* text=auto
+*.uasset binary
+*.umap binary
+*.ubulk binary
+*.uexp binary
+*.uptnl binary
+*.r16 binary
+*.f32 binary
+*.u8 binary
+*.gz binary
+*.png binary
+*.jpg binary
+*.command text eol=lf
+*.cmd text eol=crlf
+*.uproject text eol=lf

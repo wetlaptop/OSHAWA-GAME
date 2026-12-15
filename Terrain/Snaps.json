@@ -1,0 +1,552 @@
+[
+ {
+  "actor": "Nav • Lakeview",
+  "xyz_m": [
+   1539.5,
+   4111.44,
+   -28.49115895190728
+  ],
+  "support": "LandscapeStreamingProxy_2_7_0",
+  "offset_m": -3.4
+ },
+ {
+  "actor": "Meet • Athol",
+  "xyz_m": [
+   25.382935000000003,
+   125.82558999999999,
+   0.19007805567222014
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": 0.97
+ },
+ {
+  "actor": "Map • 401  /  Courtice",
+  "xyz_m": [
+   7038.222733999999,
+   4374.670274,
+   -19.76048895011411
+  ],
+  "support": "terrain sample",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "TP_JimboTruck_Home",
+  "xyz_m": [
+   4392.394191,
+   -4101.184541,
+   37.4141749072495
+  ],
+  "support": "Grass • 11",
+  "offset_m": 0.123
+ },
+ {
+  "actor": "Gary",
+  "xyz_m": [
+   30.0,
+   -30.0,
+   0.2623066394357082
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": 0.081
+ },
+ {
+  "actor": "Nav • Yard",
+  "xyz_m": [
+   4384.394191,
+   -4102.084541,
+   33.89900395741386
+  ],
+  "support": "Grass • 11",
+  "offset_m": -3.4
+ },
+ {
+  "actor": "Darlington",
+  "xyz_m": [
+   5791.824589,
+   4385.911989,
+   -25.98904178792345
+  ],
+  "support": "LandscapeStreamingProxy_5_7_0",
+  "offset_m": 0.78
+ },
+ {
+  "actor": "Map • Parkwood",
+  "xyz_m": [
+   51.567902000000004,
+   -653.4505829999999,
+   4.960195346978248
+  ],
+  "support": "LandscapeStreamingProxy_1_2_0",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Q4 • Parkwood gate",
+  "xyz_m": [
+   33.567902,
+   -639.4505829999999,
+   4.687533177523128
+  ],
+  "support": "LandscapeStreamingProxy_1_2_0",
+  "offset_m": 0.08
+ },
+ {
+  "actor": "Map • Lakeview Park",
+  "xyz_m": [
+   1525.528633,
+   4106.440723,
+   -24.80514462053207
+  ],
+  "support": "Asphalt • 5",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Nav • Arena",
+  "xyz_m": [
+   414.660966,
+   236.83058300000002,
+   -4.889639817531186
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": -3.4
+ },
+ {
+  "actor": "Jimbo’s pickup",
+  "xyz_m": [
+   4392.394191,
+   -4101.184541,
+   38.014174907249505
+  ],
+  "support": "Grass • 11",
+  "offset_m": 0.723
+ },
+ {
+  "actor": "Map • 401  /  Simcoe",
+  "xyz_m": [
+   0.484492,
+   1888.310005,
+   -4.593691409475464
+  ],
+  "support": "terrain sample",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Meet • Coffee",
+  "xyz_m": [
+   217.25,
+   -90.6,
+   1.5110312309448455
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": 0.97
+ },
+ {
+  "actor": "Map • Darlington Park",
+  "xyz_m": [
+   5777.824589,
+   4341.911989,
+   -26.359916408489646
+  ],
+  "support": "LandscapeStreamingProxy_5_7_0",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Objective • live destination",
+  "xyz_m": [
+   4384.394191,
+   -4102.084541,
+   37.64900395741385
+  ],
+  "support": "Grass • 11",
+  "offset_m": 0.35
+ },
+ {
+  "actor": "Jimbo • encounters and jobs",
+  "xyz_m": [
+   4392.394191,
+   -4101.184541,
+   37.4908139072495
+  ],
+  "support": "Grass • 11",
+  "offset_m": 0.2
+ },
+ {
+  "actor": "TP_Jimbo_Home",
+  "xyz_m": [
+   4384.394191,
+   -4102.084541,
+   37.42235895741386
+  ],
+  "support": "Grass • 11",
+  "offset_m": 0.123
+ },
+ {
+  "actor": "Jimbo",
+  "xyz_m": [
+   4384.394191,
+   -4102.084541,
+   38.202358957413864
+  ],
+  "support": "Grass • 11",
+  "offset_m": 0.903
+ },
+ {
+  "actor": "Q2 • Crate",
+  "xyz_m": [
+   65.163663,
+   266.672533,
+   -1.4622138247103702
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": 0.08
+ },
+ {
+  "actor": "Q1 • Gary",
+  "xyz_m": [
+   30.0,
+   -30.0,
+   0.2610881310056811
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": 0.08
+ },
+ {
+  "actor": "Nav • Athol",
+  "xyz_m": [
+   25.382935000000003,
+   125.82558999999999,
+   -4.179922350883981
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": -3.4
+ },
+ {
+  "actor": "Nav • Plaza",
+  "xyz_m": [
+   7050.0,
+   506.7,
+   -6.503358828970711
+  ],
+  "support": "LandscapeStreamingProxy_6_3_0",
+  "offset_m": -3.4
+ },
+ {
+  "actor": "Q3 • Gas lot",
+  "xyz_m": [
+   6963.255605,
+   576.699059,
+   -3.366207758976907
+  ],
+  "support": "LandscapeStreamingProxy_6_3_0",
+  "offset_m": 0.08
+ },
+ {
+  "actor": "Anchor_TrullsPrinceRupert",
+  "xyz_m": [
+   6178.54,
+   -2516.63,
+   23.1455628626222
+  ],
+  "support": "Asphalt • 8",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Handoff 2",
+  "xyz_m": [
+   33.567902,
+   -639.4505829999999,
+   5.387533419265802
+  ],
+  "support": "LandscapeStreamingProxy_1_2_0",
+  "offset_m": 0.78
+ },
+ {
+  "actor": "Courtice",
+  "xyz_m": [
+   7115.255605,
+   559.699059,
+   -2.4144389636902543
+  ],
+  "support": "LandscapeStreamingProxy_6_3_0",
+  "offset_m": 0.78
+ },
+ {
+  "actor": "Meet • Ritson",
+  "xyz_m": [
+   840.0,
+   -28.94,
+   1.1348933823343121
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": 0.97
+ },
+ {
+  "actor": "Nav • Corners",
+  "xyz_m": [
+   25.0,
+   -25.0,
+   -3.2580120153645677
+  ],
+  "support": "terrain sample",
+  "offset_m": -3.4
+ },
+ {
+  "actor": "Meet • Plaza",
+  "xyz_m": [
+   7050.0,
+   506.7,
+   -2.1333588762458753
+  ],
+  "support": "LandscapeStreamingProxy_6_3_0",
+  "offset_m": 0.97
+ },
+ {
+  "actor": "Q5 • Darlington",
+  "xyz_m": [
+   5816.824589,
+   4391.911989,
+   -26.72322837482947
+  ],
+  "support": "LandscapeStreamingProxy_5_7_0",
+  "offset_m": 0.08
+ },
+ {
+  "actor": "Map • Townline plaza",
+  "xyz_m": [
+   4203.500007,
+   308.140786,
+   -1.7632971402231896
+  ],
+  "support": "LandscapeStreamingProxy_4_3_0",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Meet • Corners",
+  "xyz_m": [
+   25.0,
+   -25.0,
+   1.1119879368373327
+  ],
+  "support": "terrain sample",
+  "offset_m": 0.97
+ },
+ {
+  "actor": "Meet • Townline",
+  "xyz_m": [
+   4123.500007,
+   235.14078600000002,
+   -0.4763392242831106
+  ],
+  "support": "LandscapeStreamingProxy_4_3_0",
+  "offset_m": 0.97
+ },
+ {
+  "actor": "Map • 401  /  Harmony",
+  "xyz_m": [
+   2493.0,
+   1988.0,
+   -5.201799780616869
+  ],
+  "support": "terrain sample",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Meet • Arena",
+  "xyz_m": [
+   414.660966,
+   236.83058300000002,
+   -0.5196399413482959
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": 0.97
+ },
+ {
+  "actor": "Map • Downtown Oshawa",
+  "xyz_m": [
+   0.0,
+   0.0,
+   0.2441610215349222
+  ],
+  "support": "Asphalt • 15",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Nav • Darlington",
+  "xyz_m": [
+   5807.824589,
+   4381.911989,
+   -30.142410695997864
+  ],
+  "support": "LandscapeStreamingProxy_5_7_0",
+  "offset_m": -3.4
+ },
+ {
+  "actor": "Handoff 4",
+  "xyz_m": [
+   5819.824589,
+   4391.911989,
+   -26.102209145595836
+  ],
+  "support": "LandscapeStreamingProxy_5_7_0",
+  "offset_m": 0.7
+ },
+ {
+  "actor": "Map • Automotive Museum",
+  "xyz_m": [
+   65.163663,
+   237.67253300000002,
+   -1.2085517413075
+  ],
+  "support": "terrain sample",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Townline",
+  "xyz_m": [
+   4223.500007,
+   285.140786,
+   -0.9718058340711833
+  ],
+  "support": "LandscapeStreamingProxy_4_3_0",
+  "offset_m": 0.78
+ },
+ {
+  "actor": "Map • 1432 Taunton Rd E",
+  "xyz_m": [
+   4384.394191,
+   -4102.084541,
+   37.44900395741386
+  ],
+  "support": "Grass • 11",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Map • Courtice plaza",
+  "xyz_m": [
+   7105.255605,
+   592.699059,
+   -3.165686769925788
+  ],
+  "support": "LandscapeStreamingProxy_6_3_0",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Museum",
+  "xyz_m": [
+   11.163663,
+   235.67253300000002,
+   -0.5645542794674765
+  ],
+  "support": "Asphalt • 15",
+  "offset_m": 0.78
+ },
+ {
+  "actor": "Meet • Lakeview",
+  "xyz_m": [
+   1539.5,
+   4111.44,
+   -24.12115928323354
+  ],
+  "support": "LandscapeStreamingProxy_2_7_0",
+  "offset_m": 0.97
+ },
+ {
+  "actor": "Handoff 1",
+  "xyz_m": [
+   65.163663,
+   266.672533,
+   -0.4022137946542481
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": 1.14
+ },
+ {
+  "actor": "Map • 401  /  Ritson",
+  "xyz_m": [
+   856.0,
+   1888.0,
+   -4.591799555951219
+  ],
+  "support": "terrain sample",
+  "offset_m": 0.15
+ },
+ {
+  "actor": "Nav • Townline",
+  "xyz_m": [
+   4123.500007,
+   235.14078600000002,
+   -4.846339525114068
+  ],
+  "support": "LandscapeStreamingProxy_4_3_0",
+  "offset_m": -3.4
+ },
+ {
+  "actor": "Nav • Coffee",
+  "xyz_m": [
+   217.25,
+   -90.6,
+   -2.858969102435791
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": -3.4
+ },
+ {
+  "actor": "Meet • Darlington",
+  "xyz_m": [
+   5807.824589,
+   4381.911989,
+   -25.77241073735535
+  ],
+  "support": "LandscapeStreamingProxy_5_7_0",
+  "offset_m": 0.97
+ },
+ {
+  "actor": "Downtown • Simcoe & King",
+  "xyz_m": [
+   4.05,
+   14.0,
+   1.4880303435539532
+  ],
+  "support": "Asphalt • 15",
+  "offset_m": 1.48
+ },
+ {
+  "actor": "Handoff 0",
+  "xyz_m": [
+   65.163663,
+   266.672533,
+   -0.962213794654248
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": 0.58
+ },
+ {
+  "actor": "Handoff 3",
+  "xyz_m": [
+   33.567902,
+   -639.4505829999999,
+   6.147533419265802
+  ],
+  "support": "LandscapeStreamingProxy_1_2_0",
+  "offset_m": 1.54
+ },
+ {
+  "actor": "Nav • Ritson",
+  "xyz_m": [
+   840.0,
+   -28.94,
+   -3.235106408525362
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": -3.4
+ },
+ {
+  "actor": "Map • Arena",
+  "xyz_m": [
+   422.660966,
+   220.83058300000002,
+   -1.2408316504442314
+  ],
+  "support": "LandscapeStreamingProxy_1_3_0",
+  "offset_m": 0.15
+ }
+]
